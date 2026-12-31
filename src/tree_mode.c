@@ -293,17 +293,22 @@ static void enc_sym(Enc *e, const uint32_t *cum, uint32_t total, int sym) {
         shift_low(e);
     }
 }
-static int dec_sym(Dec *d, const uint32_t *cum, uint32_t total) {
+static int dec_sym(Dec *d, const uint32_t *cum, uint32_t total, int hi) {
     if (!total) { d->bad = 1; return 0; }
     uint32_t r = d->range / total;
     if (!r) { d->bad = 1; return 0; }
     uint32_t count = d->code / r;
     if (count >= total) count = total - 1;
-    int lo = 0, hi = NS - 1;
-    while (lo < hi) {
-        int mid = (lo + hi + 1) >> 1;
-        if (cum[mid] <= count) lo = mid;
-        else hi = mid - 1;
+    int lo = 0;
+    /* Symbols above the live limit have no mass. The escape symbol is NS-1. */
+    if (hi < NS - 1 && count >= cum[NS - 1]) {
+        lo = NS - 1;
+    } else {
+        while (lo < hi) {
+            int mid = (lo + hi + 1) >> 1;
+            if (cum[mid] <= count) lo = mid;
+            else hi = mid - 1;
+        }
     }
     int sym = lo;
     d->code -= r * cum[sym];
@@ -338,8 +343,9 @@ static void build_cum(uint32_t *cum, const uint16_t *leaf, const uint16_t *qc, u
         cum[s] = total;
         total += f;
     }
-    for (int s = limit + 1; s < NS - 1; s++) cum[s] = total;
-    cum[NS - 1] = total;
+    /* Only the live prefix, the first slot past it, and the escape slot are read. */
+    cum[limit + 1] = total;
+    if (limit + 1 < NS - 1) cum[NS - 1] = total;
     total += 2;
     cum[NS] = total;
 }
@@ -495,11 +501,12 @@ static uint8_t *encode_cfg(const uint8_t *rgba, int w, int h, double mg, ModelCf
 }
 
 uint8_t *hpg_encode_tree(const uint8_t *rgba, int w, int h, int fast, size_t *out_n) {
-    static const struct { double mg; unsigned prior, pq, pww, pe; } cfgs[2] = {
+    static const struct { double mg; unsigned prior, pq, pww, pe; } cfgs[3] = {
         {160, 32, 32, 32, 24},
         {240, 64, 32, 32, 24},
+        {100, 32, 32, 32, 24},
     };
-    int ncfg = fast ? 1 : 2;
+    int ncfg = fast ? 1 : 3;
     uint8_t *best = NULL;
     size_t best_n = 0;
     for (int i = 0; i < ncfg; i++) {
@@ -525,10 +532,11 @@ static uint32_t rd32(const uint8_t *p) {
 int hpg_decode_tree(const uint8_t *in, size_t n, uint8_t *rgba, int w, int h) {
     if (n < 6) return 0;
     int cfg_id = in[0];
-    if (cfg_id < 0 || cfg_id > 1) return 0;
-    static const struct { unsigned prior, pq, pww, pe; } cfgs[2] = {
+    if (cfg_id < 0 || cfg_id > 2) return 0;
+    static const struct { unsigned prior, pq, pww, pe; } cfgs[3] = {
         {32, 32, 32, 24},
         {64, 32, 32, 24},
+        {32, 32, 32, 24},
     };
     ModelCfg cfg = {cfgs[cfg_id].prior, cfgs[cfg_id].pq, cfgs[cfg_id].pww, cfgs[cfg_id].pe, 0};
     size_t pos = 1;
@@ -583,11 +591,13 @@ int hpg_decode_tree(const uint8_t *in, size_t n, uint8_t *rgba, int w, int h) {
             int wwc = prp[0] + 9 * prp[1] + 81 * prp[2] + 729 * prp[4];
             int eb = prp[12];
             build_cum(cum, H + lf * NS, QH + q4 * NS, QT[q4], WH + wwc * NS, WT[wwc], EH + eb * NS, ET[eb], glob, gt, &cfg);
-            int zz = dec_sym(&dec, cum, cum[NS]);
+            int limit = cfg.maxseen + 4;
+            if (limit > NS - 2) limit = NS - 2;
+            int zz = dec_sym(&dec, cum, cum[NS], limit);
             if (zz == NS - 1) {
                 uint32_t tail[NS + 1];
                 build_tail(tail, glob, gt);
-                zz = dec_sym(&dec, tail, tail[NS]);
+                zz = dec_sym(&dec, tail, tail[NS], NS - 1);
             }
             if (dec.bad || zz < 0 || zz >= NS - 1) { free(H); free(T); free(QH); free(QT); free(WH); free(WT); free(EH); free(ET); goto fail_planes; }
             bump(H + lf * NS, &T[lf], glob, &gt, zz);

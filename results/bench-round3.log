@@ -1,0 +1,93 @@
+bench sipi-2.1.01 512x512
+  hpg 517777 ok=True  hp-default 513587 ok=True  loss
+bench sipi-2.1.02 512x512
+  hpg 542634 ok=True  hp-default 535116 ok=True  loss
+bench sipi-2.1.04 512x512
+  hpg 504849 ok=True  hp-default 501342 ok=True  loss
+bench sipi-2.1.05 512x512
+  hpg 474364 ok=True  hp-default 469476 ok=True  loss
+bench sipi-2.1.07 512x512
+  hpg 463370 ok=True  hp-default 452105 ok=True  loss
+bench sipi-2.1.09 512x512
+  hpg 445483 ok=True  hp-default 441607 ok=True  loss
+bench sipi-2.1.11 512x512
+  hpg 470340 ok=True  hp-default 463935 ok=True  loss
+bench sipi-house 512x512
+  hpg 404380 ok=True  hp-default 404282 ok=True  loss
+bench sipi-5.2.10 512x512
+  hpg 127534 ok=True  hp-default 144938 ok=True  win
+bench sipi-5.3.02 1024x1024
+  hpg 684671 ok=True  hp-default 690483 ok=True  win
+bench sipi-7.1.03 512x512
+  hpg 144356 ok=True  hp-default 147952 ok=True  win
+bench grandcanyon 1280x1711
+Traceback (most recent call last):
+  File "/agent/repos/tmp-51fc9c9e3a79da5e/bench/run_bench.py", line 279, in <module>
+    main()
+  File "/agent/repos/tmp-51fc9c9e3a79da5e/bench/run_bench.py", line 266, in main
+    row = bench_one(rec)
+          ^^^^^^^^^^^^^^
+  File "/agent/repos/tmp-51fc9c9e3a79da5e/bench/run_bench.py", line 187, in bench_one
+    row["codecs"]["holopress-grok"] = bench_holopress_grok(raw, w, h, False)
+                                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/agent/repos/tmp-51fc9c9e3a79da5e/bench/run_bench.py", line 75, in bench_holopress_grok
+    enc, enc_s = run(cmd, raw, timeout=180)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/agent/repos/tmp-51fc9c9e3a79da5e/bench/run_bench.py", line 55, in run
+    proc = subprocess.run(
+           ^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/subprocess.py", line 550, in run
+    stdout, stderr = process.communicate(input, timeout=timeout)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/subprocess.py", line 1209, in communicate
+    stdout, stderr = self._communicate(input, endtime, timeout)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/subprocess.py", line 2116, in _communicate
+    self._check_timeout(endtime, orig_timeout, stdout, stderr)
+  File "/usr/lib/python3.12/subprocess.py", line 1253, in _check_timeout
+    raise TimeoutExpired(
+subprocess.TimeoutExpired: Command '['/agent/repos/tmp-51fc9c9e3a79da5e/holopress-grok', 'e-raw', '1280', '1711']' timed out after 180 seconds
+skip sipi-2.1.01
+skip sipi-2.1.02
+skip sipi-2.1.04
+skip sipi-2.1.05
+skip sipi-2.1.07
+skip sipi-2.1.09
+skip sipi-2.1.11
+skip sipi-house
+skip sipi-5.2.10
+skip sipi-5.3.02
+skip sipi-7.1.03
+bench grandcanyon 1280x1711
+  hpg 2120691 ok=True  hp-default 2237861 ok=True  win
+bench niagara 1280x960
+  hpg 1159458 ok=True  hp-default 1236050 ok=True  win
+bench aurora 1024x683
+  hpg 693309 ok=True  hp-default 711652 ok=True  win
+bench pearl 1280x1514
+  hpg 1755468 ok=True  hp-default 1848699 ok=True  win
+bench nightwatch 1280x1072
+  hpg 907971 ok=True  hp-default 957329 ok=True  win
+bench venus 1280x804
+  hpg 1320279 ok=True  hp-default 1391467 ok=True  win
+bench gothic 1280x1545
+  hpg 1758235 ok=True  hp-default 1861570 ok=True  win
+bench draw401 925x618
+  hpg 28980 ok=True  hp-default 24506 ok=True  loss
+bench draw64 1400x801
+  hpg 144673 ok=True  hp-default 102769 ok=True  loss
+bench lodraw 1316x768
+  hpg 435125 ok=True  hp-default 315901 ok=True  loss
+bench draw712 2356x1488
+  hpg 197358 ok=True  hp-default 177399 ok=True  loss
+bench wikipedia 960x877
+  hpg 144681 ok=True  hp-default 146420 ok=True  win
+bench firefox 960x960
+  hpg 144313 ok=True  hp-default 145977 ok=True  win
+bench kchart 128x128
+  hpg 12129 ok=True  hp-default 11579 ok=True  loss
+bench kwrite 128x128
+  hpg 16410 ok=True  hp-default 16191 ok=True  loss
+bench gnome-graphics 960x960
+  hpg 109930 ok=True  hp-default 98701 ok=True  loss
+wrote /agent/repos/tmp-51fc9c9e3a79da5e/results/benchmark-round3.json

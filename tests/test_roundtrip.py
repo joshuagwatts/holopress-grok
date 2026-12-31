@@ -82,6 +82,28 @@ def main() -> None:
     # odd size
     odd = rng.integers(0, 256, size=(7, 13, 4), dtype=np.uint8)
     cases.append(("odd", 13, 7, odd.tobytes()))
+    # screenshot-like: many flat runs, enough colors that a raw palette is costly
+    shot = np.zeros((48, 64, 4), np.uint8)
+    shot[..., 3] = 255
+    for y in range(48):
+        for x in range(64):
+            shot[y, x, 0] = (x // 4) * 9
+            shot[y, x, 1] = (y // 3) * 11
+            shot[y, x, 2] = ((x // 8) + (y // 6)) * 7
+    cases.append(("ui-runs", 64, 48, shot.tobytes()))
+    # photo-like gradient with noise, so a tree mode is a plausible winner
+    ph = np.zeros((36, 40, 4), np.uint8)
+    ph[..., 3] = 255
+    for y in range(36):
+        for x in range(40):
+            ph[y, x, 0] = (x * 5 + y * 2) & 255
+            ph[y, x, 1] = (x * 3 + y * 4 + 20) & 255
+            ph[y, x, 2] = (x * 2 + y * 6 + 40) & 255
+    cases.append(("photoish-small", 40, 36, ph.tobytes()))
+    # varying alpha with nonzero hidden RGB
+    hid = rng.integers(0, 256, size=(18, 22, 4), dtype=np.uint8)
+    hid[:6, :, 3] = 0
+    cases.append(("hidden-rgb", 22, 18, hid.tobytes()))
 
     for name, w, h, raw in cases:
         roundtrip_rgba(raw, w, h, fast=False)

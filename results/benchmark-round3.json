@@ -1,0 +1,2601 @@
+{
+  "split": "held_out",
+  "codec_freeze": "627e58b582dd886b6c7654e0ec7d7e42ee270a74",
+  "holopress_main": "9251b3028bec3a6ad797acff380a0bfbde7f9725",
+  "holopress_pr1": "3d04616b241541e02b19d91e5c57fc79621005bb",
+  "site_zip_sha256": "33af6c56290993b11e344d3592e745f2c77e0901c1c5d03b161a496be65bc7f2",
+  "rows": [
+    {
+      "id": "sipi-2.1.01",
+      "class": "photo",
+      "split": "held_out",
+      "width": 512,
+      "height": 512,
+      "sha256_rgba": "1b5a80d2c5ac754f8a65527cd6727e09f49c024dcfd27441097eac6adbb4bc62",
+      "codecs": {
+        "holopress-grok": {
+          "ok": true,
+          "bytes": 517777,
+          "enc_s": 26.3652,
+          "dec_s": 2.9199,
+          "sha256": "1b5a80d2c5ac754f8a65527cd6727e09f49c024dcfd27441097eac6adbb4bc62"
+        },
+        "holopress-grok-fast": {
+          "ok": true,
+          "bytes": 519411,
+          "enc_s": 4.3736,
+          "dec_s": 2.3688,
+          "sha256": "1b5a80d2c5ac754f8a65527cd6727e09f49c024dcfd27441097eac6adbb4bc62"
+        },
+        "holopress-fast": {
+          "ok": true,
+          "bytes": 516133,
+          "enc_s": 1.5982,
+          "dec_s": 0.3116,
+          "sha256": "1b5a80d2c5ac754f8a65527cd6727e09f49c024dcfd27441097eac6adbb4bc62",
+          "error": null
+        },
+        "holopress-default": {
+          "ok": true,
+          "bytes": 513587,
+          "enc_s": 24.6039,
+          "dec_s": 0.2255,
+          "sha256": "1b5a80d2c5ac754f8a65527cd6727e09f49c024dcfd27441097eac6adbb4bc62",
+          "error": null
+        },
+        "holopress-merge5-fast": {
+          "ok": true,
+          "bytes": 487176,
+          "enc_s": 6.0745,
+          "dec_s": 0.1289,
+          "sha256": "1b5a80d2c5ac754f8a65527cd6727e09f49c024dcfd27441097eac6adbb4bc62",
+          "error": null
+        },
+        "holopress-merge5-archive": {
+          "ok": true,
+          "bytes": 486909,
+          "enc_s": 40.3044,
+          "dec_s": 0.1552,
+          "sha256": "1b5a80d2c5ac754f8a65527cd6727e09f49c024dcfd27441097eac6adbb4bc62",
+          "error": null
+        },
+        "holopress-merge5-edit": {
+          "ok": true,
+          "bytes": 533071,
+          "enc_s": 0.3253,
+          "dec_s": 0.1092,
+          "sha256": "1b5a80d2c5ac754f8a65527cd6727e09f49c024dcfd27441097eac6adbb4bc62",
+          "error": null
+        },
+        "holopress-pr1-fast": {
+          "ok": true,
+          "bytes": 516133,
+          "enc_s": 1.7837,
+          "dec_s": 0.2818,
+          "sha256": "1b5a80d2c5ac754f8a65527cd6727e09f49c024dcfd27441097eac6adbb4bc62",
+          "error": null
+        },
+        "holopress-pr1-default": {
+          "ok": true,
+          "bytes": 513587,
+          "enc_s": 26.7433,
+          "dec_s": 0.2296,
+          "sha256": "1b5a80d2c5ac754f8a65527cd6727e09f49c024dcfd27441097eac6adbb4bc62",
+          "error": null
+        },
+        "webp-lossless": {
+          "ok": true,
+          "bytes": 494644,
+          "enc_s": 3.4511,
+          "dec_s": 0.0492,
+          "sha256": "1b5a80d2c5ac754f8a65527cd6727e09f49c024dcfd27441097eac6adbb4bc62"
+        },
+        "jxl-e9": {
+          "ok": true,
+          "bytes": 496880,
+          "enc_s": 1.1223,
+          "dec_s": 0.0552,
+          "sha256": "1b5a80d2c5ac754f8a65527cd6727e09f49c024dcfd27441097eac6adbb4bc62"
+        }
+      },
+      "vs_holopress_default": "loss",
+      "vs_holopress_fast": "loss"
+    },
+    {
+      "id": "sipi-2.1.02",
+      "class": "photo",
+      "split": "held_out",
+      "width": 512,
+      "height": 512,
+      "sha256_rgba": "70ef665cb74160828e06e2c03aa6fb64bea019062c90653c5ba4c74a16f19646",
+      "codecs": {
+        "holopress-grok": {
+          "ok": true,
+          "bytes": 542634,
+          "enc_s": 27.8493,
+          "dec_s": 2.8259,
+          "sha256": "70ef665cb74160828e06e2c03aa6fb64bea019062c90653c5ba4c74a16f19646"
+        },
+        "holopress-grok-fast": {
+          "ok": true,
+          "bytes": 545951,
+          "enc_s": 4.1347,
+          "dec_s": 2.3397,
+          "sha256": "70ef665cb74160828e06e2c03aa6fb64bea019062c90653c5ba4c74a16f19646"
+        },
+        "holopress-fast": {
+          "ok": true,
+          "bytes": 537001,
+          "enc_s": 1.6806,
+          "dec_s": 0.2968,
+          "sha256": "70ef665cb74160828e06e2c03aa6fb64bea019062c90653c5ba4c74a16f19646",
+          "error": null
+        },
+        "holopress-default": {
+          "ok": true,
+          "bytes": 535116,
+          "enc_s": 26.4101,
+          "dec_s": 0.2223,
+          "sha256": "70ef665cb74160828e06e2c03aa6fb64bea019062c90653c5ba4c74a16f19646",
+          "error": null
+        },
+        "holopress-merge5-fast": {
+          "ok": true,
+          "bytes": 512149,
+          "enc_s": 4.3102,
+          "dec_s": 0.1741,
+          "sha256": "70ef665cb74160828e06e2c03aa6fb64bea019062c90653c5ba4c74a16f19646",
+          "error": null
+        },
+        "holopress-merge5-archive": {
+          "ok": true,
+          "bytes": 510840,
+          "enc_s": 34.8225,
+          "dec_s": 0.1811,
+          "sha256": "70ef665cb74160828e06e2c03aa6fb64bea019062c90653c5ba4c74a16f19646",
+          "error": null
+        },
+        "holopress-merge5-edit": {
+          "ok": true,
+          "bytes": 554341,
+          "enc_s": 0.3259,
+          "dec_s": 0.1005,
+          "sha256": "70ef665cb74160828e06e2c03aa6fb64bea019062c90653c5ba4c74a16f19646",
+          "error": null
+        },
+        "holopress-pr1-fast": {
+          "ok": true,
+          "bytes": 537000,
+          "enc_s": 1.8794,
+          "dec_s": 0.311,
+          "sha256": "70ef665cb74160828e06e2c03aa6fb64bea019062c90653c5ba4c74a16f19646",
+          "error": null
+        },
+        "holopress-pr1-default": {
+          "ok": true,
+          "bytes": 535116,
+          "enc_s": 28.2931,
+          "dec_s": 0.2239,
+          "sha256": "70ef665cb74160828e06e2c03aa6fb64bea019062c90653c5ba4c74a16f19646",
+          "error": null
+        },
+        "webp-lossless": {
+          "ok": true,
+          "bytes": 515686,
+          "enc_s": 2.6745,
+          "dec_s": 0.0433,
+          "sha256": "70ef665cb74160828e06e2c03aa6fb64bea019062c90653c5ba4c74a16f19646"
+        },
+        "jxl-e9": {
+          "ok": true,
+          "bytes": 521504,
+          "enc_s": 1.1528,
+          "dec_s": 0.055,
+          "sha256": "70ef665cb74160828e06e2c03aa6fb64bea019062c90653c5ba4c74a16f19646"
+        }
+      },
+      "vs_holopress_default": "loss",
+      "vs_holopress_fast": "loss"
+    },
+    {
+      "id": "sipi-2.1.04",
+      "class": "photo",
+      "split": "held_out",
+      "width": 512,
+      "height": 512,
+      "sha256_rgba": "d0f9fde7aa7edba5d8506dc8a0b8f94fd84cb934c8c9c3682c6d3f8d5b0839a9",
+      "codecs": {
+        "holopress-grok": {
+          "ok": true,
+          "bytes": 504849,
+          "enc_s": 26.4306,
+          "dec_s": 2.3684,
+          "sha256": "d0f9fde7aa7edba5d8506dc8a0b8f94fd84cb934c8c9c3682c6d3f8d5b0839a9"
+        },
+        "holopress-grok-fast": {
+          "ok": true,
+          "bytes": 505780,
+          "enc_s": 4.0169,
+          "dec_s": 2.3597,
+          "sha256": "d0f9fde7aa7edba5d8506dc8a0b8f94fd84cb934c8c9c3682c6d3f8d5b0839a9"
+        },
+        "holopress-fast": {
+          "ok": true,
+          "bytes": 503717,
+          "enc_s": 1.4905,
+          "dec_s": 0.2968,
+          "sha256": "d0f9fde7aa7edba5d8506dc8a0b8f94fd84cb934c8c9c3682c6d3f8d5b0839a9",
+          "error": null
+        },
+        "holopress-default": {
+          "ok": true,
+          "bytes": 501342,
+          "enc_s": 25.0267,
+          "dec_s": 0.2134,
+          "sha256": "d0f9fde7aa7edba5d8506dc8a0b8f94fd84cb934c8c9c3682c6d3f8d5b0839a9",
+          "error": null
+        },
+        "holopress-merge5-fast": {
+          "ok": true,
+          "bytes": 450194,
+          "enc_s": 5.4815,
+          "dec_s": 0.1272,
+          "sha256": "d0f9fde7aa7edba5d8506dc8a0b8f94fd84cb934c8c9c3682c6d3f8d5b0839a9",
+          "error": null
+        },
+        "holopress-merge5-archive": {
+          "ok": true,
+          "bytes": 449209,
+          "enc_s": 34.7235,
+          "dec_s": 0.1225,
+          "sha256": "d0f9fde7aa7edba5d8506dc8a0b8f94fd84cb934c8c9c3682c6d3f8d5b0839a9",
+          "error": null
+        },
+        "holopress-merge5-edit": {
+          "ok": true,
+          "bytes": 527416,
+          "enc_s": 0.3006,
+          "dec_s": 0.0764,
+          "sha256": "d0f9fde7aa7edba5d8506dc8a0b8f94fd84cb934c8c9c3682c6d3f8d5b0839a9",
+          "error": null
+        },
+        "holopress-pr1-fast": {
+          "ok": true,
+          "bytes": 503717,
+          "enc_s": 1.7987,
+          "dec_s": 0.2807,
+          "sha256": "d0f9fde7aa7edba5d8506dc8a0b8f94fd84cb934c8c9c3682c6d3f8d5b0839a9",
+          "error": null
+        },
+        "holopress-pr1-default": {
+          "ok": true,
+          "bytes": 501342,
+          "enc_s": 26.7723,
+          "dec_s": 0.2232,
+          "sha256": "d0f9fde7aa7edba5d8506dc8a0b8f94fd84cb934c8c9c3682c6d3f8d5b0839a9",
+          "error": null
+        },
+        "webp-lossless": {
+          "ok": true,
+          "bytes": 460592,
+          "enc_s": 2.9947,
+          "dec_s": 0.0465,
+          "sha256": "d0f9fde7aa7edba5d8506dc8a0b8f94fd84cb934c8c9c3682c6d3f8d5b0839a9"
+        },
+        "jxl-e9": {
+          "ok": true,
+          "bytes": 473961,
+          "enc_s": 1.0553,
+          "dec_s": 0.0687,
+          "sha256": "d0f9fde7aa7edba5d8506dc8a0b8f94fd84cb934c8c9c3682c6d3f8d5b0839a9"
+        }
+      },
+      "vs_holopress_default": "loss",
+      "vs_holopress_fast": "loss"
+    },
+    {
+      "id": "sipi-2.1.05",
+      "class": "photo",
+      "split": "held_out",
+      "width": 512,
+      "height": 512,
+      "sha256_rgba": "bb7f03cf16be71cf876338a33e95380c9ac582a627da3c97772b654d99c93e65",
+      "codecs": {
+        "holopress-grok": {
+          "ok": true,
+          "bytes": 474364,
+          "enc_s": 29.1769,
+          "dec_s": 0.1262,
+          "sha256": "bb7f03cf16be71cf876338a33e95380c9ac582a627da3c97772b654d99c93e65"
+        },
+        "holopress-grok-fast": {
+          "ok": true,
+          "bytes": 479513,
+          "enc_s": 4.3553,
+          "dec_s": 0.1387,
+          "sha256": "bb7f03cf16be71cf876338a33e95380c9ac582a627da3c97772b654d99c93e65"
+        },
+        "holopress-fast": {
+          "ok": true,
+          "bytes": 471476,
+          "enc_s": 1.466,
+          "dec_s": 0.284,
+          "sha256": "bb7f03cf16be71cf876338a33e95380c9ac582a627da3c97772b654d99c93e65",
+          "error": null
+        },
+        "holopress-default": {
+          "ok": true,
+          "bytes": 469476,
+          "enc_s": 25.2089,
+          "dec_s": 0.2177,
+          "sha256": "bb7f03cf16be71cf876338a33e95380c9ac582a627da3c97772b654d99c93e65",
+          "error": null
+        },
+        "holopress-merge5-fast": {
+          "ok": true,
+          "bytes": 449352,
+          "enc_s": 4.7059,
+          "dec_s": 0.1461,
+          "sha256": "bb7f03cf16be71cf876338a33e95380c9ac582a627da3c97772b654d99c93e65",
+          "error": null
+        },
+        "holopress-merge5-archive": {
+          "ok": true,
+          "bytes": 448868,
+          "enc_s": 36.0419,
+          "dec_s": 0.1248,
+          "sha256": "bb7f03cf16be71cf876338a33e95380c9ac582a627da3c97772b654d99c93e65",
+          "error": null
+        },
+        "holopress-merge5-edit": {
+          "ok": true,
+          "bytes": 481974,
+          "enc_s": 0.3536,
+          "dec_s": 0.0727,
+          "sha256": "bb7f03cf16be71cf876338a33e95380c9ac582a627da3c97772b654d99c93e65",
+          "error": null
+        },
+        "holopress-pr1-fast": {
+          "ok": true,
+          "bytes": 471476,
+          "enc_s": 1.8547,
+          "dec_s": 0.3393,
+          "sha256": "bb7f03cf16be71cf876338a33e95380c9ac582a627da3c97772b654d99c93e65",
+          "error": null
+        },
+        "holopress-pr1-default": {
+          "ok": true,
+          "bytes": 469476,
+          "enc_s": 27.3119,
+          "dec_s": 0.2838,
+          "sha256": "bb7f03cf16be71cf876338a33e95380c9ac582a627da3c97772b654d99c93e65",
+          "error": null
+        },
+        "webp-lossless": {
+          "ok": true,
+          "bytes": 460846,
+          "enc_s": 3.3319,
+          "dec_s": 0.0514,
+          "sha256": "bb7f03cf16be71cf876338a33e95380c9ac582a627da3c97772b654d99c93e65"
+        },
+        "jxl-e9": {
+          "ok": true,
+          "bytes": 454205,
+          "enc_s": 1.0881,
+          "dec_s": 0.0575,
+          "sha256": "bb7f03cf16be71cf876338a33e95380c9ac582a627da3c97772b654d99c93e65"
+        }
+      },
+      "vs_holopress_default": "loss",
+      "vs_holopress_fast": "loss"
+    },
+    {
+      "id": "sipi-2.1.07",
+      "class": "photo",
+      "split": "held_out",
+      "width": 512,
+      "height": 512,
+      "sha256_rgba": "9d70baaa60d484ab9c9646ee45628f39509619ee7b46f0c2e4e152b595688d0d",
+      "codecs": {
+        "holopress-grok": {
+          "ok": true,
+          "bytes": 463370,
+          "enc_s": 26.133,
+          "dec_s": 0.1126,
+          "sha256": "9d70baaa60d484ab9c9646ee45628f39509619ee7b46f0c2e4e152b595688d0d"
+        },
+        "holopress-grok-fast": {
+          "ok": true,
+          "bytes": 465437,
+          "enc_s": 4.0043,
+          "dec_s": 2.3527,
+          "sha256": "9d70baaa60d484ab9c9646ee45628f39509619ee7b46f0c2e4e152b595688d0d"
+        },
+        "holopress-fast": {
+          "ok": true,
+          "bytes": 456975,
+          "enc_s": 1.4474,
+          "dec_s": 0.2571,
+          "sha256": "9d70baaa60d484ab9c9646ee45628f39509619ee7b46f0c2e4e152b595688d0d",
+          "error": null
+        },
+        "holopress-default": {
+          "ok": true,
+          "bytes": 452105,
+          "enc_s": 24.625,
+          "dec_s": 0.2191,
+          "sha256": "9d70baaa60d484ab9c9646ee45628f39509619ee7b46f0c2e4e152b595688d0d",
+          "error": null
+        },
+        "holopress-merge5-fast": {
+          "ok": true,
+          "bytes": 420224,
+          "enc_s": 5.2939,
+          "dec_s": 0.1226,
+          "sha256": "9d70baaa60d484ab9c9646ee45628f39509619ee7b46f0c2e4e152b595688d0d",
+          "error": null
+        },
+        "holopress-merge5-archive": {
+          "ok": true,
+          "bytes": 419006,
+          "enc_s": 36.2769,
+          "dec_s": 0.1929,
+          "sha256": "9d70baaa60d484ab9c9646ee45628f39509619ee7b46f0c2e4e152b595688d0d",
+          "error": null
+        },
+        "holopress-merge5-edit": {
+          "ok": true,
+          "bytes": 471848,
+          "enc_s": 0.2946,
+          "dec_s": 0.0785,
+          "sha256": "9d70baaa60d484ab9c9646ee45628f39509619ee7b46f0c2e4e152b595688d0d",
+          "error": null
+        },
+        "holopress-pr1-fast": {
+          "ok": true,
+          "bytes": 456975,
+          "enc_s": 1.7788,
+          "dec_s": 0.2659,
+          "sha256": "9d70baaa60d484ab9c9646ee45628f39509619ee7b46f0c2e4e152b595688d0d",
+          "error": null
+        },
+        "holopress-pr1-default": {
+          "ok": true,
+          "bytes": 452105,
+          "enc_s": 29.1094,
+          "dec_s": 0.2051,
+          "sha256": "9d70baaa60d484ab9c9646ee45628f39509619ee7b46f0c2e4e152b595688d0d",
+          "error": null
+        },
+        "webp-lossless": {
+          "ok": true,
+          "bytes": 429260,
+          "enc_s": 3.1498,
+          "dec_s": 0.0594,
+          "sha256": "9d70baaa60d484ab9c9646ee45628f39509619ee7b46f0c2e4e152b595688d0d"
+        },
+        "jxl-e9": {
+          "ok": true,
+          "bytes": 439530,
+          "enc_s": 1.3046,
+          "dec_s": 0.0669,
+          "sha256": "9d70baaa60d484ab9c9646ee45628f39509619ee7b46f0c2e4e152b595688d0d"
+        }
+      },
+      "vs_holopress_default": "loss",
+      "vs_holopress_fast": "loss"
+    },
+    {
+      "id": "sipi-2.1.09",
+      "class": "photo",
+      "split": "held_out",
+      "width": 512,
+      "height": 512,
+      "sha256_rgba": "75feb7d01ba413fd71b617004ba4335c3888b2ddc78b6f9e373247ba81410229",
+      "codecs": {
+        "holopress-grok": {
+          "ok": true,
+          "bytes": 445483,
+          "enc_s": 26.8434,
+          "dec_s": 0.0587,
+          "sha256": "75feb7d01ba413fd71b617004ba4335c3888b2ddc78b6f9e373247ba81410229"
+        },
+        "holopress-grok-fast": {
+          "ok": true,
+          "bytes": 453025,
+          "enc_s": 3.8893,
+          "dec_s": 0.1153,
+          "sha256": "75feb7d01ba413fd71b617004ba4335c3888b2ddc78b6f9e373247ba81410229"
+        },
+        "holopress-fast": {
+          "ok": true,
+          "bytes": 446265,
+          "enc_s": 1.5404,
+          "dec_s": 0.3618,
+          "sha256": "75feb7d01ba413fd71b617004ba4335c3888b2ddc78b6f9e373247ba81410229",
+          "error": null
+        },
+        "holopress-default": {
+          "ok": true,
+          "bytes": 441607,
+          "enc_s": 27.4329,
+          "dec_s": 0.2549,
+          "sha256": "75feb7d01ba413fd71b617004ba4335c3888b2ddc78b6f9e373247ba81410229",
+          "error": null
+        },
+        "holopress-merge5-fast": {
+          "ok": true,
+          "bytes": 426551,
+          "enc_s": 4.3695,
+          "dec_s": 0.125,
+          "sha256": "75feb7d01ba413fd71b617004ba4335c3888b2ddc78b6f9e373247ba81410229",
+          "error": null
+        },
+        "holopress-merge5-archive": {
+          "ok": true,
+          "bytes": 420860,
+          "enc_s": 39.7946,
+          "dec_s": 0.1856,
+          "sha256": "75feb7d01ba413fd71b617004ba4335c3888b2ddc78b6f9e373247ba81410229",
+          "error": null
+        },
+        "holopress-merge5-edit": {
+          "ok": true,
+          "bytes": 456011,
+          "enc_s": 0.2779,
+          "dec_s": 0.0892,
+          "sha256": "75feb7d01ba413fd71b617004ba4335c3888b2ddc78b6f9e373247ba81410229",
+          "error": null
+        },
+        "holopress-pr1-fast": {
+          "ok": true,
+          "bytes": 446265,
+          "enc_s": 1.7209,
+          "dec_s": 0.2761,
+          "sha256": "75feb7d01ba413fd71b617004ba4335c3888b2ddc78b6f9e373247ba81410229",
+          "error": null
+        },
+        "holopress-pr1-default": {
+          "ok": true,
+          "bytes": 441607,
+          "enc_s": 27.3834,
+          "dec_s": 0.1978,
+          "sha256": "75feb7d01ba413fd71b617004ba4335c3888b2ddc78b6f9e373247ba81410229",
+          "error": null
+        },
+        "webp-lossless": {
+          "ok": true,
+          "bytes": 427154,
+          "enc_s": 2.4572,
+          "dec_s": 0.0532,
+          "sha256": "75feb7d01ba413fd71b617004ba4335c3888b2ddc78b6f9e373247ba81410229"
+        },
+        "jxl-e9": {
+          "ok": true,
+          "bytes": 432309,
+          "enc_s": 1.028,
+          "dec_s": 0.0567,
+          "sha256": "75feb7d01ba413fd71b617004ba4335c3888b2ddc78b6f9e373247ba81410229"
+        }
+      },
+      "vs_holopress_default": "loss",
+      "vs_holopress_fast": "win"
+    },
+    {
+      "id": "sipi-2.1.11",
+      "class": "photo",
+      "split": "held_out",
+      "width": 512,
+      "height": 512,
+      "sha256_rgba": "1478133181404501135d8eb7c5e0f9768fdd3fd01d744e45ec4dc098ed203ebc",
+      "codecs": {
+        "holopress-grok": {
+          "ok": true,
+          "bytes": 470340,
+          "enc_s": 25.3587,
+          "dec_s": 0.1174,
+          "sha256": "1478133181404501135d8eb7c5e0f9768fdd3fd01d744e45ec4dc098ed203ebc"
+        },
+        "holopress-grok-fast": {
+          "ok": true,
+          "bytes": 475927,
+          "enc_s": 4.1966,
+          "dec_s": 0.1583,
+          "sha256": "1478133181404501135d8eb7c5e0f9768fdd3fd01d744e45ec4dc098ed203ebc"
+        },
+        "holopress-fast": {
+          "ok": true,
+          "bytes": 466050,
+          "enc_s": 1.4819,
+          "dec_s": 0.2864,
+          "sha256": "1478133181404501135d8eb7c5e0f9768fdd3fd01d744e45ec4dc098ed203ebc",
+          "error": null
+        },
+        "holopress-default": {
+          "ok": true,
+          "bytes": 463935,
+          "enc_s": 24.0081,
+          "dec_s": 0.2287,
+          "sha256": "1478133181404501135d8eb7c5e0f9768fdd3fd01d744e45ec4dc098ed203ebc",
+          "error": null
+        },
+        "holopress-merge5-fast": {
+          "ok": true,
+          "bytes": 446647,
+          "enc_s": 4.256,
+          "dec_s": 0.1209,
+          "sha256": "1478133181404501135d8eb7c5e0f9768fdd3fd01d744e45ec4dc098ed203ebc",
+          "error": null
+        },
+        "holopress-merge5-archive": {
+          "ok": true,
+          "bytes": 446851,
+          "enc_s": 34.388,
+          "dec_s": 0.1517,
+          "sha256": "1478133181404501135d8eb7c5e0f9768fdd3fd01d744e45ec4dc098ed203ebc",
+          "error": null
+        },
+        "holopress-merge5-edit": {
+          "ok": true,
+          "bytes": 477073,
+          "enc_s": 0.308,
+          "dec_s": 0.0812,
+          "sha256": "1478133181404501135d8eb7c5e0f9768fdd3fd01d744e45ec4dc098ed203ebc",
+          "error": null
+        },
+        "holopress-pr1-fast": {
+          "ok": true,
+          "bytes": 466050,
+          "enc_s": 1.721,
+          "dec_s": 0.2718,
+          "sha256": "1478133181404501135d8eb7c5e0f9768fdd3fd01d744e45ec4dc098ed203ebc",
+          "error": null
+        },
+        "holopress-pr1-default": {
+          "ok": true,
+          "bytes": 463935,
+          "enc_s": 25.5074,
+          "dec_s": 0.2163,
+          "sha256": "1478133181404501135d8eb7c5e0f9768fdd3fd01d744e45ec4dc098ed203ebc",
+          "error": null
+        },
+        "webp-lossless": {
+          "ok": true,
+          "bytes": 458874,
+          "enc_s": 2.5587,
+          "dec_s": 0.0455,
+          "sha256": "1478133181404501135d8eb7c5e0f9768fdd3fd01d744e45ec4dc098ed203ebc"
+        },
+        "jxl-e9": {
+          "ok": true,
+          "bytes": 452052,
+          "enc_s": 1.051,
+          "dec_s": 0.053,
+          "sha256": "1478133181404501135d8eb7c5e0f9768fdd3fd01d744e45ec4dc098ed203ebc"
+        }
+      },
+      "vs_holopress_default": "loss",
+      "vs_holopress_fast": "loss"
+    },
+    {
+      "id": "sipi-house",
+      "class": "photo",
+      "split": "held_out",
+      "width": 512,
+      "height": 512,
+      "sha256_rgba": "10ddd6c7238f8ce664a4ea9defaed72e4c1964e6927decf90ab06f17478b996e",
+      "codecs": {
+        "holopress-grok": {
+          "ok": true,
+          "bytes": 404380,
+          "enc_s": 35.8339,
+          "dec_s": 4.7481,
+          "sha256": "10ddd6c7238f8ce664a4ea9defaed72e4c1964e6927decf90ab06f17478b996e"
+        },
+        "holopress-grok-fast": {
+          "ok": true,
+          "bytes": 405409,
+          "enc_s": 5.6802,
+          "dec_s": 3.8598,
+          "sha256": "10ddd6c7238f8ce664a4ea9defaed72e4c1964e6927decf90ab06f17478b996e"
+        },
+        "holopress-fast": {
+          "ok": true,
+          "bytes": 406828,
+          "enc_s": 1.4643,
+          "dec_s": 0.2388,
+          "sha256": "10ddd6c7238f8ce664a4ea9defaed72e4c1964e6927decf90ab06f17478b996e",
+          "error": null
+        },
+        "holopress-default": {
+          "ok": true,
+          "bytes": 404282,
+          "enc_s": 26.1725,
+          "dec_s": 0.1965,
+          "sha256": "10ddd6c7238f8ce664a4ea9defaed72e4c1964e6927decf90ab06f17478b996e",
+          "error": null
+        },
+        "holopress-merge5-fast": {
+          "ok": true,
+          "bytes": 391905,
+          "enc_s": 5.0232,
+          "dec_s": 0.1336,
+          "sha256": "10ddd6c7238f8ce664a4ea9defaed72e4c1964e6927decf90ab06f17478b996e",
+          "error": null
+        },
+        "holopress-merge5-archive": {
+          "ok": true,
+          "bytes": 391952,
+          "enc_s": 36.6101,
+          "dec_s": 0.1617,
+          "sha256": "10ddd6c7238f8ce664a4ea9defaed72e4c1964e6927decf90ab06f17478b996e",
+          "error": null
+        },
+        "holopress-merge5-edit": {
+          "ok": true,
+          "bytes": 409178,
+          "enc_s": 0.1933,
+          "dec_s": 0.0617,
+          "sha256": "10ddd6c7238f8ce664a4ea9defaed72e4c1964e6927decf90ab06f17478b996e",
+          "error": null
+        },
+        "holopress-pr1-fast": {
+          "ok": true,
+          "bytes": 406828,
+          "enc_s": 1.7623,
+          "dec_s": 0.2671,
+          "sha256": "10ddd6c7238f8ce664a4ea9defaed72e4c1964e6927decf90ab06f17478b996e",
+          "error": null
+        },
+        "holopress-pr1-default": {
+          "ok": true,
+          "bytes": 403587,
+          "enc_s": 29.2592,
+          "dec_s": 0.2244,
+          "sha256": "10ddd6c7238f8ce664a4ea9defaed72e4c1964e6927decf90ab06f17478b996e",
+          "error": null
+        },
+        "webp-lossless": {
+          "ok": true,
+          "bytes": 394902,
+          "enc_s": 4.6556,
+          "dec_s": 0.0865,
+          "sha256": "10ddd6c7238f8ce664a4ea9defaed72e4c1964e6927decf90ab06f17478b996e"
+        },
+        "jxl-e9": {
+          "ok": true,
+          "bytes": 382596,
+          "enc_s": 1.2012,
+          "dec_s": 0.0533,
+          "sha256": "10ddd6c7238f8ce664a4ea9defaed72e4c1964e6927decf90ab06f17478b996e"
+        }
+      },
+      "vs_holopress_default": "loss",
+      "vs_holopress_fast": "win"
+    },
+    {
+      "id": "sipi-5.2.10",
+      "class": "photo",
+      "split": "held_out",
+      "width": 512,
+      "height": 512,
+      "sha256_rgba": "c021dd61061c529589ca6d8f51bf61de550301ba6eea1b8d6d8d4300ca6585ca",
+      "codecs": {
+        "holopress-grok": {
+          "ok": true,
+          "bytes": 127534,
+          "enc_s": 15.8629,
+          "dec_s": 1.9974,
+          "sha256": "c021dd61061c529589ca6d8f51bf61de550301ba6eea1b8d6d8d4300ca6585ca"
+        },
+        "holopress-grok-fast": {
+          "ok": true,
+          "bytes": 127694,
+          "enc_s": 2.5826,
+          "dec_s": 1.6139,
+          "sha256": "c021dd61061c529589ca6d8f51bf61de550301ba6eea1b8d6d8d4300ca6585ca"
+        },
+        "holopress-fast": {
+          "ok": true,
+          "bytes": 146017,
+          "enc_s": 1.4802,
+          "dec_s": 0.0093,
+          "sha256": "c021dd61061c529589ca6d8f51bf61de550301ba6eea1b8d6d8d4300ca6585ca",
+          "error": null
+        },
+        "holopress-default": {
+          "ok": true,
+          "bytes": 144938,
+          "enc_s": 27.6542,
+          "dec_s": 0.0697,
+          "sha256": "c021dd61061c529589ca6d8f51bf61de550301ba6eea1b8d6d8d4300ca6585ca",
+          "error": null
+        },
+        "holopress-merge5-fast": {
+          "ok": true,
+          "bytes": 128508,
+          "enc_s": 2.0826,
+          "dec_s": 0.0205,
+          "sha256": "c021dd61061c529589ca6d8f51bf61de550301ba6eea1b8d6d8d4300ca6585ca",
+          "error": null
+        },
+        "holopress-merge5-archive": {
+          "ok": true,
+          "bytes": 126188,
+          "enc_s": 26.6867,
+          "dec_s": 0.024,
+          "sha256": "c021dd61061c529589ca6d8f51bf61de550301ba6eea1b8d6d8d4300ca6585ca",
+          "error": null
+        },
+        "holopress-merge5-edit": {
+          "ok": true,
+          "bytes": 130335,
+          "enc_s": 0.7333,
+          "dec_s": 0.0208,
+          "sha256": "c021dd61061c529589ca6d8f51bf61de550301ba6eea1b8d6d8d4300ca6585ca",
+          "error": null
+        },
+        "holopress-pr1-fast": {
+          "ok": true,
+          "bytes": 146017,
+          "enc_s": 2.0877,
+          "dec_s": 0.0091,
+          "sha256": "c021dd61061c529589ca6d8f51bf61de550301ba6eea1b8d6d8d4300ca6585ca",
+          "error": null
+        },
+        "holopress-pr1-default": {
+          "ok": true,
+          "bytes": 144938,
+          "enc_s": 29.5942,
+          "dec_s": 0.0828,
+          "sha256": "c021dd61061c529589ca6d8f51bf61de550301ba6eea1b8d6d8d4300ca6585ca",
+          "error": null
+        },
+        "webp-lossless": {
+          "ok": true,
+          "bytes": 117242,
+          "enc_s": 2.7124,
+          "dec_s": 0.059,
+          "sha256": "c021dd61061c529589ca6d8f51bf61de550301ba6eea1b8d6d8d4300ca6585ca"
+        },
+        "jxl-e9": {
+          "ok": true,
+          "bytes": 111996,
+          "enc_s": 0.2927,
+          "dec_s": 0.0336,
+          "sha256": "c021dd61061c529589ca6d8f51bf61de550301ba6eea1b8d6d8d4300ca6585ca"
+        }
+      },
+      "vs_holopress_default": "win",
+      "vs_holopress_fast": "win"
+    },
+    {
+      "id": "sipi-5.3.02",
+      "class": "photo",
+      "split": "held_out",
+      "width": 1024,
+      "height": 1024,
+      "sha256_rgba": "ff5dc50a7edac102f17abf453c4a6169748a2f31eb22102a7d5be27d149e032b",
+      "codecs": {
+        "holopress-grok": {
+          "ok": true,
+          "bytes": 684671,
+          "enc_s": 68.2426,
+          "dec_s": 7.9531,
+          "sha256": "ff5dc50a7edac102f17abf453c4a6169748a2f31eb22102a7d5be27d149e032b"
+        },
+        "holopress-grok-fast": {
+          "ok": true,
+          "bytes": 686123,
+          "enc_s": 11.2356,
+          "dec_s": 6.4346,
+          "sha256": "ff5dc50a7edac102f17abf453c4a6169748a2f31eb22102a7d5be27d149e032b"
+        },
+        "holopress-fast": {
+          "ok": true,
+          "bytes": 707131,
+          "enc_s": 6.1116,
+          "dec_s": 0.1298,
+          "sha256": "ff5dc50a7edac102f17abf453c4a6169748a2f31eb22102a7d5be27d149e032b",
+          "error": null
+        },
+        "holopress-default": {
+          "ok": true,
+          "bytes": 690483,
+          "enc_s": 114.7542,
+          "dec_s": 0.5604,
+          "sha256": "ff5dc50a7edac102f17abf453c4a6169748a2f31eb22102a7d5be27d149e032b",
+          "error": null
+        },
+        "holopress-merge5-fast": {
+          "ok": true,
+          "bytes": 677157,
+          "enc_s": 14.6599,
+          "dec_s": 0.234,
+          "sha256": "ff5dc50a7edac102f17abf453c4a6169748a2f31eb22102a7d5be27d149e032b",
+          "error": null
+        },
+        "holopress-merge5-archive": {
+          "ok": true,
+          "bytes": 676585,
+          "enc_s": 42.8851,
+          "dec_s": 0.1646,
+          "sha256": "ff5dc50a7edac102f17abf453c4a6169748a2f31eb22102a7d5be27d149e032b",
+          "error": null
+        },
+        "holopress-merge5-edit": {
+          "ok": true,
+          "bytes": 707131,
+          "enc_s": 2.3097,
+          "dec_s": 0.1414,
+          "sha256": "ff5dc50a7edac102f17abf453c4a6169748a2f31eb22102a7d5be27d149e032b",
+          "error": null
+        },
+        "holopress-pr1-fast": {
+          "ok": true,
+          "bytes": 707131,
+          "enc_s": 7.5525,
+          "dec_s": 0.1196,
+          "sha256": "ff5dc50a7edac102f17abf453c4a6169748a2f31eb22102a7d5be27d149e032b",
+          "error": null
+        },
+        "holopress-pr1-default": {
+          "ok": true,
+          "bytes": 690483,
+          "enc_s": 130.0616,
+          "dec_s": 0.5973,
+          "sha256": "ff5dc50a7edac102f17abf453c4a6169748a2f31eb22102a7d5be27d149e032b",
+          "error": null
+        },
+        "webp-lossless": {
+          "ok": true,
+          "bytes": 701896,
+          "enc_s": 9.363,
+          "dec_s": 0.3162,
+          "sha256": "ff5dc50a7edac102f17abf453c4a6169748a2f31eb22102a7d5be27d149e032b"
+        },
+        "jxl-e9": {
+          "ok": true,
+          "bytes": 710564,
+          "enc_s": 0.9754,
+          "dec_s": 0.0991,
+          "sha256": "ff5dc50a7edac102f17abf453c4a6169748a2f31eb22102a7d5be27d149e032b"
+        }
+      },
+      "vs_holopress_default": "win",
+      "vs_holopress_fast": "win"
+    },
+    {
+      "id": "sipi-7.1.03",
+      "class": "photo",
+      "split": "held_out",
+      "width": 512,
+      "height": 512,
+      "sha256_rgba": "d66e6c1b928a63f50af08b046d30f54baaace146694796800efaaa019fef81b0",
+      "codecs": {
+        "holopress-grok": {
+          "ok": true,
+          "bytes": 144356,
+          "enc_s": 16.3499,
+          "dec_s": 0.0089,
+          "sha256": "d66e6c1b928a63f50af08b046d30f54baaace146694796800efaaa019fef81b0"
+        },
+        "holopress-grok-fast": {
+          "ok": true,
+          "bytes": 144356,
+          "enc_s": 2.659,
+          "dec_s": 0.0089,
+          "sha256": "d66e6c1b928a63f50af08b046d30f54baaace146694796800efaaa019fef81b0"
+        },
+        "holopress-fast": {
+          "ok": true,
+          "bytes": 156215,
+          "enc_s": 1.5702,
+          "dec_s": 0.1249,
+          "sha256": "d66e6c1b928a63f50af08b046d30f54baaace146694796800efaaa019fef81b0",
+          "error": null
+        },
+        "holopress-default": {
+          "ok": true,
+          "bytes": 147952,
+          "enc_s": 33.4609,
+          "dec_s": 0.1002,
+          "sha256": "d66e6c1b928a63f50af08b046d30f54baaace146694796800efaaa019fef81b0",
+          "error": null
+        },
+        "holopress-merge5-fast": {
+          "ok": true,
+          "bytes": 142977,
+          "enc_s": 2.5773,
+          "dec_s": 0.0211,
+          "sha256": "d66e6c1b928a63f50af08b046d30f54baaace146694796800efaaa019fef81b0",
+          "error": null
+        },
+        "holopress-merge5-archive": {
+          "ok": true,
+          "bytes": 138346,
+          "enc_s": 31.9655,
+          "dec_s": 0.0197,
+          "sha256": "d66e6c1b928a63f50af08b046d30f54baaace146694796800efaaa019fef81b0",
+          "error": null
+        },
+        "holopress-merge5-edit": {
+          "ok": true,
+          "bytes": 143674,
+          "enc_s": 0.5967,
+          "dec_s": 0.0125,
+          "sha256": "d66e6c1b928a63f50af08b046d30f54baaace146694796800efaaa019fef81b0",
+          "error": null
+        },
+        "holopress-pr1-fast": {
+          "ok": true,
+          "bytes": 156215,
+          "enc_s": 1.7651,
+          "dec_s": 0.1133,
+          "sha256": "d66e6c1b928a63f50af08b046d30f54baaace146694796800efaaa019fef81b0",
+          "error": null
+        },
+        "holopress-pr1-default": {
+          "ok": true,
+          "bytes": 147747,
+          "enc_s": 34.7059,
+          "dec_s": 0.1575,
+          "sha256": "d66e6c1b928a63f50af08b046d30f54baaace146694796800efaaa019fef81b0",
+          "error": null
+        },
+        "webp-lossless": {
+          "ok": true,
+          "bytes": 130222,
+          "enc_s": 2.5606,
+          "dec_s": 0.0611,
+          "sha256": "d66e6c1b928a63f50af08b046d30f54baaace146694796800efaaa019fef81b0"
+        },
+        "jxl-e9": {
+          "ok": true,
+          "bytes": 125750,
+          "enc_s": 0.2752,
+          "dec_s": 0.0259,
+          "sha256": "d66e6c1b928a63f50af08b046d30f54baaace146694796800efaaa019fef81b0"
+        }
+      },
+      "vs_holopress_default": "win",
+      "vs_holopress_fast": "win"
+    },
+    {
+      "id": "grandcanyon",
+      "class": "photo",
+      "split": "held_out",
+      "width": 1280,
+      "height": 1711,
+      "sha256_rgba": "2b20024fc2f0d41384297a6efcecbaf255e31c79bd399ed0ad4ae0824c97d83b",
+      "codecs": {
+        "holopress-grok": {
+          "ok": true,
+          "bytes": 2120691,
+          "enc_s": 282.8347,
+          "dec_s": 24.2809,
+          "sha256": "2b20024fc2f0d41384297a6efcecbaf255e31c79bd399ed0ad4ae0824c97d83b"
+        },
+        "holopress-grok-fast": {
+          "ok": true,
+          "bytes": 2122452,
+          "enc_s": 39.1339,
+          "dec_s": 19.7239,
+          "sha256": "2b20024fc2f0d41384297a6efcecbaf255e31c79bd399ed0ad4ae0824c97d83b"
+        },
+        "holopress-fast": {
+          "ok": true,
+          "bytes": 2237861,
+          "enc_s": 13.9182,
+          "dec_s": 0.5746,
+          "sha256": "2b20024fc2f0d41384297a6efcecbaf255e31c79bd399ed0ad4ae0824c97d83b",
+          "error": null
+        },
+        "holopress-default": {
+          "ok": true,
+          "bytes": 2237861,
+          "enc_s": 224.559,
+          "dec_s": 0.5137,
+          "sha256": "2b20024fc2f0d41384297a6efcecbaf255e31c79bd399ed0ad4ae0824c97d83b",
+          "error": null
+        },
+        "holopress-merge5-fast": {
+          "ok": true,
+          "bytes": 2186227,
+          "enc_s": 23.5002,
+          "dec_s": 1.4362,
+          "sha256": "2b20024fc2f0d41384297a6efcecbaf255e31c79bd399ed0ad4ae0824c97d83b",
+          "error": null
+        },
+        "holopress-merge5-archive": {
+          "ok": true,
+          "bytes": 2177707,
+          "enc_s": 106.1024,
+          "dec_s": 0.8047,
+          "sha256": "2b20024fc2f0d41384297a6efcecbaf255e31c79bd399ed0ad4ae0824c97d83b",
+          "error": null
+        },
+        "holopress-merge5-edit": {
+          "ok": true,
+          "bytes": 2261598,
+          "enc_s": 1.7291,
+          "dec_s": 0.5707,
+          "sha256": "2b20024fc2f0d41384297a6efcecbaf255e31c79bd399ed0ad4ae0824c97d83b",
+          "error": null
+        },
+        "holopress-pr1-fast": {
+          "ok": true,
+          "bytes": 2237861,
+          "enc_s": 16.5786,
+          "dec_s": 0.5581,
+          "sha256": "2b20024fc2f0d41384297a6efcecbaf255e31c79bd399ed0ad4ae0824c97d83b",
+          "error": null
+        },
+        "holopress-pr1-default": {
+          "ok": true,
+          "bytes": 2237861,
+          "enc_s": 246.3302,
+          "dec_s": 0.5571,
+          "sha256": "2b20024fc2f0d41384297a6efcecbaf255e31c79bd399ed0ad4ae0824c97d83b",
+          "error": null
+        },
+        "webp-lossless": {
+          "ok": true,
+          "bytes": 2483414,
+          "enc_s": 28.5572,
+          "dec_s": 0.6502,
+          "sha256": "2b20024fc2f0d41384297a6efcecbaf255e31c79bd399ed0ad4ae0824c97d83b"
+        },
+        "jxl-e9": {
+          "ok": true,
+          "bytes": 2125837,
+          "enc_s": 3.2677,
+          "dec_s": 0.3124,
+          "sha256": "2b20024fc2f0d41384297a6efcecbaf255e31c79bd399ed0ad4ae0824c97d83b"
+        }
+      },
+      "vs_holopress_default": "win",
+      "vs_holopress_fast": "win"
+    },
+    {
+      "id": "niagara",
+      "class": "photo",
+      "split": "held_out",
+      "width": 1280,
+      "height": 960,
+      "sha256_rgba": "49fe9f32a4bac22f73a701c730313e0b1ee5f13e2d9f8f556bcb055dcd13384d",
+      "codecs": {
+        "holopress-grok": {
+          "ok": true,
+          "bytes": 1159458,
+          "enc_s": 134.3765,
+          "dec_s": 11.8363,
+          "sha256": "49fe9f32a4bac22f73a701c730313e0b1ee5f13e2d9f8f556bcb055dcd13384d"
+        },
+        "holopress-grok-fast": {
+          "ok": true,
+          "bytes": 1160812,
+          "enc_s": 19.3971,
+          "dec_s": 9.6871,
+          "sha256": "49fe9f32a4bac22f73a701c730313e0b1ee5f13e2d9f8f556bcb055dcd13384d"
+        },
+        "holopress-fast": {
+          "ok": true,
+          "bytes": 1236050,
+          "enc_s": 7.2993,
+          "dec_s": 0.283,
+          "sha256": "49fe9f32a4bac22f73a701c730313e0b1ee5f13e2d9f8f556bcb055dcd13384d",
+          "error": null
+        },
+        "holopress-default": {
+          "ok": true,
+          "bytes": 1236050,
+          "enc_s": 127.6345,
+          "dec_s": 0.3632,
+          "sha256": "49fe9f32a4bac22f73a701c730313e0b1ee5f13e2d9f8f556bcb055dcd13384d",
+          "error": null
+        },
+        "holopress-merge5-fast": {
+          "ok": true,
+          "bytes": 1186598,
+          "enc_s": 13.3348,
+          "dec_s": 0.8472,
+          "sha256": "49fe9f32a4bac22f73a701c730313e0b1ee5f13e2d9f8f556bcb055dcd13384d",
+          "error": null
+        },
+        "holopress-merge5-archive": {
+          "ok": true,
+          "bytes": 1181722,
+          "enc_s": 60.9514,
+          "dec_s": 0.4806,
+          "sha256": "49fe9f32a4bac22f73a701c730313e0b1ee5f13e2d9f8f556bcb055dcd13384d",
+          "error": null
+        },
+        "holopress-merge5-edit": {
+          "ok": true,
+          "bytes": 1239724,
+          "enc_s": 0.932,
+          "dec_s": 0.3545,
+          "sha256": "49fe9f32a4bac22f73a701c730313e0b1ee5f13e2d9f8f556bcb055dcd13384d",
+          "error": null
+        },
+        "holopress-pr1-fast": {
+          "ok": true,
+          "bytes": 1236050,
+          "enc_s": 8.5751,
+          "dec_s": 0.2836,
+          "sha256": "49fe9f32a4bac22f73a701c730313e0b1ee5f13e2d9f8f556bcb055dcd13384d",
+          "error": null
+        },
+        "holopress-pr1-default": {
+          "ok": true,
+          "bytes": 1236050,
+          "enc_s": 136.5809,
+          "dec_s": 0.2864,
+          "sha256": "49fe9f32a4bac22f73a701c730313e0b1ee5f13e2d9f8f556bcb055dcd13384d",
+          "error": null
+        },
+        "webp-lossless": {
+          "ok": true,
+          "bytes": 1378538,
+          "enc_s": 11.5246,
+          "dec_s": 0.3719,
+          "sha256": "49fe9f32a4bac22f73a701c730313e0b1ee5f13e2d9f8f556bcb055dcd13384d"
+        },
+        "jxl-e9": {
+          "ok": true,
+          "bytes": 1150721,
+          "enc_s": 1.8148,
+          "dec_s": 0.1772,
+          "sha256": "49fe9f32a4bac22f73a701c730313e0b1ee5f13e2d9f8f556bcb055dcd13384d"
+        }
+      },
+      "vs_holopress_default": "win",
+      "vs_holopress_fast": "win"
+    },
+    {
+      "id": "aurora",
+      "class": "photo",
+      "split": "held_out",
+      "width": 1024,
+      "height": 683,
+      "sha256_rgba": "b27af5b351bfe543077946dba0fdcf9067b9a97fadcf928e47e7064617644678",
+      "codecs": {
+        "holopress-grok": {
+          "ok": true,
+          "bytes": 693309,
+          "enc_s": 80.5085,
+          "dec_s": 8.8522,
+          "sha256": "b27af5b351bfe543077946dba0fdcf9067b9a97fadcf928e47e7064617644678"
+        },
+        "holopress-grok-fast": {
+          "ok": true,
+          "bytes": 693895,
+          "enc_s": 11.8249,
+          "dec_s": 7.1606,
+          "sha256": "b27af5b351bfe543077946dba0fdcf9067b9a97fadcf928e47e7064617644678"
+        },
+        "holopress-fast": {
+          "ok": true,
+          "bytes": 722381,
+          "enc_s": 3.6231,
+          "dec_s": 0.4924,
+          "sha256": "b27af5b351bfe543077946dba0fdcf9067b9a97fadcf928e47e7064617644678",
+          "error": null
+        },
+        "holopress-default": {
+          "ok": true,
+          "bytes": 711652,
+          "enc_s": 67.765,
+          "dec_s": 0.3814,
+          "sha256": "b27af5b351bfe543077946dba0fdcf9067b9a97fadcf928e47e7064617644678",
+          "error": null
+        },
+        "holopress-merge5-fast": {
+          "ok": true,
+          "bytes": 683861,
+          "enc_s": 10.6811,
+          "dec_s": 0.2724,
+          "sha256": "b27af5b351bfe543077946dba0fdcf9067b9a97fadcf928e47e7064617644678",
+          "error": null
+        },
+        "holopress-merge5-archive": {
+          "ok": true,
+          "bytes": 677566,
+          "enc_s": 34.9429,
+          "dec_s": 0.2409,
+          "sha256": "b27af5b351bfe543077946dba0fdcf9067b9a97fadcf928e47e7064617644678",
+          "error": null
+        },
+        "holopress-merge5-edit": {
+          "ok": true,
+          "bytes": 727907,
+          "enc_s": 0.4578,
+          "dec_s": 0.1314,
+          "sha256": "b27af5b351bfe543077946dba0fdcf9067b9a97fadcf928e47e7064617644678",
+          "error": null
+        },
+        "holopress-pr1-fast": {
+          "ok": true,
+          "bytes": 722381,
+          "enc_s": 5.0617,
+          "dec_s": 0.564,
+          "sha256": "b27af5b351bfe543077946dba0fdcf9067b9a97fadcf928e47e7064617644678",
+          "error": null
+        },
+        "holopress-pr1-default": {
+          "ok": true,
+          "bytes": 680321,
+          "enc_s": 73.8565,
+          "dec_s": 0.4844,
+          "sha256": "b27af5b351bfe543077946dba0fdcf9067b9a97fadcf928e47e7064617644678",
+          "error": null
+        },
+        "webp-lossless": {
+          "ok": true,
+          "bytes": 741894,
+          "enc_s": 4.4467,
+          "dec_s": 0.1953,
+          "sha256": "b27af5b351bfe543077946dba0fdcf9067b9a97fadcf928e47e7064617644678"
+        },
+        "jxl-e9": {
+          "ok": true,
+          "bytes": 665283,
+          "enc_s": 0.8742,
+          "dec_s": 0.1014,
+          "sha256": "b27af5b351bfe543077946dba0fdcf9067b9a97fadcf928e47e7064617644678"
+        }
+      },
+      "vs_holopress_default": "win",
+      "vs_holopress_fast": "win"
+    },
+    {
+      "id": "pearl",
+      "class": "artwork",
+      "split": "held_out",
+      "width": 1280,
+      "height": 1514,
+      "sha256_rgba": "75375337dbc9f4c4c2068be38fe51656235d35b4f5036565f5afd72913221870",
+      "codecs": {
+        "holopress-grok": {
+          "ok": true,
+          "bytes": 1755468,
+          "enc_s": 219.8118,
+          "dec_s": 21.8737,
+          "sha256": "75375337dbc9f4c4c2068be38fe51656235d35b4f5036565f5afd72913221870"
+        },
+        "holopress-grok-fast": {
+          "ok": true,
+          "bytes": 1759488,
+          "enc_s": 31.6228,
+          "dec_s": 17.7843,
+          "sha256": "75375337dbc9f4c4c2068be38fe51656235d35b4f5036565f5afd72913221870"
+        },
+        "holopress-fast": {
+          "ok": true,
+          "bytes": 1848699,
+          "enc_s": 11.9344,
+          "dec_s": 0.3615,
+          "sha256": "75375337dbc9f4c4c2068be38fe51656235d35b4f5036565f5afd72913221870",
+          "error": null
+        },
+        "holopress-default": {
+          "ok": true,
+          "bytes": 1848699,
+          "enc_s": 226.2834,
+          "dec_s": 0.4278,
+          "sha256": "75375337dbc9f4c4c2068be38fe51656235d35b4f5036565f5afd72913221870",
+          "error": null
+        },
+        "holopress-merge5-fast": {
+          "ok": true,
+          "bytes": 1817667,
+          "enc_s": 18.8789,
+          "dec_s": 0.6762,
+          "sha256": "75375337dbc9f4c4c2068be38fe51656235d35b4f5036565f5afd72913221870",
+          "error": null
+        },
+        "holopress-merge5-archive": {
+          "ok": true,
+          "bytes": 1809543,
+          "enc_s": 70.7528,
+          "dec_s": 0.7045,
+          "sha256": "75375337dbc9f4c4c2068be38fe51656235d35b4f5036565f5afd72913221870",
+          "error": null
+        },
+        "holopress-merge5-edit": {
+          "ok": true,
+          "bytes": 1877846,
+          "enc_s": 1.2793,
+          "dec_s": 0.4186,
+          "sha256": "75375337dbc9f4c4c2068be38fe51656235d35b4f5036565f5afd72913221870",
+          "error": null
+        },
+        "holopress-pr1-fast": {
+          "ok": true,
+          "bytes": 1848699,
+          "enc_s": 13.9433,
+          "dec_s": 0.3672,
+          "sha256": "75375337dbc9f4c4c2068be38fe51656235d35b4f5036565f5afd72913221870",
+          "error": null
+        },
+        "holopress-pr1-default": {
+          "ok": true,
+          "bytes": 1848699,
+          "enc_s": 240.8796,
+          "dec_s": 0.4724,
+          "sha256": "75375337dbc9f4c4c2068be38fe51656235d35b4f5036565f5afd72913221870",
+          "error": null
+        },
+        "webp-lossless": {
+          "ok": true,
+          "bytes": 1968658,
+          "enc_s": 31.9012,
+          "dec_s": 0.5324,
+          "sha256": "75375337dbc9f4c4c2068be38fe51656235d35b4f5036565f5afd72913221870"
+        },
+        "jxl-e9": {
+          "ok": true,
+          "bytes": 1971900,
+          "enc_s": 3.3274,
+          "dec_s": 0.2598,
+          "sha256": "75375337dbc9f4c4c2068be38fe51656235d35b4f5036565f5afd72913221870"
+        }
+      },
+      "vs_holopress_default": "win",
+      "vs_holopress_fast": "win"
+    },
+    {
+      "id": "nightwatch",
+      "class": "artwork",
+      "split": "held_out",
+      "width": 1280,
+      "height": 1072,
+      "sha256_rgba": "7777ad8ca28c7b5963631fcd8a6c66b032e7a31bd0b9900e760fc09c6538a1b4",
+      "codecs": {
+        "holopress-grok": {
+          "ok": true,
+          "bytes": 907971,
+          "enc_s": 152.9224,
+          "dec_s": 14.2514,
+          "sha256": "7777ad8ca28c7b5963631fcd8a6c66b032e7a31bd0b9900e760fc09c6538a1b4"
+        },
+        "holopress-grok-fast": {
+          "ok": true,
+          "bytes": 908581,
+          "enc_s": 21.8984,
+          "dec_s": 11.6037,
+          "sha256": "7777ad8ca28c7b5963631fcd8a6c66b032e7a31bd0b9900e760fc09c6538a1b4"
+        },
+        "holopress-fast": {
+          "ok": true,
+          "bytes": 957329,
+          "enc_s": 8.3009,
+          "dec_s": 0.3303,
+          "sha256": "7777ad8ca28c7b5963631fcd8a6c66b032e7a31bd0b9900e760fc09c6538a1b4",
+          "error": null
+        },
+        "holopress-default": {
+          "ok": true,
+          "bytes": 957329,
+          "enc_s": 162.1118,
+          "dec_s": 0.3617,
+          "sha256": "7777ad8ca28c7b5963631fcd8a6c66b032e7a31bd0b9900e760fc09c6538a1b4",
+          "error": null
+        },
+        "holopress-merge5-fast": {
+          "ok": true,
+          "bytes": 912012,
+          "enc_s": 13.2167,
+          "dec_s": 0.7655,
+          "sha256": "7777ad8ca28c7b5963631fcd8a6c66b032e7a31bd0b9900e760fc09c6538a1b4",
+          "error": null
+        },
+        "holopress-merge5-archive": {
+          "ok": true,
+          "bytes": 910372,
+          "enc_s": 42.7086,
+          "dec_s": 0.4394,
+          "sha256": "7777ad8ca28c7b5963631fcd8a6c66b032e7a31bd0b9900e760fc09c6538a1b4",
+          "error": null
+        },
+        "holopress-merge5-edit": {
+          "ok": true,
+          "bytes": 957329,
+          "enc_s": 0.8426,
+          "dec_s": 0.2988,
+          "sha256": "7777ad8ca28c7b5963631fcd8a6c66b032e7a31bd0b9900e760fc09c6538a1b4",
+          "error": null
+        },
+        "holopress-pr1-fast": {
+          "ok": true,
+          "bytes": 957329,
+          "enc_s": 9.6503,
+          "dec_s": 0.3306,
+          "sha256": "7777ad8ca28c7b5963631fcd8a6c66b032e7a31bd0b9900e760fc09c6538a1b4",
+          "error": null
+        },
+        "holopress-pr1-default": {
+          "ok": true,
+          "bytes": 957329,
+          "enc_s": 175.6656,
+          "dec_s": 0.3298,
+          "sha256": "7777ad8ca28c7b5963631fcd8a6c66b032e7a31bd0b9900e760fc09c6538a1b4",
+          "error": null
+        },
+        "webp-lossless": {
+          "ok": true,
+          "bytes": 1070696,
+          "enc_s": 14.0319,
+          "dec_s": 0.4128,
+          "sha256": "7777ad8ca28c7b5963631fcd8a6c66b032e7a31bd0b9900e760fc09c6538a1b4"
+        },
+        "jxl-e9": {
+          "ok": true,
+          "bytes": 900464,
+          "enc_s": 1.7283,
+          "dec_s": 0.1872,
+          "sha256": "7777ad8ca28c7b5963631fcd8a6c66b032e7a31bd0b9900e760fc09c6538a1b4"
+        }
+      },
+      "vs_holopress_default": "win",
+      "vs_holopress_fast": "win"
+    },
+    {
+      "id": "venus",
+      "class": "artwork",
+      "split": "held_out",
+      "width": 1280,
+      "height": 804,
+      "sha256_rgba": "ebde60c19f6e283045ea333c2835a38d6befbbcc6cfd79a372b416f48333f06c",
+      "codecs": {
+        "holopress-grok": {
+          "ok": true,
+          "bytes": 1320279,
+          "enc_s": 128.9929,
+          "dec_s": 12.9705,
+          "sha256": "ebde60c19f6e283045ea333c2835a38d6befbbcc6cfd79a372b416f48333f06c"
+        },
+        "holopress-grok-fast": {
+          "ok": true,
+          "bytes": 1321916,
+          "enc_s": 19.2792,
+          "dec_s": 10.5112,
+          "sha256": "ebde60c19f6e283045ea333c2835a38d6befbbcc6cfd79a372b416f48333f06c"
+        },
+        "holopress-fast": {
+          "ok": true,
+          "bytes": 1416119,
+          "enc_s": 6.0371,
+          "dec_s": 0.2325,
+          "sha256": "ebde60c19f6e283045ea333c2835a38d6befbbcc6cfd79a372b416f48333f06c",
+          "error": null
+        },
+        "holopress-default": {
+          "ok": true,
+          "bytes": 1391467,
+          "enc_s": 102.3081,
+          "dec_s": 0.7284,
+          "sha256": "ebde60c19f6e283045ea333c2835a38d6befbbcc6cfd79a372b416f48333f06c",
+          "error": null
+        },
+        "holopress-merge5-fast": {
+          "ok": true,
+          "bytes": 1339771,
+          "enc_s": 17.3781,
+          "dec_s": 0.5484,
+          "sha256": "ebde60c19f6e283045ea333c2835a38d6befbbcc6cfd79a372b416f48333f06c",
+          "error": null
+        },
+        "holopress-merge5-archive": {
+          "ok": true,
+          "bytes": 1335766,
+          "enc_s": 56.5441,
+          "dec_s": 0.3918,
+          "sha256": "ebde60c19f6e283045ea333c2835a38d6befbbcc6cfd79a372b416f48333f06c",
+          "error": null
+        },
+        "holopress-merge5-edit": {
+          "ok": true,
+          "bytes": 1416630,
+          "enc_s": 0.6569,
+          "dec_s": 0.3206,
+          "sha256": "ebde60c19f6e283045ea333c2835a38d6befbbcc6cfd79a372b416f48333f06c",
+          "error": null
+        },
+        "holopress-pr1-fast": {
+          "ok": true,
+          "bytes": 1416119,
+          "enc_s": 7.1446,
+          "dec_s": 0.2316,
+          "sha256": "ebde60c19f6e283045ea333c2835a38d6befbbcc6cfd79a372b416f48333f06c",
+          "error": null
+        },
+        "holopress-pr1-default": {
+          "ok": true,
+          "bytes": 1391467,
+          "enc_s": 109.1712,
+          "dec_s": 0.6963,
+          "sha256": "ebde60c19f6e283045ea333c2835a38d6befbbcc6cfd79a372b416f48333f06c",
+          "error": null
+        },
+        "webp-lossless": {
+          "ok": true,
+          "bytes": 1475048,
+          "enc_s": 10.8348,
+          "dec_s": 0.3146,
+          "sha256": "ebde60c19f6e283045ea333c2835a38d6befbbcc6cfd79a372b416f48333f06c"
+        },
+        "jxl-e9": {
+          "ok": true,
+          "bytes": 1318095,
+          "enc_s": 1.911,
+          "dec_s": 0.1714,
+          "sha256": "ebde60c19f6e283045ea333c2835a38d6befbbcc6cfd79a372b416f48333f06c"
+        }
+      },
+      "vs_holopress_default": "win",
+      "vs_holopress_fast": "win"
+    },
+    {
+      "id": "gothic",
+      "class": "artwork",
+      "split": "held_out",
+      "width": 1280,
+      "height": 1545,
+      "sha256_rgba": "d052e6d099d207c00628984857d39fcd570347e50d00428643f23f53f6173c77",
+      "codecs": {
+        "holopress-grok": {
+          "ok": true,
+          "bytes": 1758235,
+          "enc_s": 216.7398,
+          "dec_s": 18.869,
+          "sha256": "d052e6d099d207c00628984857d39fcd570347e50d00428643f23f53f6173c77"
+        },
+        "holopress-grok-fast": {
+          "ok": true,
+          "bytes": 1758843,
+          "enc_s": 30.3312,
+          "dec_s": 15.3471,
+          "sha256": "d052e6d099d207c00628984857d39fcd570347e50d00428643f23f53f6173c77"
+        },
+        "holopress-fast": {
+          "ok": true,
+          "bytes": 1861570,
+          "enc_s": 11.7603,
+          "dec_s": 0.4298,
+          "sha256": "d052e6d099d207c00628984857d39fcd570347e50d00428643f23f53f6173c77",
+          "error": null
+        },
+        "holopress-default": {
+          "ok": true,
+          "bytes": 1861570,
+          "enc_s": 204.4948,
+          "dec_s": 0.4251,
+          "sha256": "d052e6d099d207c00628984857d39fcd570347e50d00428643f23f53f6173c77",
+          "error": null
+        },
+        "holopress-merge5-fast": {
+          "ok": true,
+          "bytes": 1802891,
+          "enc_s": 19.7365,
+          "dec_s": 1.2444,
+          "sha256": "d052e6d099d207c00628984857d39fcd570347e50d00428643f23f53f6173c77",
+          "error": null
+        },
+        "holopress-merge5-archive": {
+          "ok": true,
+          "bytes": 1791981,
+          "enc_s": 87.7998,
+          "dec_s": 0.7881,
+          "sha256": "d052e6d099d207c00628984857d39fcd570347e50d00428643f23f53f6173c77",
+          "error": null
+        },
+        "holopress-merge5-edit": {
+          "ok": true,
+          "bytes": 1866856,
+          "enc_s": 0.9552,
+          "dec_s": 0.4924,
+          "sha256": "d052e6d099d207c00628984857d39fcd570347e50d00428643f23f53f6173c77",
+          "error": null
+        },
+        "holopress-pr1-fast": {
+          "ok": true,
+          "bytes": 1861570,
+          "enc_s": 14.3559,
+          "dec_s": 0.4556,
+          "sha256": "d052e6d099d207c00628984857d39fcd570347e50d00428643f23f53f6173c77",
+          "error": null
+        },
+        "holopress-pr1-default": {
+          "ok": true,
+          "bytes": 1861570,
+          "enc_s": 214.4089,
+          "dec_s": 0.537,
+          "sha256": "d052e6d099d207c00628984857d39fcd570347e50d00428643f23f53f6173c77",
+          "error": null
+        },
+        "webp-lossless": {
+          "ok": true,
+          "bytes": 2105462,
+          "enc_s": 30.8304,
+          "dec_s": 0.572,
+          "sha256": "d052e6d099d207c00628984857d39fcd570347e50d00428643f23f53f6173c77"
+        },
+        "jxl-e9": {
+          "ok": true,
+          "bytes": 1763096,
+          "enc_s": 2.9737,
+          "dec_s": 0.2761,
+          "sha256": "d052e6d099d207c00628984857d39fcd570347e50d00428643f23f53f6173c77"
+        }
+      },
+      "vs_holopress_default": "win",
+      "vs_holopress_fast": "win"
+    },
+    {
+      "id": "draw401",
+      "class": "screenshot",
+      "split": "held_out",
+      "width": 925,
+      "height": 618,
+      "sha256_rgba": "3cabf20ee849c0021dd2a6680afef7c93a157efa20c8e80f496757688c6dc786",
+      "codecs": {
+        "holopress-grok": {
+          "ok": true,
+          "bytes": 28980,
+          "enc_s": 172.5463,
+          "dec_s": 0.1041,
+          "sha256": "3cabf20ee849c0021dd2a6680afef7c93a157efa20c8e80f496757688c6dc786"
+        },
+        "holopress-grok-fast": {
+          "ok": true,
+          "bytes": 29069,
+          "enc_s": 11.3237,
+          "dec_s": 0.0272,
+          "sha256": "3cabf20ee849c0021dd2a6680afef7c93a157efa20c8e80f496757688c6dc786"
+        },
+        "holopress-fast": {
+          "ok": true,
+          "bytes": 25695,
+          "enc_s": 1.6072,
+          "dec_s": 0.0216,
+          "sha256": "3cabf20ee849c0021dd2a6680afef7c93a157efa20c8e80f496757688c6dc786",
+          "error": null
+        },
+        "holopress-default": {
+          "ok": true,
+          "bytes": 24506,
+          "enc_s": 64.5755,
+          "dec_s": 0.0176,
+          "sha256": "3cabf20ee849c0021dd2a6680afef7c93a157efa20c8e80f496757688c6dc786",
+          "error": null
+        },
+        "holopress-merge5-fast": {
+          "ok": true,
+          "bytes": 26181,
+          "enc_s": 0.6919,
+          "dec_s": 0.0153,
+          "sha256": "3cabf20ee849c0021dd2a6680afef7c93a157efa20c8e80f496757688c6dc786",
+          "error": null
+        },
+        "holopress-merge5-archive": {
+          "ok": true,
+          "bytes": 25695,
+          "enc_s": 2.2446,
+          "dec_s": 0.0154,
+          "sha256": "3cabf20ee849c0021dd2a6680afef7c93a157efa20c8e80f496757688c6dc786",
+          "error": null
+        },
+        "holopress-merge5-edit": {
+          "ok": true,
+          "bytes": 32459,
+          "enc_s": 0.6033,
+          "dec_s": 0.016,
+          "sha256": "3cabf20ee849c0021dd2a6680afef7c93a157efa20c8e80f496757688c6dc786",
+          "error": null
+        },
+        "holopress-pr1-fast": {
+          "ok": true,
+          "bytes": 25695,
+          "enc_s": 2.1488,
+          "dec_s": 0.0206,
+          "sha256": "3cabf20ee849c0021dd2a6680afef7c93a157efa20c8e80f496757688c6dc786",
+          "error": null
+        },
+        "holopress-pr1-default": {
+          "ok": true,
+          "bytes": 24506,
+          "enc_s": 71.1362,
+          "dec_s": 0.0167,
+          "sha256": "3cabf20ee849c0021dd2a6680afef7c93a157efa20c8e80f496757688c6dc786",
+          "error": null
+        },
+        "webp-lossless": {
+          "ok": true,
+          "bytes": 26044,
+          "enc_s": 1.2363,
+          "dec_s": 0.0314,
+          "sha256": "3cabf20ee849c0021dd2a6680afef7c93a157efa20c8e80f496757688c6dc786"
+        },
+        "jxl-e9": {
+          "ok": true,
+          "bytes": 39967,
+          "enc_s": 0.4086,
+          "dec_s": 0.0376,
+          "sha256": "3cabf20ee849c0021dd2a6680afef7c93a157efa20c8e80f496757688c6dc786"
+        }
+      },
+      "vs_holopress_default": "loss",
+      "vs_holopress_fast": "loss"
+    },
+    {
+      "id": "draw64",
+      "class": "screenshot",
+      "split": "held_out",
+      "width": 1400,
+      "height": 801,
+      "sha256_rgba": "824c4f361493d29fe93f160a8daa0ed883694204816d7d2767794d82a8b96cec",
+      "codecs": {
+        "holopress-grok": {
+          "ok": true,
+          "bytes": 144673,
+          "enc_s": 293.4465,
+          "dec_s": 0.1713,
+          "sha256": "824c4f361493d29fe93f160a8daa0ed883694204816d7d2767794d82a8b96cec"
+        },
+        "holopress-grok-fast": {
+          "ok": true,
+          "bytes": 157174,
+          "enc_s": 16.1669,
+          "dec_s": 0.0305,
+          "sha256": "824c4f361493d29fe93f160a8daa0ed883694204816d7d2767794d82a8b96cec"
+        },
+        "holopress-fast": {
+          "ok": true,
+          "bytes": 105166,
+          "enc_s": 3.4844,
+          "dec_s": 0.0637,
+          "sha256": "824c4f361493d29fe93f160a8daa0ed883694204816d7d2767794d82a8b96cec",
+          "error": null
+        },
+        "holopress-default": {
+          "ok": true,
+          "bytes": 102769,
+          "enc_s": 121.0505,
+          "dec_s": 0.0704,
+          "sha256": "824c4f361493d29fe93f160a8daa0ed883694204816d7d2767794d82a8b96cec",
+          "error": null
+        },
+        "holopress-merge5-fast": {
+          "ok": true,
+          "bytes": 107235,
+          "enc_s": 1.5367,
+          "dec_s": 0.0584,
+          "sha256": "824c4f361493d29fe93f160a8daa0ed883694204816d7d2767794d82a8b96cec",
+          "error": null
+        },
+        "holopress-merge5-archive": {
+          "ok": true,
+          "bytes": 104500,
+          "enc_s": 15.9232,
+          "dec_s": 0.2313,
+          "sha256": "824c4f361493d29fe93f160a8daa0ed883694204816d7d2767794d82a8b96cec",
+          "error": null
+        },
+        "holopress-merge5-edit": {
+          "ok": true,
+          "bytes": 151344,
+          "enc_s": 1.0393,
+          "dec_s": 0.0396,
+          "sha256": "824c4f361493d29fe93f160a8daa0ed883694204816d7d2767794d82a8b96cec",
+          "error": null
+        },
+        "holopress-pr1-fast": {
+          "ok": true,
+          "bytes": 105166,
+          "enc_s": 4.7172,
+          "dec_s": 0.0649,
+          "sha256": "824c4f361493d29fe93f160a8daa0ed883694204816d7d2767794d82a8b96cec",
+          "error": null
+        },
+        "holopress-pr1-default": {
+          "ok": true,
+          "bytes": 102769,
+          "enc_s": 131.9797,
+          "dec_s": 0.0546,
+          "sha256": "824c4f361493d29fe93f160a8daa0ed883694204816d7d2767794d82a8b96cec",
+          "error": null
+        },
+        "webp-lossless": {
+          "ok": true,
+          "bytes": 113380,
+          "enc_s": 2.5408,
+          "dec_s": 0.0574,
+          "sha256": "824c4f361493d29fe93f160a8daa0ed883694204816d7d2767794d82a8b96cec"
+        },
+        "jxl-e9": {
+          "ok": true,
+          "bytes": 196638,
+          "enc_s": 1.0659,
+          "dec_s": 0.0853,
+          "sha256": "824c4f361493d29fe93f160a8daa0ed883694204816d7d2767794d82a8b96cec"
+        }
+      },
+      "vs_holopress_default": "loss",
+      "vs_holopress_fast": "loss"
+    },
+    {
+      "id": "lodraw",
+      "class": "screenshot",
+      "split": "held_out",
+      "width": 1316,
+      "height": 768,
+      "sha256_rgba": "e8e19d8687d2039f24bf51b65d24f318185fa8eabdbccc448934f773e17068b8",
+      "codecs": {
+        "holopress-grok": {
+          "ok": true,
+          "bytes": 435125,
+          "enc_s": 125.373,
+          "dec_s": 16.4644,
+          "sha256": "e8e19d8687d2039f24bf51b65d24f318185fa8eabdbccc448934f773e17068b8"
+        },
+        "holopress-grok-fast": {
+          "ok": true,
+          "bytes": 436073,
+          "enc_s": 17.8787,
+          "dec_s": 13.2729,
+          "sha256": "e8e19d8687d2039f24bf51b65d24f318185fa8eabdbccc448934f773e17068b8"
+        },
+        "holopress-fast": {
+          "ok": true,
+          "bytes": 325058,
+          "enc_s": 3.8388,
+          "dec_s": 0.0487,
+          "sha256": "e8e19d8687d2039f24bf51b65d24f318185fa8eabdbccc448934f773e17068b8",
+          "error": null
+        },
+        "holopress-default": {
+          "ok": true,
+          "bytes": 315901,
+          "enc_s": 100.3147,
+          "dec_s": 0.1319,
+          "sha256": "e8e19d8687d2039f24bf51b65d24f318185fa8eabdbccc448934f773e17068b8",
+          "error": null
+        },
+        "holopress-merge5-fast": {
+          "ok": true,
+          "bytes": 331616,
+          "enc_s": 4.498,
+          "dec_s": 0.0984,
+          "sha256": "e8e19d8687d2039f24bf51b65d24f318185fa8eabdbccc448934f773e17068b8",
+          "error": null
+        },
+        "holopress-merge5-archive": {
+          "ok": true,
+          "bytes": 321642,
+          "enc_s": 18.8478,
+          "dec_s": 0.3091,
+          "sha256": "e8e19d8687d2039f24bf51b65d24f318185fa8eabdbccc448934f773e17068b8",
+          "error": null
+        },
+        "holopress-merge5-edit": {
+          "ok": true,
+          "bytes": 500615,
+          "enc_s": 0.3939,
+          "dec_s": 0.1802,
+          "sha256": "e8e19d8687d2039f24bf51b65d24f318185fa8eabdbccc448934f773e17068b8",
+          "error": null
+        },
+        "holopress-pr1-fast": {
+          "ok": true,
+          "bytes": 325058,
+          "enc_s": 4.9615,
+          "dec_s": 0.0564,
+          "sha256": "e8e19d8687d2039f24bf51b65d24f318185fa8eabdbccc448934f773e17068b8",
+          "error": null
+        },
+        "holopress-pr1-default": {
+          "ok": true,
+          "bytes": 315901,
+          "enc_s": 109.749,
+          "dec_s": 0.1573,
+          "sha256": "e8e19d8687d2039f24bf51b65d24f318185fa8eabdbccc448934f773e17068b8",
+          "error": null
+        },
+        "webp-lossless": {
+          "ok": true,
+          "bytes": 364108,
+          "enc_s": 3.8434,
+          "dec_s": 0.0707,
+          "sha256": "e8e19d8687d2039f24bf51b65d24f318185fa8eabdbccc448934f773e17068b8"
+        },
+        "jxl-e9": {
+          "ok": true,
+          "bytes": 475535,
+          "enc_s": 1.6431,
+          "dec_s": 0.1074,
+          "sha256": "e8e19d8687d2039f24bf51b65d24f318185fa8eabdbccc448934f773e17068b8"
+        }
+      },
+      "vs_holopress_default": "loss",
+      "vs_holopress_fast": "loss"
+    },
+    {
+      "id": "draw712",
+      "class": "screenshot",
+      "split": "held_out",
+      "width": 2356,
+      "height": 1488,
+      "sha256_rgba": "d011b0b1f5ef91e82301ffe358fe398873dd2b27e3f3a926278c21f6eceb7bd3",
+      "codecs": {
+        "holopress-grok": {
+          "ok": true,
+          "bytes": 197358,
+          "enc_s": 802.9423,
+          "dec_s": 40.9341,
+          "sha256": "d011b0b1f5ef91e82301ffe358fe398873dd2b27e3f3a926278c21f6eceb7bd3"
+        },
+        "holopress-grok-fast": {
+          "ok": true,
+          "bytes": 198006,
+          "enc_s": 41.5507,
+          "dec_s": 32.934,
+          "sha256": "d011b0b1f5ef91e82301ffe358fe398873dd2b27e3f3a926278c21f6eceb7bd3"
+        },
+        "holopress-fast": {
+          "ok": true,
+          "bytes": 186461,
+          "enc_s": 9.4722,
+          "dec_s": 0.1593,
+          "sha256": "d011b0b1f5ef91e82301ffe358fe398873dd2b27e3f3a926278c21f6eceb7bd3",
+          "error": null
+        },
+        "holopress-default": {
+          "ok": true,
+          "bytes": 177399,
+          "enc_s": 408.4906,
+          "dec_s": 0.2151,
+          "sha256": "d011b0b1f5ef91e82301ffe358fe398873dd2b27e3f3a926278c21f6eceb7bd3",
+          "error": null
+        },
+        "holopress-merge5-fast": {
+          "ok": true,
+          "bytes": 188805,
+          "enc_s": 8.7496,
+          "dec_s": 0.1156,
+          "sha256": "d011b0b1f5ef91e82301ffe358fe398873dd2b27e3f3a926278c21f6eceb7bd3",
+          "error": null
+        },
+        "holopress-merge5-archive": {
+          "ok": true,
+          "bytes": 186461,
+          "enc_s": 17.7694,
+          "dec_s": 0.1496,
+          "sha256": "d011b0b1f5ef91e82301ffe358fe398873dd2b27e3f3a926278c21f6eceb7bd3",
+          "error": null
+        },
+        "holopress-merge5-edit": {
+          "ok": true,
+          "bytes": 224869,
+          "enc_s": 2.6355,
+          "dec_s": 0.2912,
+          "sha256": "d011b0b1f5ef91e82301ffe358fe398873dd2b27e3f3a926278c21f6eceb7bd3",
+          "error": null
+        },
+        "holopress-pr1-fast": {
+          "ok": true,
+          "bytes": 186461,
+          "enc_s": 13.269,
+          "dec_s": 0.1535,
+          "sha256": "d011b0b1f5ef91e82301ffe358fe398873dd2b27e3f3a926278c21f6eceb7bd3",
+          "error": null
+        },
+        "holopress-pr1-default": {
+          "ok": true,
+          "bytes": 170021,
+          "enc_s": 444.1275,
+          "dec_s": 0.3839,
+          "sha256": "d011b0b1f5ef91e82301ffe358fe398873dd2b27e3f3a926278c21f6eceb7bd3",
+          "error": null
+        },
+        "webp-lossless": {
+          "ok": true,
+          "bytes": 210358,
+          "enc_s": 4.4333,
+          "dec_s": 0.169,
+          "sha256": "d011b0b1f5ef91e82301ffe358fe398873dd2b27e3f3a926278c21f6eceb7bd3"
+        },
+        "jxl-e9": {
+          "ok": true,
+          "bytes": 219276,
+          "enc_s": 2.4291,
+          "dec_s": 0.2111,
+          "sha256": "d011b0b1f5ef91e82301ffe358fe398873dd2b27e3f3a926278c21f6eceb7bd3"
+        }
+      },
+      "vs_holopress_default": "loss",
+      "vs_holopress_fast": "loss"
+    },
+    {
+      "id": "wikipedia",
+      "class": "alpha",
+      "split": "held_out",
+      "width": 960,
+      "height": 877,
+      "sha256_rgba": "174b76c23dd58cb3124707b0d812d64e6f1c2b13d35bb8be9d202982c9288fcd",
+      "codecs": {
+        "holopress-grok": {
+          "ok": true,
+          "bytes": 144681,
+          "enc_s": 246.7316,
+          "dec_s": 8.4068,
+          "sha256": "174b76c23dd58cb3124707b0d812d64e6f1c2b13d35bb8be9d202982c9288fcd"
+        },
+        "holopress-grok-fast": {
+          "ok": true,
+          "bytes": 145790,
+          "enc_s": 11.6737,
+          "dec_s": 8.6673,
+          "sha256": "174b76c23dd58cb3124707b0d812d64e6f1c2b13d35bb8be9d202982c9288fcd"
+        },
+        "holopress-fast": {
+          "ok": true,
+          "bytes": 146420,
+          "enc_s": 4.3952,
+          "dec_s": 0.0982,
+          "sha256": "174b76c23dd58cb3124707b0d812d64e6f1c2b13d35bb8be9d202982c9288fcd",
+          "error": null
+        },
+        "holopress-default": {
+          "ok": true,
+          "bytes": 146420,
+          "enc_s": 107.0365,
+          "dec_s": 0.095,
+          "sha256": "174b76c23dd58cb3124707b0d812d64e6f1c2b13d35bb8be9d202982c9288fcd",
+          "error": null
+        },
+        "holopress-merge5-fast": {
+          "ok": true,
+          "bytes": 145413,
+          "enc_s": 4.6726,
+          "dec_s": 0.1771,
+          "sha256": "174b76c23dd58cb3124707b0d812d64e6f1c2b13d35bb8be9d202982c9288fcd",
+          "error": null
+        },
+        "holopress-merge5-archive": {
+          "ok": true,
+          "bytes": 145413,
+          "enc_s": 11.0829,
+          "dec_s": 0.176,
+          "sha256": "174b76c23dd58cb3124707b0d812d64e6f1c2b13d35bb8be9d202982c9288fcd",
+          "error": null
+        },
+        "holopress-merge5-edit": {
+          "ok": true,
+          "bytes": 152455,
+          "enc_s": 1.8616,
+          "dec_s": 0.0916,
+          "sha256": "174b76c23dd58cb3124707b0d812d64e6f1c2b13d35bb8be9d202982c9288fcd",
+          "error": null
+        },
+        "holopress-pr1-fast": {
+          "ok": true,
+          "bytes": 146420,
+          "enc_s": 5.1568,
+          "dec_s": 0.0965,
+          "sha256": "174b76c23dd58cb3124707b0d812d64e6f1c2b13d35bb8be9d202982c9288fcd",
+          "error": null
+        },
+        "holopress-pr1-default": {
+          "ok": true,
+          "bytes": 146420,
+          "enc_s": 116.8338,
+          "dec_s": 0.0907,
+          "sha256": "174b76c23dd58cb3124707b0d812d64e6f1c2b13d35bb8be9d202982c9288fcd",
+          "error": null
+        },
+        "webp-lossless": {
+          "ok": true,
+          "bytes": 168384,
+          "enc_s": 2.1799,
+          "dec_s": 0.0958,
+          "sha256": "174b76c23dd58cb3124707b0d812d64e6f1c2b13d35bb8be9d202982c9288fcd"
+        },
+        "jxl-e9": {
+          "ok": true,
+          "bytes": 155651,
+          "enc_s": 1.0356,
+          "dec_s": 0.0874,
+          "sha256": "174b76c23dd58cb3124707b0d812d64e6f1c2b13d35bb8be9d202982c9288fcd"
+        }
+      },
+      "vs_holopress_default": "win",
+      "vs_holopress_fast": "win"
+    },
+    {
+      "id": "firefox",
+      "class": "alpha",
+      "split": "held_out",
+      "width": 960,
+      "height": 960,
+      "sha256_rgba": "9b23e2a37d1f14feaa224028d831e9360b67203ab31b79645e90a5eec013c7d3",
+      "codecs": {
+        "holopress-grok": {
+          "ok": true,
+          "bytes": 144313,
+          "enc_s": 367.0196,
+          "dec_s": 0.1733,
+          "sha256": "9b23e2a37d1f14feaa224028d831e9360b67203ab31b79645e90a5eec013c7d3"
+        },
+        "holopress-grok-fast": {
+          "ok": true,
+          "bytes": 165239,
+          "enc_s": 18.4834,
+          "dec_s": 14.1713,
+          "sha256": "9b23e2a37d1f14feaa224028d831e9360b67203ab31b79645e90a5eec013c7d3"
+        },
+        "holopress-fast": {
+          "ok": true,
+          "bytes": 157149,
+          "enc_s": 4.2136,
+          "dec_s": 0.1244,
+          "sha256": "9b23e2a37d1f14feaa224028d831e9360b67203ab31b79645e90a5eec013c7d3",
+          "error": null
+        },
+        "holopress-default": {
+          "ok": true,
+          "bytes": 145977,
+          "enc_s": 77.4891,
+          "dec_s": 0.1168,
+          "sha256": "9b23e2a37d1f14feaa224028d831e9360b67203ab31b79645e90a5eec013c7d3",
+          "error": null
+        },
+        "holopress-merge5-fast": {
+          "ok": true,
+          "bytes": 148826,
+          "enc_s": 3.7767,
+          "dec_s": 0.1544,
+          "sha256": "9b23e2a37d1f14feaa224028d831e9360b67203ab31b79645e90a5eec013c7d3",
+          "error": null
+        },
+        "holopress-merge5-archive": {
+          "ok": true,
+          "bytes": 145222,
+          "enc_s": 15.5924,
+          "dec_s": 0.1952,
+          "sha256": "9b23e2a37d1f14feaa224028d831e9360b67203ab31b79645e90a5eec013c7d3",
+          "error": null
+        },
+        "holopress-merge5-edit": {
+          "ok": true,
+          "bytes": 187456,
+          "enc_s": 0.3027,
+          "dec_s": 0.1111,
+          "sha256": "9b23e2a37d1f14feaa224028d831e9360b67203ab31b79645e90a5eec013c7d3",
+          "error": null
+        },
+        "holopress-pr1-fast": {
+          "ok": true,
+          "bytes": 157149,
+          "enc_s": 5.2183,
+          "dec_s": 0.1241,
+          "sha256": "9b23e2a37d1f14feaa224028d831e9360b67203ab31b79645e90a5eec013c7d3",
+          "error": null
+        },
+        "holopress-pr1-default": {
+          "ok": true,
+          "bytes": 145977,
+          "enc_s": 88.3609,
+          "dec_s": 0.1225,
+          "sha256": "9b23e2a37d1f14feaa224028d831e9360b67203ab31b79645e90a5eec013c7d3",
+          "error": null
+        },
+        "webp-lossless": {
+          "ok": true,
+          "bytes": 154554,
+          "enc_s": 3.7441,
+          "dec_s": 0.134,
+          "sha256": "9b23e2a37d1f14feaa224028d831e9360b67203ab31b79645e90a5eec013c7d3"
+        },
+        "jxl-e9": {
+          "ok": true,
+          "bytes": 118437,
+          "enc_s": 1.0246,
+          "dec_s": 0.0957,
+          "sha256": "9b23e2a37d1f14feaa224028d831e9360b67203ab31b79645e90a5eec013c7d3"
+        }
+      },
+      "vs_holopress_default": "win",
+      "vs_holopress_fast": "win"
+    },
+    {
+      "id": "kchart",
+      "class": "alpha",
+      "split": "held_out",
+      "width": 128,
+      "height": 128,
+      "sha256_rgba": "4af4a84f35d1d211bc9efd33aa0c150386ccf8919e85fcf365457ded438b3899",
+      "codecs": {
+        "holopress-grok": {
+          "ok": true,
+          "bytes": 12129,
+          "enc_s": 6.1157,
+          "dec_s": 0.2194,
+          "sha256": "4af4a84f35d1d211bc9efd33aa0c150386ccf8919e85fcf365457ded438b3899"
+        },
+        "holopress-grok-fast": {
+          "ok": true,
+          "bytes": 12176,
+          "enc_s": 0.4936,
+          "dec_s": 0.1779,
+          "sha256": "4af4a84f35d1d211bc9efd33aa0c150386ccf8919e85fcf365457ded438b3899"
+        },
+        "holopress-fast": {
+          "ok": true,
+          "bytes": 12766,
+          "enc_s": 0.2637,
+          "dec_s": 0.007,
+          "sha256": "4af4a84f35d1d211bc9efd33aa0c150386ccf8919e85fcf365457ded438b3899",
+          "error": null
+        },
+        "holopress-default": {
+          "ok": true,
+          "bytes": 11579,
+          "enc_s": 3.1692,
+          "dec_s": 0.0066,
+          "sha256": "4af4a84f35d1d211bc9efd33aa0c150386ccf8919e85fcf365457ded438b3899",
+          "error": null
+        },
+        "holopress-merge5-fast": {
+          "ok": true,
+          "bytes": 11340,
+          "enc_s": 0.478,
+          "dec_s": 0.0113,
+          "sha256": "4af4a84f35d1d211bc9efd33aa0c150386ccf8919e85fcf365457ded438b3899",
+          "error": null
+        },
+        "holopress-merge5-archive": {
+          "ok": true,
+          "bytes": 11579,
+          "enc_s": 4.8705,
+          "dec_s": 0.0048,
+          "sha256": "4af4a84f35d1d211bc9efd33aa0c150386ccf8919e85fcf365457ded438b3899",
+          "error": null
+        },
+        "holopress-merge5-edit": {
+          "ok": true,
+          "bytes": 13108,
+          "enc_s": 0.188,
+          "dec_s": 0.01,
+          "sha256": "4af4a84f35d1d211bc9efd33aa0c150386ccf8919e85fcf365457ded438b3899",
+          "error": null
+        },
+        "holopress-pr1-fast": {
+          "ok": true,
+          "bytes": 12766,
+          "enc_s": 0.2822,
+          "dec_s": 0.0075,
+          "sha256": "4af4a84f35d1d211bc9efd33aa0c150386ccf8919e85fcf365457ded438b3899",
+          "error": null
+        },
+        "holopress-pr1-default": {
+          "ok": true,
+          "bytes": 11579,
+          "enc_s": 3.496,
+          "dec_s": 0.0067,
+          "sha256": "4af4a84f35d1d211bc9efd33aa0c150386ccf8919e85fcf365457ded438b3899",
+          "error": null
+        },
+        "webp-lossless": {
+          "ok": true,
+          "bytes": 11188,
+          "enc_s": 0.6908,
+          "dec_s": 0.0042,
+          "sha256": "4af4a84f35d1d211bc9efd33aa0c150386ccf8919e85fcf365457ded438b3899"
+        },
+        "jxl-e9": {
+          "ok": true,
+          "bytes": 10905,
+          "enc_s": 0.1212,
+          "dec_s": 0.0076,
+          "sha256": "4af4a84f35d1d211bc9efd33aa0c150386ccf8919e85fcf365457ded438b3899"
+        }
+      },
+      "vs_holopress_default": "loss",
+      "vs_holopress_fast": "win"
+    },
+    {
+      "id": "kwrite",
+      "class": "alpha",
+      "split": "held_out",
+      "width": 128,
+      "height": 128,
+      "sha256_rgba": "9169dffdd07775449180d83a30e4013500705cadfbf49574aac5d3b629e5db02",
+      "codecs": {
+        "holopress-grok": {
+          "ok": true,
+          "bytes": 16410,
+          "enc_s": 5.3543,
+          "dec_s": 0.1961,
+          "sha256": "9169dffdd07775449180d83a30e4013500705cadfbf49574aac5d3b629e5db02"
+        },
+        "holopress-grok-fast": {
+          "ok": true,
+          "bytes": 16485,
+          "enc_s": 0.3458,
+          "dec_s": 0.159,
+          "sha256": "9169dffdd07775449180d83a30e4013500705cadfbf49574aac5d3b629e5db02"
+        },
+        "holopress-fast": {
+          "ok": true,
+          "bytes": 16949,
+          "enc_s": 0.266,
+          "dec_s": 0.0072,
+          "sha256": "9169dffdd07775449180d83a30e4013500705cadfbf49574aac5d3b629e5db02",
+          "error": null
+        },
+        "holopress-default": {
+          "ok": true,
+          "bytes": 16191,
+          "enc_s": 3.2438,
+          "dec_s": 0.0084,
+          "sha256": "9169dffdd07775449180d83a30e4013500705cadfbf49574aac5d3b629e5db02",
+          "error": null
+        },
+        "holopress-merge5-fast": {
+          "ok": true,
+          "bytes": 17117,
+          "enc_s": 0.5238,
+          "dec_s": 0.0056,
+          "sha256": "9169dffdd07775449180d83a30e4013500705cadfbf49574aac5d3b629e5db02",
+          "error": null
+        },
+        "holopress-merge5-archive": {
+          "ok": true,
+          "bytes": 16191,
+          "enc_s": 5.226,
+          "dec_s": 0.006,
+          "sha256": "9169dffdd07775449180d83a30e4013500705cadfbf49574aac5d3b629e5db02",
+          "error": null
+        },
+        "holopress-merge5-edit": {
+          "ok": true,
+          "bytes": 19587,
+          "enc_s": 0.3887,
+          "dec_s": 0.0122,
+          "sha256": "9169dffdd07775449180d83a30e4013500705cadfbf49574aac5d3b629e5db02",
+          "error": null
+        },
+        "holopress-pr1-fast": {
+          "ok": true,
+          "bytes": 16949,
+          "enc_s": 0.29,
+          "dec_s": 0.0074,
+          "sha256": "9169dffdd07775449180d83a30e4013500705cadfbf49574aac5d3b629e5db02",
+          "error": null
+        },
+        "holopress-pr1-default": {
+          "ok": true,
+          "bytes": 16191,
+          "enc_s": 3.6051,
+          "dec_s": 0.0083,
+          "sha256": "9169dffdd07775449180d83a30e4013500705cadfbf49574aac5d3b629e5db02",
+          "error": null
+        },
+        "webp-lossless": {
+          "ok": true,
+          "bytes": 15584,
+          "enc_s": 0.7374,
+          "dec_s": 0.0048,
+          "sha256": "9169dffdd07775449180d83a30e4013500705cadfbf49574aac5d3b629e5db02"
+        },
+        "jxl-e9": {
+          "ok": true,
+          "bytes": 14336,
+          "enc_s": 0.1378,
+          "dec_s": 0.0091,
+          "sha256": "9169dffdd07775449180d83a30e4013500705cadfbf49574aac5d3b629e5db02"
+        }
+      },
+      "vs_holopress_default": "loss",
+      "vs_holopress_fast": "win"
+    },
+    {
+      "id": "gnome-graphics",
+      "class": "alpha",
+      "split": "held_out",
+      "width": 960,
+      "height": 960,
+      "sha256_rgba": "beedbac8c3c2a01f0e4ed95c0d9e13cc7b58b863b0326dc28503b8c7bec9d5bc",
+      "codecs": {
+        "holopress-grok": {
+          "ok": true,
+          "bytes": 109930,
+          "enc_s": 264.6942,
+          "dec_s": 9.5198,
+          "sha256": "beedbac8c3c2a01f0e4ed95c0d9e13cc7b58b863b0326dc28503b8c7bec9d5bc"
+        },
+        "holopress-grok-fast": {
+          "ok": true,
+          "bytes": 109930,
+          "enc_s": 12.6475,
+          "dec_s": 9.4984,
+          "sha256": "beedbac8c3c2a01f0e4ed95c0d9e13cc7b58b863b0326dc28503b8c7bec9d5bc"
+        },
+        "holopress-fast": {
+          "ok": true,
+          "bytes": 101260,
+          "enc_s": 4.1937,
+          "dec_s": 0.0692,
+          "sha256": "beedbac8c3c2a01f0e4ed95c0d9e13cc7b58b863b0326dc28503b8c7bec9d5bc",
+          "error": null
+        },
+        "holopress-default": {
+          "ok": true,
+          "bytes": 98701,
+          "enc_s": 105.4015,
+          "dec_s": 0.0511,
+          "sha256": "beedbac8c3c2a01f0e4ed95c0d9e13cc7b58b863b0326dc28503b8c7bec9d5bc",
+          "error": null
+        },
+        "holopress-merge5-fast": {
+          "ok": true,
+          "bytes": 95748,
+          "enc_s": 4.6443,
+          "dec_s": 0.2279,
+          "sha256": "beedbac8c3c2a01f0e4ed95c0d9e13cc7b58b863b0326dc28503b8c7bec9d5bc",
+          "error": null
+        },
+        "holopress-merge5-archive": {
+          "ok": true,
+          "bytes": 99476,
+          "enc_s": 14.8852,
+          "dec_s": 0.1737,
+          "sha256": "beedbac8c3c2a01f0e4ed95c0d9e13cc7b58b863b0326dc28503b8c7bec9d5bc",
+          "error": null
+        },
+        "holopress-merge5-edit": {
+          "ok": true,
+          "bytes": 109302,
+          "enc_s": 1.7752,
+          "dec_s": 0.0901,
+          "sha256": "beedbac8c3c2a01f0e4ed95c0d9e13cc7b58b863b0326dc28503b8c7bec9d5bc",
+          "error": null
+        },
+        "holopress-pr1-fast": {
+          "ok": true,
+          "bytes": 101257,
+          "enc_s": 5.2219,
+          "dec_s": 0.072,
+          "sha256": "beedbac8c3c2a01f0e4ed95c0d9e13cc7b58b863b0326dc28503b8c7bec9d5bc",
+          "error": null
+        },
+        "holopress-pr1-default": {
+          "ok": true,
+          "bytes": 98701,
+          "enc_s": 115.3125,
+          "dec_s": 0.0521,
+          "sha256": "beedbac8c3c2a01f0e4ed95c0d9e13cc7b58b863b0326dc28503b8c7bec9d5bc",
+          "error": null
+        },
+        "webp-lossless": {
+          "ok": true,
+          "bytes": 111806,
+          "enc_s": 2.679,
+          "dec_s": 0.0659,
+          "sha256": "beedbac8c3c2a01f0e4ed95c0d9e13cc7b58b863b0326dc28503b8c7bec9d5bc"
+        },
+        "jxl-e9": {
+          "ok": true,
+          "bytes": 111769,
+          "enc_s": 0.9587,
+          "dec_s": 0.0861,
+          "sha256": "beedbac8c3c2a01f0e4ed95c0d9e13cc7b58b863b0326dc28503b8c7bec9d5bc"
+        }
+      },
+      "vs_holopress_default": "loss",
+      "vs_holopress_fast": "loss"
+    }
+  ]
+}

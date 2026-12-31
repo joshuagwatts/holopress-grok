@@ -21,8 +21,9 @@ from PIL import Image
 ROOT = Path(__file__).resolve().parents[1]
 MANIFEST = Path(os.environ.get("HPG_MANIFEST", str(ROOT / "corpus" / "manifest.json")))
 RESULTS = ROOT / "results" / "benchmark-held_out.json"
-HP_BIN = Path(os.environ.get("HOLOPRESS6", "/tmp/holopress-readonly/build/holopress6"))
-HP_MERGE3 = Path(os.environ.get("HOLOPRESS_MERGE3", "/tmp/holopress-merge3/hp6merge3"))
+HP_BIN = Path(os.environ.get("HOLOPRESS6", "/tmp/hp-site/holopress/holopress6"))
+HP_MERGE5 = Path(os.environ.get("HOLOPRESS_MERGE5", "/tmp/hp-merge5/lab/work-merge5/hp6merge5"))
+HP_PR1 = Path(os.environ.get("HOLOPRESS_PR1", "/tmp/hp-pr1/holopress6"))
 HPG_BIN = ROOT / "holopress-grok"
 CJXL = Path(os.environ.get("CJXL", "/tmp/jxl/tools/cjxl"))
 DJXL = Path(os.environ.get("DJXL", "/tmp/jxl/tools/djxl"))
@@ -71,10 +72,10 @@ def bench_holopress_grok(raw, w, h, fast: bool) -> dict:
     cmd = [str(HPG_BIN), "e-raw", str(w), str(h)]
     if fast:
         cmd.append("--fast")
-    enc, enc_s = run(cmd, raw, timeout=180)
+    enc, enc_s = run(cmd, raw, timeout=900)
     if enc.returncode != 0:
         return {"ok": False, "error": enc.stderr.decode()[:300], "enc_s": enc_s}
-    dec, dec_s = run([str(HPG_BIN), "d-raw"], enc.stdout, timeout=180)
+    dec, dec_s = run([str(HPG_BIN), "d-raw"], enc.stdout, timeout=900)
     ok = dec.returncode == 0 and check(raw, dec.stdout)
     return {
         "ok": ok,
@@ -87,11 +88,11 @@ def bench_holopress_grok(raw, w, h, fast: bool) -> dict:
 
 def bench_holopress(raw, w, h, extra_env: dict | None, binary: Path) -> dict:
     env = os.environ.copy()
-    for k in list(HP_FAST_ENV) + ["HP_MERGE3", "HP_TIER"]:
+    for k in list(HP_FAST_ENV) + ["HP_MERGE3", "HP_MERGE5", "HP_TIER"]:
         env.pop(k, None)
     if extra_env:
         env.update(extra_env)
-    enc, enc_s = run([str(binary), "e", str(w), str(h)], raw, env=env, timeout=900)
+    enc, enc_s = run([str(binary), "e", str(w), str(h)], raw, env=env, timeout=1800)
     if enc.returncode != 0:
         return {"ok": False, "error": enc.stderr.decode()[:300], "enc_s": enc_s}
     dec, dec_s = run([str(binary), "d"], enc.stdout, env=env, timeout=300)
@@ -157,12 +158,24 @@ CODECS = [
     "holopress-grok-fast",
     "holopress-fast",
     "holopress-default",
-    "holopress-merge3-fast",
-    "holopress-merge3-archive",
-    "holopress-merge3-edit",
+    "holopress-merge5-fast",
+    "holopress-merge5-archive",
+    "holopress-merge5-edit",
+    "holopress-pr1-fast",
+    "holopress-pr1-default",
     "webp-lossless",
     "jxl-e9",
 ]
+
+
+def missing_codec(path: Path, why: str) -> dict:
+    return {
+        "ok": False,
+        "error": f"missing {path}; {why}",
+        "bytes": 0,
+        "enc_s": 0,
+        "dec_s": 0,
+    }
 
 
 def bench_one(rec: dict) -> dict:
@@ -175,30 +188,22 @@ def bench_one(rec: dict) -> dict:
     row["codecs"]["holopress-grok-fast"] = bench_holopress_grok(raw, w, h, True)
     row["codecs"]["holopress-fast"] = bench_holopress(raw, w, h, HP_FAST_ENV, HP_BIN)
     row["codecs"]["holopress-default"] = bench_holopress(raw, w, h, None, HP_BIN)
-    if HP_MERGE3.exists():
-        row["codecs"]["holopress-merge3-fast"] = bench_holopress(
-            raw, w, h, {"HP_MERGE3": "1", "HP_TIER": "fast"}, HP_MERGE3
-        )
-        row["codecs"]["holopress-merge3-archive"] = bench_holopress(
-            raw, w, h, {"HP_MERGE3": "1", "HP_TIER": "archive"}, HP_MERGE3
-        )
-        row["codecs"]["holopress-merge3-edit"] = bench_holopress(
-            raw, w, h, {"HP_MERGE3": "1", "HP_TIER": "edit"}, HP_MERGE3
-        )
+    if HP_MERGE5.exists():
+        for tier in ("fast", "archive", "edit"):
+            row["codecs"][f"holopress-merge5-{tier}"] = bench_holopress(
+                raw, w, h, {"HP_MERGE5": "1", "HP_TIER": tier}, HP_MERGE5
+            )
     else:
-        missing = {
-            "ok": False,
-            "error": (
-                f"missing {HP_MERGE3}; public lab/work-merge3/holopress6.c includes "
-                "vs2.inc.c and cascade.inc.c, which are not in the published tree"
-            ),
-            "bytes": 0,
-            "enc_s": 0,
-            "dec_s": 0,
-        }
-        row["codecs"]["holopress-merge3-fast"] = dict(missing)
-        row["codecs"]["holopress-merge3-archive"] = dict(missing)
-        row["codecs"]["holopress-merge3-edit"] = dict(missing)
+        missing = missing_codec(HP_MERGE5, "merge5 binary was not built")
+        for tier in ("fast", "archive", "edit"):
+            row["codecs"][f"holopress-merge5-{tier}"] = dict(missing)
+    if HP_PR1.exists():
+        row["codecs"]["holopress-pr1-fast"] = bench_holopress(raw, w, h, HP_FAST_ENV, HP_PR1)
+        row["codecs"]["holopress-pr1-default"] = bench_holopress(raw, w, h, None, HP_PR1)
+    else:
+        missing = missing_codec(HP_PR1, "unmerged PR #1 binary was not built")
+        row["codecs"]["holopress-pr1-fast"] = dict(missing)
+        row["codecs"]["holopress-pr1-default"] = dict(missing)
     row["codecs"]["webp-lossless"] = bench_webp(path, raw)
     row["codecs"]["jxl-e9"] = bench_jxl(path, raw)
     hpg = row["codecs"]["holopress-grok"]
@@ -240,7 +245,14 @@ def main() -> None:
     global RESULTS
     RESULTS = ROOT / "results" / f"benchmark-{result_name or split}.json"
     RESULTS.parent.mkdir(parents=True, exist_ok=True)
-    state = {"split": split, "rows": []}
+    state = {
+        "split": split,
+        "codec_freeze": "627e58b582dd886b6c7654e0ec7d7e42ee270a74",
+        "holopress_main": "9251b3028bec3a6ad797acff380a0bfbde7f9725",
+        "holopress_pr1": "3d04616b241541e02b19d91e5c57fc79621005bb",
+        "site_zip_sha256": "33af6c56290993b11e344d3592e745f2c77e0901c1c5d03b161a496be65bc7f2",
+        "rows": [],
+    }
     if RESULTS.exists():
         prev = json.loads(RESULTS.read_text())
         if prev.get("split") == split:

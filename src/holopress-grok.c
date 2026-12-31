@@ -18,6 +18,9 @@
 #include <string.h>
 #include <zstd.h>
 #include "tree_mode.h"
+#include "tree_prev.h"
+#include "ui_mode.h"
+#include "mix_mode.h"
 
 #define HPG_MAGIC "GPX1"
 #define HPG_MAX_DIM 16384
@@ -38,13 +41,22 @@ enum {
     MODE_ARI_TILE = 7,
     MODE_RGB = 8,
     MODE_JLS = 9,
-    MODE_TREE = 10
+    MODE_TREE = 10,
+    MODE_FLAT = 11,
+    MODE_VSET = 12,
+    MODE_PHOTO = 13,
+    MODE_MIX = 14,
+    MODE_FLAT_CPAL = 15,
+    MODE_TREE_PREV = 16,
+    MODE_SPLIT = 17,
+    MODE_FLAT_WIDE = 18
 };
 
 enum { XF_NONE = 0, XF_SG = 1, XF_YCOCG = 2 };
 
 static int g_fast = 0;
 static int g_verbose = 0;
+static int g_split_depth = 0;
 
 static void die(const char *msg) {
     fprintf(stderr, "holopress-grok: %s\n", msg);
@@ -2517,6 +2529,8 @@ static uint8_t *pack_file(int w, int h, int mode, const uint8_t *payload, size_t
     return out;
 }
 
+static int decode_image(const uint8_t *in, size_t inn, uint8_t **rgba_out, int *w_out, int *h_out);
+
 static uint8_t *encode_image(const uint8_t *rgba, int w, int h, size_t *outn) {
     int n = w * h;
     uint32_t crc = crc32_bytes(rgba, (size_t)n * 4);
@@ -2640,6 +2654,80 @@ static uint8_t *encode_image(const uint8_t *rgba, int w, int h, size_t *outn) {
 
     {
         size_t pn = 0;
+        uint8_t *payload = hpg_encode_flat(rgba, w, h, &pn);
+        if (payload) {
+            size_t cand_n;
+            uint8_t *cand = pack_file(w, h, MODE_FLAT, payload, pn, crc, &cand_n);
+            free(payload);
+            if (g_verbose) fprintf(stderr, "flat %zu\n", cand_n);
+            if (cand_n < best_n) { free(best); best = cand; best_n = cand_n; best_mode = MODE_FLAT; }
+            else free(cand);
+        }
+    }
+    {
+        size_t pn = 0;
+        uint8_t *payload = hpg_encode_flat_cpal(rgba, w, h, &pn);
+        if (payload) {
+            size_t cand_n;
+            uint8_t *cand = pack_file(w, h, MODE_FLAT_CPAL, payload, pn, crc, &cand_n);
+            free(payload);
+            if (g_verbose) fprintf(stderr, "flat-cpal %zu\n", cand_n);
+            if (cand_n < best_n) { free(best); best = cand; best_n = cand_n; best_mode = MODE_FLAT_CPAL; }
+            else free(cand);
+        }
+    }
+    {
+        size_t pn = 0;
+        uint8_t *payload = hpg_encode_flat_cpal_wide(rgba, w, h, &pn);
+        if (payload) {
+            size_t cand_n;
+            uint8_t *cand = pack_file(w, h, MODE_FLAT_WIDE, payload, pn, crc, &cand_n);
+            free(payload);
+            if (g_verbose) fprintf(stderr, "flat-wide %zu\n", cand_n);
+            if (cand_n < best_n) { free(best); best = cand; best_n = cand_n; best_mode = MODE_FLAT_WIDE; }
+            else free(cand);
+        }
+    }
+    {
+        size_t pn = 0;
+        uint8_t *payload = hpg_encode_vset(rgba, w, h, g_fast, &pn);
+        if (payload) {
+            size_t cand_n;
+            uint8_t *cand = pack_file(w, h, MODE_VSET, payload, pn, crc, &cand_n);
+            free(payload);
+            if (g_verbose) fprintf(stderr, "vset %zu\n", cand_n);
+            if (cand_n < best_n) { free(best); best = cand; best_n = cand_n; best_mode = MODE_VSET; }
+            else free(cand);
+        }
+    }
+    if (!g_fast) {
+        size_t pn = 0;
+        uint8_t *payload = hpg_encode_photo(rgba, w, h, g_fast, &pn);
+        if (payload) {
+            size_t cand_n;
+            uint8_t *cand = pack_file(w, h, MODE_PHOTO, payload, pn, crc, &cand_n);
+            free(payload);
+            if (g_verbose) fprintf(stderr, "photo %zu\n", cand_n);
+            if (cand_n < best_n) { free(best); best = cand; best_n = cand_n; best_mode = MODE_PHOTO; }
+            else free(cand);
+        }
+    }
+
+    if (!g_fast) {
+        size_t pn = 0;
+        uint8_t *payload = hpg_encode_mix(rgba, w, h, g_fast, &pn);
+        if (payload) {
+            size_t cand_n;
+            uint8_t *cand = pack_file(w, h, MODE_MIX, payload, pn, crc, &cand_n);
+            free(payload);
+            if (g_verbose) fprintf(stderr, "mix %zu\n", cand_n);
+            if (cand_n < best_n) { free(best); best = cand; best_n = cand_n; best_mode = MODE_MIX; }
+            else free(cand);
+        }
+    }
+
+    {
+        size_t pn = 0;
         uint8_t *payload = hpg_encode_tree(rgba, w, h, g_fast, &pn);
         if (payload) {
             size_t cand_n;
@@ -2647,6 +2735,18 @@ static uint8_t *encode_image(const uint8_t *rgba, int w, int h, size_t *outn) {
             free(payload);
             if (g_verbose) fprintf(stderr, "tree %zu\n", cand_n);
             if (cand_n < best_n) { free(best); best = cand; best_n = cand_n; best_mode = MODE_TREE; }
+            else free(cand);
+        }
+    }
+    if (!g_fast) {
+        size_t pn = 0;
+        uint8_t *payload = hpg_encode_tree_prev(rgba, w, h, g_fast, &pn);
+        if (payload) {
+            size_t cand_n;
+            uint8_t *cand = pack_file(w, h, MODE_TREE_PREV, payload, pn, crc, &cand_n);
+            free(payload);
+            if (g_verbose) fprintf(stderr, "tree-prev %zu\n", cand_n);
+            if (cand_n < best_n) { free(best); best = cand; best_n = cand_n; best_mode = MODE_TREE_PREV; }
             else free(cand);
         }
     }
@@ -2683,9 +2783,83 @@ static uint8_t *encode_image(const uint8_t *rgba, int w, int h, size_t *outn) {
         }
     }
 
+    /* Code a varying alpha plane and the exact RGB separately. Hidden RGB stays. */
+    if (!g_fast && g_split_depth == 0) {
+        int varying = 0;
+        for (int i = 0; i < n; i++) if (rgba[i * 4 + 3] != 255) { varying = 1; break; }
+        if (varying) {
+            uint8_t *alpha_img = xmalloc((size_t)n * 4);
+            uint8_t *rgb_img = xmalloc((size_t)n * 4);
+            for (int i = 0; i < n; i++) {
+                uint8_t a = rgba[i * 4 + 3];
+                alpha_img[i * 4 + 0] = a;
+                alpha_img[i * 4 + 1] = a;
+                alpha_img[i * 4 + 2] = a;
+                alpha_img[i * 4 + 3] = 255;
+                rgb_img[i * 4 + 0] = rgba[i * 4 + 0];
+                rgb_img[i * 4 + 1] = rgba[i * 4 + 1];
+                rgb_img[i * 4 + 2] = rgba[i * 4 + 2];
+                rgb_img[i * 4 + 3] = 255;
+            }
+            g_split_depth = 1;
+            size_t an = 0, rn = 0;
+            uint8_t *af = encode_image(alpha_img, w, h, &an);
+            uint8_t *rf = encode_image(rgb_img, w, h, &rn);
+            g_split_depth = 0;
+            free(alpha_img);
+            free(rgb_img);
+            if (af && rf) {
+                size_t pn = 8 + an + rn;
+                uint8_t *payload = xmalloc(pn);
+                payload[0] = (uint8_t)an;
+                payload[1] = (uint8_t)(an >> 8);
+                payload[2] = (uint8_t)(an >> 16);
+                payload[3] = (uint8_t)(an >> 24);
+                memcpy(payload + 4, af, an);
+                payload[4 + an + 0] = (uint8_t)rn;
+                payload[4 + an + 1] = (uint8_t)(rn >> 8);
+                payload[4 + an + 2] = (uint8_t)(rn >> 16);
+                payload[4 + an + 3] = (uint8_t)(rn >> 24);
+                memcpy(payload + 8 + an, rf, rn);
+                size_t cand_n;
+                uint8_t *cand = pack_file(w, h, MODE_SPLIT, payload, pn, crc, &cand_n);
+                free(payload);
+                if (g_verbose) fprintf(stderr, "split %zu\n", cand_n);
+                if (cand_n < best_n) { free(best); best = cand; best_n = cand_n; best_mode = MODE_SPLIT; }
+                else free(cand);
+            }
+            free(af);
+            free(rf);
+        }
+    }
+
     (void)best_mode;
     *outn = best_n;
     return best;
+}
+
+static int decode_split(const uint8_t *in, size_t n, uint8_t *rgba, int w, int h) {
+    if (n < 8) return 0;
+    uint32_t an = (uint32_t)in[0] | ((uint32_t)in[1] << 8) | ((uint32_t)in[2] << 16) | ((uint32_t)in[3] << 24);
+    if (4 + an + 4 > n) return 0;
+    uint32_t rn = (uint32_t)in[4 + an] | ((uint32_t)in[5 + an] << 8) | ((uint32_t)in[6 + an] << 16) | ((uint32_t)in[7 + an] << 24);
+    if (8 + an + rn != n) return 0;
+    uint8_t *alpha_img = NULL, *rgb_img = NULL;
+    int aw = 0, ah = 0, rw = 0, rh = 0;
+    if (!decode_image(in + 4, an, &alpha_img, &aw, &ah)) return 0;
+    if (!decode_image(in + 8 + an, rn, &rgb_img, &rw, &rh)) { free(alpha_img); return 0; }
+    int ok = aw == w && ah == h && rw == w && rh == h;
+    if (ok) {
+        for (int i = 0; i < w * h; i++) {
+            rgba[i * 4 + 0] = rgb_img[i * 4 + 0];
+            rgba[i * 4 + 1] = rgb_img[i * 4 + 1];
+            rgba[i * 4 + 2] = rgb_img[i * 4 + 2];
+            rgba[i * 4 + 3] = alpha_img[i * 4 + 0];
+        }
+    }
+    free(alpha_img);
+    free(rgb_img);
+    return ok;
 }
 
 static int decode_image(const uint8_t *in, size_t inn, uint8_t **rgba_out, int *w_out, int *h_out) {
@@ -2714,6 +2888,14 @@ static int decode_image(const uint8_t *in, size_t inn, uint8_t **rgba_out, int *
     else if (mode == MODE_ARI_TILE) good = decode_ari_tile_mode(p, pn, rgba, (int)w, (int)h);
     else if (mode == MODE_JLS) good = decode_jls_mode(p, pn, rgba, (int)w, (int)h);
     else if (mode == MODE_TREE) good = hpg_decode_tree(p, pn, rgba, (int)w, (int)h);
+    else if (mode == MODE_TREE_PREV) good = hpg_decode_tree_prev(p, pn, rgba, (int)w, (int)h);
+    else if (mode == MODE_FLAT) good = hpg_decode_flat(p, pn, rgba, (int)w, (int)h);
+    else if (mode == MODE_FLAT_CPAL) good = hpg_decode_flat_cpal(p, pn, rgba, (int)w, (int)h);
+    else if (mode == MODE_FLAT_WIDE) good = hpg_decode_flat_cpal_wide(p, pn, rgba, (int)w, (int)h);
+    else if (mode == MODE_VSET) good = hpg_decode_vset(p, pn, rgba, (int)w, (int)h);
+    else if (mode == MODE_PHOTO) good = hpg_decode_photo(p, pn, rgba, (int)w, (int)h);
+    else if (mode == MODE_MIX) good = hpg_decode_mix(p, pn, rgba, (int)w, (int)h);
+    else if (mode == MODE_SPLIT) good = decode_split(p, pn, rgba, (int)w, (int)h);
     else if (mode == MODE_RGB) {
         if (pn == w * h * 3) {
             for (uint32_t i = 0; i < w * h; i++) {

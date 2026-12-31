@@ -1,0 +1,55 @@
+bench sipi-4.1.02 256x256
+  hpg 94695 ok=True  hp-default 96704 ok=True  win
+bench sipi-4.1.03 256x256
+  hpg 77733 ok=True  hp-default 79144 ok=True  win
+bench sipi-4.1.04 256x256
+  hpg 92695 ok=True  hp-default 92317 ok=True  loss
+bench sipi-4.2.01 512x512
+  hpg 343135 ok=True  hp-default 350572 ok=True  win
+bench sipi-5.2.08 512x512
+  hpg 139122 ok=True  hp-default 140105 ok=True  win
+bench sipi-5.2.09 512x512
+  hpg 159767 ok=True  hp-default 160681 ok=True  win
+bench sipi-5.3.01 1024x1024
+  hpg 602515 ok=True  hp-default 608569 ok=True  win
+bench sipi-7.1.01 512x512
+  hpg 144989 ok=True  hp-default 146682 ok=True  win
+bench sipi-7.1.02 512x512
+  hpg 74967 ok=True  hp-default 81420 ok=True  win
+bench goldengate 1280x960
+  hpg 988638 ok=True  hp-default 1046595 ok=True  win
+bench apollo17 1024x816
+  hpg 426865 ok=True  hp-default 452167 ok=True  win
+bench earthrise 1280x1024
+  hpg 424628 ok=True  hp-default 451799 ok=True  win
+bench hubble 1280x1280
+  hpg 1165138 ok=True  hp-default 1203950 ok=True  win
+bench apple 1280x1160
+  hpg 953065 ok=True  hp-default 1017242 ok=True  win
+bench bluemarble 1280x640
+  hpg 508982 ok=True  hp-default 505337 ok=True  loss
+bench greatwave 1280x883
+  hpg 1255212 ok=True  hp-default 1339787 ok=True  win
+bench starry 1280x1014
+  hpg 2024283 ok=True  hp-default 2114628 ok=True  win
+bench monalisa 1280x1936
+  hpg 2739942 ok=True  hp-default 2883971 ok=True  win
+bench portrait 643x1000
+  hpg 507094 ok=True  hp-default 541228 ok=True  win
+bench gimp 1095x716
+  hpg 84470 ok=True  hp-default 61867 ok=True  loss
+bench libreoffice-calc 1316x766
+  hpg 113755 ok=True  hp-default 83353 ok=True  loss
+bench pngout 993x519
+  hpg 4944 ok=True  hp-default 5634 ok=True  win
+bench png-dice 800x600
+  hpg 155577 ok=True  hp-default 163900 ok=True  win
+bench tux 265x314
+  hpg 11383 ok=True  hp-default 11639 ok=True  win
+bench kspread 128x128
+  hpg 8222 ok=True  hp-default 7990 ok=True  loss
+bench inkscape 1280x1280
+  hpg 166567 ok=True  hp-default 170036 ok=True  win
+bench alpha-compositing 1280x615
+  hpg 46673 ok=True  hp-default 44985 ok=True  loss
+wrote /agent/repos/tmp-51fc9c9e3a79da5e/results/benchmark-round2-r3.json

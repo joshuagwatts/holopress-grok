@@ -6,8 +6,8 @@ LDFLAGS ?= -lm -lzstd -lpng
 
 all: holopress-grok
 
-holopress-grok: src/holopress-grok.c src/tree_mode.c src/tree_mode.h
-	$(CC) $(CFLAGS) -o $@ src/holopress-grok.c src/tree_mode.c $(LDFLAGS)
+holopress-grok: src/holopress-grok.c src/tree_mode.c src/tree_mode.h src/tree_prev.c src/tree_prev.h src/ui_mode.c src/ui_mode.h src/mix_mode.c src/mix_mode.h
+	$(CC) $(CFLAGS) -o $@ src/holopress-grok.c src/tree_mode.c src/tree_prev.c src/ui_mode.c src/mix_mode.c $(LDFLAGS)
 
 clean:
 	rm -f holopress-grok

@@ -1,0 +1,761 @@
+{
+  "split": "development",
+  "rows": [
+    {
+      "id": "kodim01",
+      "class": "photo",
+      "split": "development",
+      "width": 768,
+      "height": 512,
+      "sha256_rgba": "cdc8b05c880f536af799b10f92dfeef484683f43e30dfed6111222395f39e628",
+      "codecs": {
+        "holopress-grok": {
+          "ok": true,
+          "bytes": 485520,
+          "enc_s": 7.2656,
+          "dec_s": 0.1379,
+          "sha256": "cdc8b05c880f536af799b10f92dfeef484683f43e30dfed6111222395f39e628"
+        },
+        "holopress-grok-fast": {
+          "ok": true,
+          "bytes": 485520,
+          "enc_s": 1.0497,
+          "dec_s": 0.1395,
+          "sha256": "cdc8b05c880f536af799b10f92dfeef484683f43e30dfed6111222395f39e628"
+        },
+        "holopress-fast": {
+          "ok": true,
+          "bytes": 484422,
+          "enc_s": 1.9666,
+          "dec_s": 0.2545,
+          "sha256": "cdc8b05c880f536af799b10f92dfeef484683f43e30dfed6111222395f39e628"
+        },
+        "holopress-default": {
+          "ok": true,
+          "bytes": 470123,
+          "enc_s": 47.7271,
+          "dec_s": 0.1829,
+          "sha256": "cdc8b05c880f536af799b10f92dfeef484683f43e30dfed6111222395f39e628"
+        },
+        "webp-lossless": {
+          "ok": true,
+          "bytes": 502542,
+          "enc_s": 11.0419,
+          "dec_s": 0.1086,
+          "sha256": "cdc8b05c880f536af799b10f92dfeef484683f43e30dfed6111222395f39e628"
+        },
+        "jxl-e9": {
+          "ok": true,
+          "bytes": 454892,
+          "enc_s": 1.923,
+          "dec_s": 0.0734,
+          "sha256": "cdc8b05c880f536af799b10f92dfeef484683f43e30dfed6111222395f39e628"
+        }
+      },
+      "vs_holopress_default": "loss",
+      "vs_holopress_fast": "loss"
+    },
+    {
+      "id": "kodim02",
+      "class": "photo",
+      "split": "development",
+      "width": 768,
+      "height": 512,
+      "sha256_rgba": "15e4f980fe607ed5381bf8c33965f252abc0e84afdb9193bf6ef6d88d0b08bcb",
+      "codecs": {
+        "holopress-grok": {
+          "ok": true,
+          "bytes": 424010,
+          "enc_s": 7.566,
+          "dec_s": 0.1303,
+          "sha256": "15e4f980fe607ed5381bf8c33965f252abc0e84afdb9193bf6ef6d88d0b08bcb"
+        },
+        "holopress-grok-fast": {
+          "ok": true,
+          "bytes": 424010,
+          "enc_s": 1.0629,
+          "dec_s": 0.1359,
+          "sha256": "15e4f980fe607ed5381bf8c33965f252abc0e84afdb9193bf6ef6d88d0b08bcb"
+        },
+        "holopress-fast": {
+          "ok": true,
+          "bytes": 417767,
+          "enc_s": 2.2133,
+          "dec_s": 0.2296,
+          "sha256": "15e4f980fe607ed5381bf8c33965f252abc0e84afdb9193bf6ef6d88d0b08bcb"
+        },
+        "holopress-default": {
+          "ok": true,
+          "bytes": 402552,
+          "enc_s": 49.2315,
+          "dec_s": 0.1808,
+          "sha256": "15e4f980fe607ed5381bf8c33965f252abc0e84afdb9193bf6ef6d88d0b08bcb"
+        },
+        "webp-lossless": {
+          "ok": true,
+          "bytes": 452176,
+          "enc_s": 5.0159,
+          "dec_s": 0.1486,
+          "sha256": "15e4f980fe607ed5381bf8c33965f252abc0e84afdb9193bf6ef6d88d0b08bcb"
+        },
+        "jxl-e9": {
+          "ok": true,
+          "bytes": 405505,
+          "enc_s": 1.9672,
+          "dec_s": 0.0747,
+          "sha256": "15e4f980fe607ed5381bf8c33965f252abc0e84afdb9193bf6ef6d88d0b08bcb"
+        }
+      },
+      "vs_holopress_default": "loss",
+      "vs_holopress_fast": "loss"
+    },
+    {
+      "id": "kodim03",
+      "class": "photo",
+      "split": "development",
+      "width": 768,
+      "height": 512,
+      "sha256_rgba": "ba4917a68ddfdd60e77bc8a97c3f4d36102a516f1e73666b69f3d903cedc64f0",
+      "codecs": {
+        "holopress-grok": {
+          "ok": true,
+          "bytes": 358736,
+          "enc_s": 8.4668,
+          "dec_s": 0.1169,
+          "sha256": "ba4917a68ddfdd60e77bc8a97c3f4d36102a516f1e73666b69f3d903cedc64f0"
+        },
+        "holopress-grok-fast": {
+          "ok": true,
+          "bytes": 358736,
+          "enc_s": 1.0046,
+          "dec_s": 0.1179,
+          "sha256": "ba4917a68ddfdd60e77bc8a97c3f4d36102a516f1e73666b69f3d903cedc64f0"
+        },
+        "holopress-fast": {
+          "ok": true,
+          "bytes": 332831,
+          "enc_s": 2.1857,
+          "dec_s": 0.1803,
+          "sha256": "ba4917a68ddfdd60e77bc8a97c3f4d36102a516f1e73666b69f3d903cedc64f0"
+        },
+        "holopress-default": {
+          "ok": true,
+          "bytes": 319029,
+          "enc_s": 39.6091,
+          "dec_s": 0.1773,
+          "sha256": "ba4917a68ddfdd60e77bc8a97c3f4d36102a516f1e73666b69f3d903cedc64f0"
+        },
+        "webp-lossless": {
+          "ok": true,
+          "bytes": 385708,
+          "enc_s": 7.3447,
+          "dec_s": 0.1458,
+          "sha256": "ba4917a68ddfdd60e77bc8a97c3f4d36102a516f1e73666b69f3d903cedc64f0"
+        },
+        "jxl-e9": {
+          "ok": true,
+          "bytes": 328095,
+          "enc_s": 1.8424,
+          "dec_s": 0.0885,
+          "sha256": "ba4917a68ddfdd60e77bc8a97c3f4d36102a516f1e73666b69f3d903cedc64f0"
+        }
+      },
+      "vs_holopress_default": "loss",
+      "vs_holopress_fast": "loss"
+    },
+    {
+      "id": "kodim04",
+      "class": "photo",
+      "split": "development",
+      "width": 512,
+      "height": 768,
+      "sha256_rgba": "0961a68cda283db4faf220261751dda3e25d5cec32515064abaa40e053f68327",
+      "codecs": {
+        "holopress-grok": {
+          "ok": true,
+          "bytes": 441510,
+          "enc_s": 8.1117,
+          "dec_s": 0.1352,
+          "sha256": "0961a68cda283db4faf220261751dda3e25d5cec32515064abaa40e053f68327"
+        },
+        "holopress-grok-fast": {
+          "ok": true,
+          "bytes": 441510,
+          "enc_s": 1.0218,
+          "dec_s": 0.1321,
+          "sha256": "0961a68cda283db4faf220261751dda3e25d5cec32515064abaa40e053f68327"
+        },
+        "holopress-fast": {
+          "ok": true,
+          "bytes": 436101,
+          "enc_s": 1.9728,
+          "dec_s": 0.2382,
+          "sha256": "0961a68cda283db4faf220261751dda3e25d5cec32515064abaa40e053f68327"
+        },
+        "holopress-default": {
+          "ok": true,
+          "bytes": 423617,
+          "enc_s": 40.6915,
+          "dec_s": 0.2156,
+          "sha256": "0961a68cda283db4faf220261751dda3e25d5cec32515064abaa40e053f68327"
+        },
+        "webp-lossless": {
+          "ok": true,
+          "bytes": 457876,
+          "enc_s": 8.5693,
+          "dec_s": 0.1376,
+          "sha256": "0961a68cda283db4faf220261751dda3e25d5cec32515064abaa40e053f68327"
+        },
+        "jxl-e9": {
+          "ok": true,
+          "bytes": 413980,
+          "enc_s": 1.8145,
+          "dec_s": 0.07,
+          "sha256": "0961a68cda283db4faf220261751dda3e25d5cec32515064abaa40e053f68327"
+        }
+      },
+      "vs_holopress_default": "loss",
+      "vs_holopress_fast": "loss"
+    },
+    {
+      "id": "kodim05",
+      "class": "photo",
+      "split": "development",
+      "width": 768,
+      "height": 512,
+      "sha256_rgba": "bcb9abbfdd9c7f96efc0b317058301947c7e9333ed81fef18a3399a02fde637c",
+      "codecs": {
+        "holopress-grok": {
+          "ok": true,
+          "bytes": 522856,
+          "enc_s": 7.2473,
+          "dec_s": 0.1461,
+          "sha256": "bcb9abbfdd9c7f96efc0b317058301947c7e9333ed81fef18a3399a02fde637c"
+        },
+        "holopress-grok-fast": {
+          "ok": true,
+          "bytes": 522856,
+          "enc_s": 1.0623,
+          "dec_s": 0.1448,
+          "sha256": "bcb9abbfdd9c7f96efc0b317058301947c7e9333ed81fef18a3399a02fde637c"
+        },
+        "holopress-fast": {
+          "ok": true,
+          "bytes": 534871,
+          "enc_s": 2.0329,
+          "dec_s": 0.2892,
+          "sha256": "bcb9abbfdd9c7f96efc0b317058301947c7e9333ed81fef18a3399a02fde637c"
+        },
+        "holopress-default": {
+          "ok": true,
+          "bytes": 527399,
+          "enc_s": 46.3325,
+          "dec_s": 0.2222,
+          "sha256": "bcb9abbfdd9c7f96efc0b317058301947c7e9333ed81fef18a3399a02fde637c"
+        },
+        "webp-lossless": {
+          "ok": true,
+          "bytes": 561774,
+          "enc_s": 7.7155,
+          "dec_s": 0.1139,
+          "sha256": "bcb9abbfdd9c7f96efc0b317058301947c7e9333ed81fef18a3399a02fde637c"
+        },
+        "jxl-e9": {
+          "ok": true,
+          "bytes": 485347,
+          "enc_s": 2.0227,
+          "dec_s": 0.0847,
+          "sha256": "bcb9abbfdd9c7f96efc0b317058301947c7e9333ed81fef18a3399a02fde637c"
+        }
+      },
+      "vs_holopress_default": "win",
+      "vs_holopress_fast": "win"
+    },
+    {
+      "id": "kodim06",
+      "class": "photo",
+      "split": "development",
+      "width": 768,
+      "height": 512,
+      "sha256_rgba": "0c096de1cf933cebf71eaa36a6c98bfd712752e00d74eb8178c4f52619888eb7",
+      "codecs": {
+        "holopress-grok": {
+          "ok": true,
+          "bytes": 449285,
+          "enc_s": 7.3157,
+          "dec_s": 0.1304,
+          "sha256": "0c096de1cf933cebf71eaa36a6c98bfd712752e00d74eb8178c4f52619888eb7"
+        },
+        "holopress-grok-fast": {
+          "ok": true,
+          "bytes": 449285,
+          "enc_s": 1.0146,
+          "dec_s": 0.1308,
+          "sha256": "0c096de1cf933cebf71eaa36a6c98bfd712752e00d74eb8178c4f52619888eb7"
+        },
+        "holopress-fast": {
+          "ok": true,
+          "bytes": 448677,
+          "enc_s": 2.0525,
+          "dec_s": 0.2301,
+          "sha256": "0c096de1cf933cebf71eaa36a6c98bfd712752e00d74eb8178c4f52619888eb7"
+        },
+        "holopress-default": {
+          "ok": true,
+          "bytes": 432992,
+          "enc_s": 44.5993,
+          "dec_s": 0.2351,
+          "sha256": "0c096de1cf933cebf71eaa36a6c98bfd712752e00d74eb8178c4f52619888eb7"
+        },
+        "webp-lossless": {
+          "ok": true,
+          "bytes": 464888,
+          "enc_s": 10.0295,
+          "dec_s": 0.1147,
+          "sha256": "0c096de1cf933cebf71eaa36a6c98bfd712752e00d74eb8178c4f52619888eb7"
+        },
+        "jxl-e9": {
+          "ok": true,
+          "bytes": 419608,
+          "enc_s": 1.8568,
+          "dec_s": 0.074,
+          "sha256": "0c096de1cf933cebf71eaa36a6c98bfd712752e00d74eb8178c4f52619888eb7"
+        }
+      },
+      "vs_holopress_default": "loss",
+      "vs_holopress_fast": "loss"
+    },
+    {
+      "id": "synth-gradient",
+      "class": "gradient",
+      "split": "development",
+      "width": 512,
+      "height": 384,
+      "sha256_rgba": "57f1c5bffafa52799f7d0ff24a4d54e8de3a4c8ffc10ab939e15a9f419effba3",
+      "codecs": {
+        "holopress-grok": {
+          "ok": true,
+          "bytes": 48965,
+          "enc_s": 3.2142,
+          "dec_s": 0.0328,
+          "sha256": "57f1c5bffafa52799f7d0ff24a4d54e8de3a4c8ffc10ab939e15a9f419effba3"
+        },
+        "holopress-grok-fast": {
+          "ok": true,
+          "bytes": 51827,
+          "enc_s": 0.3851,
+          "dec_s": 0.0414,
+          "sha256": "57f1c5bffafa52799f7d0ff24a4d54e8de3a4c8ffc10ab939e15a9f419effba3"
+        },
+        "holopress-fast": {
+          "ok": true,
+          "bytes": 53552,
+          "enc_s": 0.7659,
+          "dec_s": 0.0341,
+          "sha256": "57f1c5bffafa52799f7d0ff24a4d54e8de3a4c8ffc10ab939e15a9f419effba3"
+        },
+        "holopress-default": {
+          "ok": true,
+          "bytes": 53552,
+          "enc_s": 13.2084,
+          "dec_s": 0.0328,
+          "sha256": "57f1c5bffafa52799f7d0ff24a4d54e8de3a4c8ffc10ab939e15a9f419effba3"
+        },
+        "webp-lossless": {
+          "ok": true,
+          "bytes": 72352,
+          "enc_s": 2.1095,
+          "dec_s": 0.0525,
+          "sha256": "57f1c5bffafa52799f7d0ff24a4d54e8de3a4c8ffc10ab939e15a9f419effba3"
+        },
+        "jxl-e9": {
+          "ok": true,
+          "bytes": 43457,
+          "enc_s": 0.6511,
+          "dec_s": 0.0334,
+          "sha256": "57f1c5bffafa52799f7d0ff24a4d54e8de3a4c8ffc10ab939e15a9f419effba3"
+        }
+      },
+      "vs_holopress_default": "win",
+      "vs_holopress_fast": "win"
+    },
+    {
+      "id": "synth-photoish",
+      "class": "photoish",
+      "split": "development",
+      "width": 512,
+      "height": 384,
+      "sha256_rgba": "233781a0ca6d5859d679fd190d54f3a32bf04095415675db485945d4b36b5c9e",
+      "codecs": {
+        "holopress-grok": {
+          "ok": true,
+          "bytes": 123644,
+          "enc_s": 3.347,
+          "dec_s": 0.0513,
+          "sha256": "233781a0ca6d5859d679fd190d54f3a32bf04095415675db485945d4b36b5c9e"
+        },
+        "holopress-grok-fast": {
+          "ok": true,
+          "bytes": 139680,
+          "enc_s": 0.4582,
+          "dec_s": 0.0543,
+          "sha256": "233781a0ca6d5859d679fd190d54f3a32bf04095415675db485945d4b36b5c9e"
+        },
+        "holopress-fast": {
+          "ok": true,
+          "bytes": 149144,
+          "enc_s": 0.9208,
+          "dec_s": 0.0947,
+          "sha256": "233781a0ca6d5859d679fd190d54f3a32bf04095415675db485945d4b36b5c9e"
+        },
+        "holopress-default": {
+          "ok": true,
+          "bytes": 141747,
+          "enc_s": 14.9674,
+          "dec_s": 0.0909,
+          "sha256": "233781a0ca6d5859d679fd190d54f3a32bf04095415675db485945d4b36b5c9e"
+        },
+        "webp-lossless": {
+          "ok": true,
+          "bytes": 148686,
+          "enc_s": 1.6011,
+          "dec_s": 0.0462,
+          "sha256": "233781a0ca6d5859d679fd190d54f3a32bf04095415675db485945d4b36b5c9e"
+        },
+        "jxl-e9": {
+          "ok": true,
+          "bytes": 100022,
+          "enc_s": 0.8661,
+          "dec_s": 0.0347,
+          "sha256": "233781a0ca6d5859d679fd190d54f3a32bf04095415675db485945d4b36b5c9e"
+        }
+      },
+      "vs_holopress_default": "win",
+      "vs_holopress_fast": "win"
+    },
+    {
+      "id": "synth-flat",
+      "class": "flat",
+      "split": "development",
+      "width": 512,
+      "height": 384,
+      "sha256_rgba": "af4e79aca507a83ea36c1e5185816336f0128c088eba4f9098dfb3e0bec4cf45",
+      "codecs": {
+        "holopress-grok": {
+          "ok": true,
+          "bytes": 366,
+          "enc_s": 1.2858,
+          "dec_s": 0.0065,
+          "sha256": "af4e79aca507a83ea36c1e5185816336f0128c088eba4f9098dfb3e0bec4cf45"
+        },
+        "holopress-grok-fast": {
+          "ok": true,
+          "bytes": 366,
+          "enc_s": 0.222,
+          "dec_s": 0.0065,
+          "sha256": "af4e79aca507a83ea36c1e5185816336f0128c088eba4f9098dfb3e0bec4cf45"
+        },
+        "holopress-fast": {
+          "ok": true,
+          "bytes": 349,
+          "enc_s": 0.5414,
+          "dec_s": 0.0028,
+          "sha256": "af4e79aca507a83ea36c1e5185816336f0128c088eba4f9098dfb3e0bec4cf45"
+        },
+        "holopress-default": {
+          "ok": true,
+          "bytes": 349,
+          "enc_s": 14.8991,
+          "dec_s": 0.0028,
+          "sha256": "af4e79aca507a83ea36c1e5185816336f0128c088eba4f9098dfb3e0bec4cf45"
+        },
+        "webp-lossless": {
+          "ok": true,
+          "bytes": 300,
+          "enc_s": 0.1882,
+          "dec_s": 0.0062,
+          "sha256": "af4e79aca507a83ea36c1e5185816336f0128c088eba4f9098dfb3e0bec4cf45"
+        },
+        "jxl-e9": {
+          "ok": true,
+          "bytes": 365,
+          "enc_s": 0.1317,
+          "dec_s": 0.0103,
+          "sha256": "af4e79aca507a83ea36c1e5185816336f0128c088eba4f9098dfb3e0bec4cf45"
+        }
+      },
+      "vs_holopress_default": "loss",
+      "vs_holopress_fast": "loss"
+    },
+    {
+      "id": "synth-noise",
+      "class": "noise",
+      "split": "development",
+      "width": 512,
+      "height": 384,
+      "sha256_rgba": "a8a2296d4ebd21734e856b9a3e3f880c05c4c5109287a42d96f57b66a61f4cac",
+      "codecs": {
+        "holopress-grok": {
+          "ok": true,
+          "bytes": 589848,
+          "enc_s": 2.5428,
+          "dec_s": 0.0068,
+          "sha256": "a8a2296d4ebd21734e856b9a3e3f880c05c4c5109287a42d96f57b66a61f4cac"
+        },
+        "holopress-grok-fast": {
+          "ok": true,
+          "bytes": 589848,
+          "enc_s": 0.5015,
+          "dec_s": 0.0064,
+          "sha256": "a8a2296d4ebd21734e856b9a3e3f880c05c4c5109287a42d96f57b66a61f4cac"
+        },
+        "holopress-fast": {
+          "ok": true,
+          "bytes": 589834,
+          "enc_s": 1.3886,
+          "dec_s": 0.0034,
+          "sha256": "a8a2296d4ebd21734e856b9a3e3f880c05c4c5109287a42d96f57b66a61f4cac"
+        },
+        "holopress-default": {
+          "ok": true,
+          "bytes": 589834,
+          "enc_s": 20.7098,
+          "dec_s": 0.0036,
+          "sha256": "a8a2296d4ebd21734e856b9a3e3f880c05c4c5109287a42d96f57b66a61f4cac"
+        },
+        "webp-lossless": {
+          "ok": true,
+          "bytes": 589904,
+          "enc_s": 2.5127,
+          "dec_s": 0.024,
+          "sha256": "a8a2296d4ebd21734e856b9a3e3f880c05c4c5109287a42d96f57b66a61f4cac"
+        },
+        "jxl-e9": {
+          "ok": true,
+          "bytes": 627528,
+          "enc_s": 0.8409,
+          "dec_s": 0.0472,
+          "sha256": "a8a2296d4ebd21734e856b9a3e3f880c05c4c5109287a42d96f57b66a61f4cac"
+        }
+      },
+      "vs_holopress_default": "loss",
+      "vs_holopress_fast": "loss"
+    },
+    {
+      "id": "synth-shader",
+      "class": "shader",
+      "split": "development",
+      "width": 512,
+      "height": 384,
+      "sha256_rgba": "988e34fede08bd478229a9b079c082fc333811bc071873c2360799cf2da89ba8",
+      "codecs": {
+        "holopress-grok": {
+          "ok": true,
+          "bytes": 87558,
+          "enc_s": 4.0148,
+          "dec_s": 0.0392,
+          "sha256": "988e34fede08bd478229a9b079c082fc333811bc071873c2360799cf2da89ba8"
+        },
+        "holopress-grok-fast": {
+          "ok": true,
+          "bytes": 116936,
+          "enc_s": 0.6274,
+          "dec_s": 0.0447,
+          "sha256": "988e34fede08bd478229a9b079c082fc333811bc071873c2360799cf2da89ba8"
+        },
+        "holopress-fast": {
+          "ok": true,
+          "bytes": 94399,
+          "enc_s": 0.9483,
+          "dec_s": 0.0443,
+          "sha256": "988e34fede08bd478229a9b079c082fc333811bc071873c2360799cf2da89ba8"
+        },
+        "holopress-default": {
+          "ok": true,
+          "bytes": 94399,
+          "enc_s": 15.6064,
+          "dec_s": 0.043,
+          "sha256": "988e34fede08bd478229a9b079c082fc333811bc071873c2360799cf2da89ba8"
+        },
+        "webp-lossless": {
+          "ok": true,
+          "bytes": 96032,
+          "enc_s": 1.6383,
+          "dec_s": 0.0562,
+          "sha256": "988e34fede08bd478229a9b079c082fc333811bc071873c2360799cf2da89ba8"
+        },
+        "jxl-e9": {
+          "ok": true,
+          "bytes": 91944,
+          "enc_s": 0.4119,
+          "dec_s": 0.0229,
+          "sha256": "988e34fede08bd478229a9b079c082fc333811bc071873c2360799cf2da89ba8"
+        }
+      },
+      "vs_holopress_default": "win",
+      "vs_holopress_fast": "win"
+    },
+    {
+      "id": "synth-alpha-logo",
+      "class": "alpha-logo",
+      "split": "development",
+      "width": 512,
+      "height": 384,
+      "sha256_rgba": "d79e9e79f9a6bec9e915f90dd863b6b4525c42a1a4da101c69e964bad2867094",
+      "codecs": {
+        "holopress-grok": {
+          "ok": true,
+          "bytes": 439857,
+          "enc_s": 4.6847,
+          "dec_s": 0.0199,
+          "sha256": "d79e9e79f9a6bec9e915f90dd863b6b4525c42a1a4da101c69e964bad2867094"
+        },
+        "holopress-grok-fast": {
+          "ok": true,
+          "bytes": 440670,
+          "enc_s": 0.4652,
+          "dec_s": 0.0199,
+          "sha256": "d79e9e79f9a6bec9e915f90dd863b6b4525c42a1a4da101c69e964bad2867094"
+        },
+        "holopress-fast": {
+          "ok": true,
+          "bytes": 467338,
+          "enc_s": 1.2354,
+          "dec_s": 0.1238,
+          "sha256": "d79e9e79f9a6bec9e915f90dd863b6b4525c42a1a4da101c69e964bad2867094"
+        },
+        "holopress-default": {
+          "ok": true,
+          "bytes": 450695,
+          "enc_s": 20.2417,
+          "dec_s": 0.0887,
+          "sha256": "d79e9e79f9a6bec9e915f90dd863b6b4525c42a1a4da101c69e964bad2867094"
+        },
+        "webp-lossless": {
+          "ok": true,
+          "bytes": 436552,
+          "enc_s": 2.8537,
+          "dec_s": 0.035,
+          "sha256": "d79e9e79f9a6bec9e915f90dd863b6b4525c42a1a4da101c69e964bad2867094"
+        },
+        "jxl-e9": {
+          "ok": true,
+          "bytes": 468682,
+          "enc_s": 0.9753,
+          "dec_s": 0.043,
+          "sha256": "d79e9e79f9a6bec9e915f90dd863b6b4525c42a1a4da101c69e964bad2867094"
+        }
+      },
+      "vs_holopress_default": "win",
+      "vs_holopress_fast": "win"
+    },
+    {
+      "id": "synth-alpha-gradient",
+      "class": "alpha-gradient",
+      "split": "development",
+      "width": 512,
+      "height": 384,
+      "sha256_rgba": "b3a042b823fcc8f1b9ee2e272f40085f9872180201e686c2558a04c26ea0b77e",
+      "codecs": {
+        "holopress-grok": {
+          "ok": true,
+          "bytes": 49250,
+          "enc_s": 3.2349,
+          "dec_s": 0.0518,
+          "sha256": "b3a042b823fcc8f1b9ee2e272f40085f9872180201e686c2558a04c26ea0b77e"
+        },
+        "holopress-grok-fast": {
+          "ok": true,
+          "bytes": 52126,
+          "enc_s": 0.3997,
+          "dec_s": 0.0357,
+          "sha256": "b3a042b823fcc8f1b9ee2e272f40085f9872180201e686c2558a04c26ea0b77e"
+        },
+        "holopress-fast": {
+          "ok": true,
+          "bytes": 53776,
+          "enc_s": 0.7724,
+          "dec_s": 0.0346,
+          "sha256": "b3a042b823fcc8f1b9ee2e272f40085f9872180201e686c2558a04c26ea0b77e"
+        },
+        "holopress-default": {
+          "ok": true,
+          "bytes": 53776,
+          "enc_s": 12.7496,
+          "dec_s": 0.0369,
+          "sha256": "b3a042b823fcc8f1b9ee2e272f40085f9872180201e686c2558a04c26ea0b77e"
+        },
+        "webp-lossless": {
+          "ok": true,
+          "bytes": 71706,
+          "enc_s": 4.305,
+          "dec_s": 0.0606,
+          "sha256": "b3a042b823fcc8f1b9ee2e272f40085f9872180201e686c2558a04c26ea0b77e"
+        },
+        "jxl-e9": {
+          "ok": true,
+          "bytes": 43453,
+          "enc_s": 0.6467,
+          "dec_s": 0.0272,
+          "sha256": "b3a042b823fcc8f1b9ee2e272f40085f9872180201e686c2558a04c26ea0b77e"
+        }
+      },
+      "vs_holopress_default": "win",
+      "vs_holopress_fast": "win"
+    },
+    {
+      "id": "synth-alpha-photo",
+      "class": "alpha-photo",
+      "split": "development",
+      "width": 512,
+      "height": 384,
+      "sha256_rgba": "d508f6555f3ee8a5968a1b97f390deca9808b8f6de0e0fbd5b816dc835368d89",
+      "codecs": {
+        "holopress-grok": {
+          "ok": true,
+          "bytes": 430370,
+          "enc_s": 3.8229,
+          "dec_s": 0.0203,
+          "sha256": "d508f6555f3ee8a5968a1b97f390deca9808b8f6de0e0fbd5b816dc835368d89"
+        },
+        "holopress-grok-fast": {
+          "ok": true,
+          "bytes": 451482,
+          "enc_s": 0.5392,
+          "dec_s": 0.103,
+          "sha256": "d508f6555f3ee8a5968a1b97f390deca9808b8f6de0e0fbd5b816dc835368d89"
+        },
+        "holopress-fast": {
+          "ok": true,
+          "bytes": 464753,
+          "enc_s": 1.3214,
+          "dec_s": 0.1567,
+          "sha256": "d508f6555f3ee8a5968a1b97f390deca9808b8f6de0e0fbd5b816dc835368d89"
+        },
+        "holopress-default": {
+          "ok": true,
+          "bytes": 433118,
+          "enc_s": 17.9607,
+          "dec_s": 0.1413,
+          "sha256": "d508f6555f3ee8a5968a1b97f390deca9808b8f6de0e0fbd5b816dc835368d89"
+        },
+        "webp-lossless": {
+          "ok": true,
+          "bytes": 427874,
+          "enc_s": 4.6577,
+          "dec_s": 0.0736,
+          "sha256": "d508f6555f3ee8a5968a1b97f390deca9808b8f6de0e0fbd5b816dc835368d89"
+        },
+        "jxl-e9": {
+          "ok": true,
+          "bytes": 425777,
+          "enc_s": 1.1074,
+          "dec_s": 0.0464,
+          "sha256": "d508f6555f3ee8a5968a1b97f390deca9808b8f6de0e0fbd5b816dc835368d89"
+        }
+      },
+      "vs_holopress_default": "win",
+      "vs_holopress_fast": "win"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+bench kodim01 768x512
+  hpg 485520 ok=True  hp-default 470123 ok=True  loss
+bench kodim02 768x512
+  hpg 424010 ok=True  hp-default 402552 ok=True  loss
+bench kodim03 768x512
+  hpg 358736 ok=True  hp-default 319029 ok=True  loss
+bench kodim04 512x768
+  hpg 441510 ok=True  hp-default 423617 ok=True  loss
+bench kodim05 768x512
+  hpg 522856 ok=True  hp-default 527399 ok=True  win
+bench kodim06 768x512
+  hpg 449285 ok=True  hp-default 432992 ok=True  loss
+bench synth-gradient 512x384
+  hpg 48965 ok=True  hp-default 53552 ok=True  win
+bench synth-photoish 512x384
+  hpg 123644 ok=True  hp-default 141747 ok=True  win
+bench synth-flat 512x384
+  hpg 366 ok=True  hp-default 349 ok=True  loss
+bench synth-noise 512x384
+  hpg 589848 ok=True  hp-default 589834 ok=True  loss
+bench synth-shader 512x384
+  hpg 87558 ok=True  hp-default 94399 ok=True  win
+bench synth-alpha-logo 512x384
+  hpg 439857 ok=True  hp-default 450695 ok=True  win
+bench synth-alpha-gradient 512x384
+  hpg 49250 ok=True  hp-default 53776 ok=True  win
+bench synth-alpha-photo 512x384
+  hpg 430370 ok=True  hp-default 433118 ok=True  win
+wrote /agent/repos/tmp-51fc9c9e3a79da5e/results/benchmark-development.json

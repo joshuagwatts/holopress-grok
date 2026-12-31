@@ -1,0 +1,71 @@
+bench kodim07 768x512
+  hpg 390592 ok=True  hp-default 356477 ok=True  loss
+bench kodim08 768x512
+  hpg 528350 ok=True  hp-default 521506 ok=True  loss
+bench kodim09 512x768
+  hpg 411654 ok=True  hp-default 376152 ok=True  loss
+bench kodim10 512x768
+  hpg 421236 ok=True  hp-default 394730 ok=True  loss
+bench kodim11 768x512
+  hpg 433969 ok=True  hp-default 418486 ok=True  loss
+bench kodim12 768x512
+  hpg 386456 ok=True  hp-default 348546 ok=True  loss
+bench kodim13 768x512
+  hpg 580839 ok=True  hp-default 577561 ok=True  loss
+bench kodim14 768x512
+  hpg 487413 ok=True  hp-default 477333 ok=True  loss
+bench kodim15 768x512
+  hpg 419705 ok=True  hp-default 387178 ok=True  loss
+bench kodim16 768x512
+  hpg 401472 ok=True  hp-default 366400 ok=True  loss
+bench kodim17 512x768
+  hpg 421120 ok=True  hp-default 404318 ok=True  loss
+bench kodim18 512x768
+  hpg 538199 ok=True  hp-default 532055 ok=True  loss
+bench kodim19 512x768
+  hpg 462388 ok=True  hp-default 447469 ok=True  loss
+bench kodim20 768x512
+  hpg 367985 ok=True  hp-default 339169 ok=True  loss
+bench kodim21 768x512
+  hpg 469876 ok=True  hp-default 438398 ok=True  loss
+bench kodim22 768x512
+  hpg 503137 ok=True  hp-default 495950 ok=True  loss
+bench kodim23 768x512
+  hpg 404106 ok=True  hp-default 384792 ok=True  loss
+bench kodim24 768x512
+  hpg 478695 ok=True  hp-default 454567 ok=True  loss
+bench sipi-4.1.01 256x256
+  hpg 113086 ok=True  hp-default 110239 ok=True  loss
+bench sipi-4.1.05 256x256
+  hpg 102431 ok=True  hp-default 101276 ok=True  loss
+bench sipi-4.1.06 256x256
+  hpg 120496 ok=True  hp-default 117794 ok=True  loss
+bench sipi-4.1.07 256x256
+  hpg 57256 ok=True  hp-default 61626 ok=True  win
+bench sipi-4.1.08 256x256
+  hpg 65964 ok=True  hp-default 70259 ok=True  win
+bench sipi-4.2.03 512x512
+  hpg 588673 ok=True  hp-default 578058 ok=True  loss
+bench sipi-4.2.05 512x512
+  hpg 363930 ok=True  hp-default 364537 ok=True  win
+bench sipi-4.2.06 512x512
+  hpg 513238 ok=True  hp-default 514399 ok=True  win
+bench sipi-4.2.07 512x512
+  hpg 465250 ok=True  hp-default 470433 ok=True  win
+bench synth-gradient 512x384
+  hpg 48954 ok=True  hp-default 53515 ok=True  win
+bench synth-photoish 512x384
+  hpg 119015 ok=True  hp-default 136737 ok=True  win
+bench synth-flat 512x384
+  hpg 344 ok=True  hp-default 337 ok=True  loss
+bench synth-noise 512x384
+  hpg 589848 ok=True  hp-default 589834 ok=True  loss
+bench synth-shader 512x384
+  hpg 87389 ok=True  hp-default 94190 ok=True  win
+bench synth-alpha-logo 512x384
+  hpg 439597 ok=True  hp-default 450853 ok=True  win
+bench synth-alpha-gradient 512x384
+  hpg 49283 ok=True  hp-default 53676 ok=True  win
+bench synth-alpha-photo 512x384
+  hpg 432166 ok=True  hp-default 435779 ok=True  win
+wrote /agent/repos/tmp-51fc9c9e3a79da5e/results/benchmark-held_out.json

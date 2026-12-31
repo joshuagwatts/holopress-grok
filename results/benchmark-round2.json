@@ -1,0 +1,2489 @@
+{
+  "split": "held_out",
+  "rows": [
+    {
+      "id": "sipi-4.1.02",
+      "class": "photo",
+      "split": "held_out",
+      "width": 256,
+      "height": 256,
+      "sha256_rgba": "255f64ab0b2f854011c1042e7e3a75f070546bf15ba49d1029520d6bee029177",
+      "codecs": {
+        "holopress-grok": {
+          "ok": true,
+          "bytes": 94767,
+          "enc_s": 2.6199,
+          "dec_s": 0.5555,
+          "sha256": "255f64ab0b2f854011c1042e7e3a75f070546bf15ba49d1029520d6bee029177"
+        },
+        "holopress-grok-fast": {
+          "ok": true,
+          "bytes": 94767,
+          "enc_s": 0.9395,
+          "dec_s": 0.5611,
+          "sha256": "255f64ab0b2f854011c1042e7e3a75f070546bf15ba49d1029520d6bee029177"
+        },
+        "holopress-fast": {
+          "ok": true,
+          "bytes": 99181,
+          "enc_s": 0.4576,
+          "dec_s": 0.0415,
+          "sha256": "255f64ab0b2f854011c1042e7e3a75f070546bf15ba49d1029520d6bee029177",
+          "error": null
+        },
+        "holopress-default": {
+          "ok": true,
+          "bytes": 96704,
+          "enc_s": 7.5055,
+          "dec_s": 0.0443,
+          "sha256": "255f64ab0b2f854011c1042e7e3a75f070546bf15ba49d1029520d6bee029177",
+          "error": null
+        },
+        "holopress-merge3-fast": {
+          "ok": false,
+          "error": "missing /tmp/holopress-merge3/hp6merge3; public lab/work-merge3/holopress6.c includes vs2.inc.c and cascade.inc.c, which are not in the published tree",
+          "bytes": 0,
+          "enc_s": 0,
+          "dec_s": 0
+        },
+        "holopress-merge3-archive": {
+          "ok": false,
+          "error": "missing /tmp/holopress-merge3/hp6merge3; public lab/work-merge3/holopress6.c includes vs2.inc.c and cascade.inc.c, which are not in the published tree",
+          "bytes": 0,
+          "enc_s": 0,
+          "dec_s": 0
+        },
+        "holopress-merge3-edit": {
+          "ok": false,
+          "error": "missing /tmp/holopress-merge3/hp6merge3; public lab/work-merge3/holopress6.c includes vs2.inc.c and cascade.inc.c, which are not in the published tree",
+          "bytes": 0,
+          "enc_s": 0,
+          "dec_s": 0
+        },
+        "webp-lossless": {
+          "ok": true,
+          "bytes": 95072,
+          "enc_s": 2.0723,
+          "dec_s": 0.0198,
+          "sha256": "255f64ab0b2f854011c1042e7e3a75f070546bf15ba49d1029520d6bee029177"
+        },
+        "jxl-e9": {
+          "ok": true,
+          "bytes": 85211,
+          "enc_s": 0.4014,
+          "dec_s": 0.0331,
+          "sha256": "255f64ab0b2f854011c1042e7e3a75f070546bf15ba49d1029520d6bee029177"
+        },
+        "holopress-zip-fast": {
+          "ok": true,
+          "bytes": 97319,
+          "enc_s": 0.4738,
+          "dec_s": 0.053,
+          "sha256": "255f64ab0b2f854011c1042e7e3a75f070546bf15ba49d1029520d6bee029177"
+        },
+        "holopress-zip-default": {
+          "ok": true,
+          "bytes": 96704,
+          "enc_s": 7.4746,
+          "dec_s": 0.0411,
+          "sha256": "255f64ab0b2f854011c1042e7e3a75f070546bf15ba49d1029520d6bee029177"
+        }
+      },
+      "vs_holopress_default": "win",
+      "vs_holopress_fast": "win",
+      "vs_holopress_zip_default": "win"
+    },
+    {
+      "id": "sipi-4.1.03",
+      "class": "photo",
+      "split": "held_out",
+      "width": 256,
+      "height": 256,
+      "sha256_rgba": "741755a94599a722aa06caf7eb9f5cfeaf1e9b2fd75c027728e66f27f5e5dbc4",
+      "codecs": {
+        "holopress-grok": {
+          "ok": true,
+          "bytes": 77835,
+          "enc_s": 2.8075,
+          "dec_s": 0.6423,
+          "sha256": "741755a94599a722aa06caf7eb9f5cfeaf1e9b2fd75c027728e66f27f5e5dbc4"
+        },
+        "holopress-grok-fast": {
+          "ok": true,
+          "bytes": 77835,
+          "enc_s": 1.011,
+          "dec_s": 0.6403,
+          "sha256": "741755a94599a722aa06caf7eb9f5cfeaf1e9b2fd75c027728e66f27f5e5dbc4"
+        },
+        "holopress-fast": {
+          "ok": true,
+          "bytes": 80593,
+          "enc_s": 0.32,
+          "dec_s": 0.0117,
+          "sha256": "741755a94599a722aa06caf7eb9f5cfeaf1e9b2fd75c027728e66f27f5e5dbc4",
+          "error": null
+        },
+        "holopress-default": {
+          "ok": true,
+          "bytes": 79144,
+          "enc_s": 9.4329,
+          "dec_s": 0.0453,
+          "sha256": "741755a94599a722aa06caf7eb9f5cfeaf1e9b2fd75c027728e66f27f5e5dbc4",
+          "error": null
+        },
+        "holopress-merge3-fast": {
+          "ok": false,
+          "error": "missing /tmp/holopress-merge3/hp6merge3; public lab/work-merge3/holopress6.c includes vs2.inc.c and cascade.inc.c, which are not in the published tree",
+          "bytes": 0,
+          "enc_s": 0,
+          "dec_s": 0
+        },
+        "holopress-merge3-archive": {
+          "ok": false,
+          "error": "missing /tmp/holopress-merge3/hp6merge3; public lab/work-merge3/holopress6.c includes vs2.inc.c and cascade.inc.c, which are not in the published tree",
+          "bytes": 0,
+          "enc_s": 0,
+          "dec_s": 0
+        },
+        "holopress-merge3-edit": {
+          "ok": false,
+          "error": "missing /tmp/holopress-merge3/hp6merge3; public lab/work-merge3/holopress6.c includes vs2.inc.c and cascade.inc.c, which are not in the published tree",
+          "bytes": 0,
+          "enc_s": 0,
+          "dec_s": 0
+        },
+        "webp-lossless": {
+          "ok": true,
+          "bytes": 75710,
+          "enc_s": 2.0723,
+          "dec_s": 0.0326,
+          "sha256": "741755a94599a722aa06caf7eb9f5cfeaf1e9b2fd75c027728e66f27f5e5dbc4"
+        },
+        "jxl-e9": {
+          "ok": true,
+          "bytes": 75622,
+          "enc_s": 0.3505,
+          "dec_s": 0.0265,
+          "sha256": "741755a94599a722aa06caf7eb9f5cfeaf1e9b2fd75c027728e66f27f5e5dbc4"
+        },
+        "holopress-zip-fast": {
+          "ok": true,
+          "bytes": 80292,
+          "enc_s": 0.4133,
+          "dec_s": 0.0462,
+          "sha256": "741755a94599a722aa06caf7eb9f5cfeaf1e9b2fd75c027728e66f27f5e5dbc4"
+        },
+        "holopress-zip-default": {
+          "ok": true,
+          "bytes": 79144,
+          "enc_s": 8.9365,
+          "dec_s": 0.0427,
+          "sha256": "741755a94599a722aa06caf7eb9f5cfeaf1e9b2fd75c027728e66f27f5e5dbc4"
+        }
+      },
+      "vs_holopress_default": "win",
+      "vs_holopress_fast": "win",
+      "vs_holopress_zip_default": "win"
+    },
+    {
+      "id": "sipi-4.1.04",
+      "class": "photo",
+      "split": "held_out",
+      "width": 256,
+      "height": 256,
+      "sha256_rgba": "a16106c8304aa2f081051a8d4e72ffa6f2b21e3b0de26ed61ff4a2f630b5b0c0",
+      "codecs": {
+        "holopress-grok": {
+          "ok": true,
+          "bytes": 92695,
+          "enc_s": 2.7599,
+          "dec_s": 0.0295,
+          "sha256": "a16106c8304aa2f081051a8d4e72ffa6f2b21e3b0de26ed61ff4a2f630b5b0c0"
+        },
+        "holopress-grok-fast": {
+          "ok": true,
+          "bytes": 93713,
+          "enc_s": 1.1136,
+          "dec_s": 0.0307,
+          "sha256": "a16106c8304aa2f081051a8d4e72ffa6f2b21e3b0de26ed61ff4a2f630b5b0c0"
+        },
+        "holopress-fast": {
+          "ok": true,
+          "bytes": 93643,
+          "enc_s": 0.3774,
+          "dec_s": 0.0145,
+          "sha256": "a16106c8304aa2f081051a8d4e72ffa6f2b21e3b0de26ed61ff4a2f630b5b0c0",
+          "error": null
+        },
+        "holopress-default": {
+          "ok": true,
+          "bytes": 92317,
+          "enc_s": 7.2226,
+          "dec_s": 0.0493,
+          "sha256": "a16106c8304aa2f081051a8d4e72ffa6f2b21e3b0de26ed61ff4a2f630b5b0c0",
+          "error": null
+        },
+        "holopress-merge3-fast": {
+          "ok": false,
+          "error": "missing /tmp/holopress-merge3/hp6merge3; public lab/work-merge3/holopress6.c includes vs2.inc.c and cascade.inc.c, which are not in the published tree",
+          "bytes": 0,
+          "enc_s": 0,
+          "dec_s": 0
+        },
+        "holopress-merge3-archive": {
+          "ok": false,
+          "error": "missing /tmp/holopress-merge3/hp6merge3; public lab/work-merge3/holopress6.c includes vs2.inc.c and cascade.inc.c, which are not in the published tree",
+          "bytes": 0,
+          "enc_s": 0,
+          "dec_s": 0
+        },
+        "holopress-merge3-edit": {
+          "ok": false,
+          "error": "missing /tmp/holopress-merge3/hp6merge3; public lab/work-merge3/holopress6.c includes vs2.inc.c and cascade.inc.c, which are not in the published tree",
+          "bytes": 0,
+          "enc_s": 0,
+          "dec_s": 0
+        },
+        "webp-lossless": {
+          "ok": true,
+          "bytes": 88734,
+          "enc_s": 2.2333,
+          "dec_s": 0.0251,
+          "sha256": "a16106c8304aa2f081051a8d4e72ffa6f2b21e3b0de26ed61ff4a2f630b5b0c0"
+        },
+        "jxl-e9": {
+          "ok": true,
+          "bytes": 83092,
+          "enc_s": 0.3807,
+          "dec_s": 0.0259,
+          "sha256": "a16106c8304aa2f081051a8d4e72ffa6f2b21e3b0de26ed61ff4a2f630b5b0c0"
+        },
+        "holopress-zip-fast": {
+          "ok": true,
+          "bytes": 92730,
+          "enc_s": 0.4559,
+          "dec_s": 0.0558,
+          "sha256": "a16106c8304aa2f081051a8d4e72ffa6f2b21e3b0de26ed61ff4a2f630b5b0c0"
+        },
+        "holopress-zip-default": {
+          "ok": true,
+          "bytes": 92317,
+          "enc_s": 6.7929,
+          "dec_s": 0.044,
+          "sha256": "a16106c8304aa2f081051a8d4e72ffa6f2b21e3b0de26ed61ff4a2f630b5b0c0"
+        }
+      },
+      "vs_holopress_default": "loss",
+      "vs_holopress_fast": "win",
+      "vs_holopress_zip_default": "loss"
+    },
+    {
+      "id": "sipi-4.2.01",
+      "class": "photo",
+      "split": "held_out",
+      "width": 512,
+      "height": 512,
+      "sha256_rgba": "4912750c14879b0a91b72e36ea9c0f54c1a1254b521ba56df6a79f5b83bc67b3",
+      "codecs": {
+        "holopress-grok": {
+          "ok": true,
+          "bytes": 343135,
+          "enc_s": 10.6843,
+          "dec_s": 0.0971,
+          "sha256": "4912750c14879b0a91b72e36ea9c0f54c1a1254b521ba56df6a79f5b83bc67b3"
+        },
+        "holopress-grok-fast": {
+          "ok": true,
+          "bytes": 368137,
+          "enc_s": 3.9917,
+          "dec_s": 0.1029,
+          "sha256": "4912750c14879b0a91b72e36ea9c0f54c1a1254b521ba56df6a79f5b83bc67b3"
+        },
+        "holopress-fast": {
+          "ok": true,
+          "bytes": 371969,
+          "enc_s": 1.1518,
+          "dec_s": 0.0536,
+          "sha256": "4912750c14879b0a91b72e36ea9c0f54c1a1254b521ba56df6a79f5b83bc67b3",
+          "error": null
+        },
+        "holopress-default": {
+          "ok": true,
+          "bytes": 350572,
+          "enc_s": 24.2172,
+          "dec_s": 0.1796,
+          "sha256": "4912750c14879b0a91b72e36ea9c0f54c1a1254b521ba56df6a79f5b83bc67b3",
+          "error": null
+        },
+        "holopress-merge3-fast": {
+          "ok": false,
+          "error": "missing /tmp/holopress-merge3/hp6merge3; public lab/work-merge3/holopress6.c includes vs2.inc.c and cascade.inc.c, which are not in the published tree",
+          "bytes": 0,
+          "enc_s": 0,
+          "dec_s": 0
+        },
+        "holopress-merge3-archive": {
+          "ok": false,
+          "error": "missing /tmp/holopress-merge3/hp6merge3; public lab/work-merge3/holopress6.c includes vs2.inc.c and cascade.inc.c, which are not in the published tree",
+          "bytes": 0,
+          "enc_s": 0,
+          "dec_s": 0
+        },
+        "holopress-merge3-edit": {
+          "ok": false,
+          "error": "missing /tmp/holopress-merge3/hp6merge3; public lab/work-merge3/holopress6.c includes vs2.inc.c and cascade.inc.c, which are not in the published tree",
+          "bytes": 0,
+          "enc_s": 0,
+          "dec_s": 0
+        },
+        "webp-lossless": {
+          "ok": true,
+          "bytes": 336284,
+          "enc_s": 4.1056,
+          "dec_s": 0.1265,
+          "sha256": "4912750c14879b0a91b72e36ea9c0f54c1a1254b521ba56df6a79f5b83bc67b3"
+        },
+        "jxl-e9": {
+          "ok": true,
+          "bytes": 331189,
+          "enc_s": 1.1295,
+          "dec_s": 0.052,
+          "sha256": "4912750c14879b0a91b72e36ea9c0f54c1a1254b521ba56df6a79f5b83bc67b3"
+        },
+        "holopress-zip-fast": {
+          "ok": true,
+          "bytes": 364676,
+          "enc_s": 1.3326,
+          "dec_s": 0.2398,
+          "sha256": "4912750c14879b0a91b72e36ea9c0f54c1a1254b521ba56df6a79f5b83bc67b3"
+        },
+        "holopress-zip-default": {
+          "ok": true,
+          "bytes": 350572,
+          "enc_s": 23.0504,
+          "dec_s": 0.165,
+          "sha256": "4912750c14879b0a91b72e36ea9c0f54c1a1254b521ba56df6a79f5b83bc67b3"
+        }
+      },
+      "vs_holopress_default": "win",
+      "vs_holopress_fast": "win",
+      "vs_holopress_zip_default": "win"
+    },
+    {
+      "id": "sipi-5.2.08",
+      "class": "photo",
+      "split": "held_out",
+      "width": 512,
+      "height": 512,
+      "sha256_rgba": "b10eb90c40084766723546dc0cea9f5cf2ff4893d892cafb0a00bac8b04f6e33",
+      "codecs": {
+        "holopress-grok": {
+          "ok": true,
+          "bytes": 139224,
+          "enc_s": 7.3156,
+          "dec_s": 2.1931,
+          "sha256": "b10eb90c40084766723546dc0cea9f5cf2ff4893d892cafb0a00bac8b04f6e33"
+        },
+        "holopress-grok-fast": {
+          "ok": true,
+          "bytes": 139545,
+          "enc_s": 3.0736,
+          "dec_s": 2.1955,
+          "sha256": "b10eb90c40084766723546dc0cea9f5cf2ff4893d892cafb0a00bac8b04f6e33"
+        },
+        "holopress-fast": {
+          "ok": true,
+          "bytes": 141263,
+          "enc_s": 1.1418,
+          "dec_s": 0.0287,
+          "sha256": "b10eb90c40084766723546dc0cea9f5cf2ff4893d892cafb0a00bac8b04f6e33",
+          "error": null
+        },
+        "holopress-default": {
+          "ok": true,
+          "bytes": 140105,
+          "enc_s": 26.6432,
+          "dec_s": 0.1291,
+          "sha256": "b10eb90c40084766723546dc0cea9f5cf2ff4893d892cafb0a00bac8b04f6e33",
+          "error": null
+        },
+        "holopress-merge3-fast": {
+          "ok": false,
+          "error": "missing /tmp/holopress-merge3/hp6merge3; public lab/work-merge3/holopress6.c includes vs2.inc.c and cascade.inc.c, which are not in the published tree",
+          "bytes": 0,
+          "enc_s": 0,
+          "dec_s": 0
+        },
+        "holopress-merge3-archive": {
+          "ok": false,
+          "error": "missing /tmp/holopress-merge3/hp6merge3; public lab/work-merge3/holopress6.c includes vs2.inc.c and cascade.inc.c, which are not in the published tree",
+          "bytes": 0,
+          "enc_s": 0,
+          "dec_s": 0
+        },
+        "holopress-merge3-edit": {
+          "ok": false,
+          "error": "missing /tmp/holopress-merge3/hp6merge3; public lab/work-merge3/holopress6.c includes vs2.inc.c and cascade.inc.c, which are not in the published tree",
+          "bytes": 0,
+          "enc_s": 0,
+          "dec_s": 0
+        },
+        "webp-lossless": {
+          "ok": true,
+          "bytes": 140656,
+          "enc_s": 2.8813,
+          "dec_s": 0.0591,
+          "sha256": "b10eb90c40084766723546dc0cea9f5cf2ff4893d892cafb0a00bac8b04f6e33"
+        },
+        "jxl-e9": {
+          "ok": true,
+          "bytes": 136917,
+          "enc_s": 0.3689,
+          "dec_s": 0.0266,
+          "sha256": "b10eb90c40084766723546dc0cea9f5cf2ff4893d892cafb0a00bac8b04f6e33"
+        },
+        "holopress-zip-fast": {
+          "ok": true,
+          "bytes": 141263,
+          "enc_s": 1.2688,
+          "dec_s": 0.0324,
+          "sha256": "b10eb90c40084766723546dc0cea9f5cf2ff4893d892cafb0a00bac8b04f6e33"
+        },
+        "holopress-zip-default": {
+          "ok": true,
+          "bytes": 140105,
+          "enc_s": 25.3698,
+          "dec_s": 0.1167,
+          "sha256": "b10eb90c40084766723546dc0cea9f5cf2ff4893d892cafb0a00bac8b04f6e33"
+        }
+      },
+      "vs_holopress_default": "win",
+      "vs_holopress_fast": "win",
+      "vs_holopress_zip_default": "win"
+    },
+    {
+      "id": "sipi-5.2.09",
+      "class": "photo",
+      "split": "held_out",
+      "width": 512,
+      "height": 512,
+      "sha256_rgba": "c691019cc857b5c29f13d60f7bbc626f1c5d57599d0d91a0e54d004532c1d68f",
+      "codecs": {
+        "holopress-grok": {
+          "ok": true,
+          "bytes": 159994,
+          "enc_s": 7.5193,
+          "dec_s": 2.193,
+          "sha256": "c691019cc857b5c29f13d60f7bbc626f1c5d57599d0d91a0e54d004532c1d68f"
+        },
+        "holopress-grok-fast": {
+          "ok": true,
+          "bytes": 160503,
+          "enc_s": 3.2078,
+          "dec_s": 0.0582,
+          "sha256": "c691019cc857b5c29f13d60f7bbc626f1c5d57599d0d91a0e54d004532c1d68f"
+        },
+        "holopress-fast": {
+          "ok": true,
+          "bytes": 162972,
+          "enc_s": 1.1426,
+          "dec_s": 0.1089,
+          "sha256": "c691019cc857b5c29f13d60f7bbc626f1c5d57599d0d91a0e54d004532c1d68f",
+          "error": null
+        },
+        "holopress-default": {
+          "ok": true,
+          "bytes": 160681,
+          "enc_s": 26.8571,
+          "dec_s": 0.1301,
+          "sha256": "c691019cc857b5c29f13d60f7bbc626f1c5d57599d0d91a0e54d004532c1d68f",
+          "error": null
+        },
+        "holopress-merge3-fast": {
+          "ok": false,
+          "error": "missing /tmp/holopress-merge3/hp6merge3; public lab/work-merge3/holopress6.c includes vs2.inc.c and cascade.inc.c, which are not in the published tree",
+          "bytes": 0,
+          "enc_s": 0,
+          "dec_s": 0
+        },
+        "holopress-merge3-archive": {
+          "ok": false,
+          "error": "missing /tmp/holopress-merge3/hp6merge3; public lab/work-merge3/holopress6.c includes vs2.inc.c and cascade.inc.c, which are not in the published tree",
+          "bytes": 0,
+          "enc_s": 0,
+          "dec_s": 0
+        },
+        "holopress-merge3-edit": {
+          "ok": false,
+          "error": "missing /tmp/holopress-merge3/hp6merge3; public lab/work-merge3/holopress6.c includes vs2.inc.c and cascade.inc.c, which are not in the published tree",
+          "bytes": 0,
+          "enc_s": 0,
+          "dec_s": 0
+        },
+        "webp-lossless": {
+          "ok": true,
+          "bytes": 166284,
+          "enc_s": 3.4594,
+          "dec_s": 0.0659,
+          "sha256": "c691019cc857b5c29f13d60f7bbc626f1c5d57599d0d91a0e54d004532c1d68f"
+        },
+        "jxl-e9": {
+          "ok": true,
+          "bytes": 152857,
+          "enc_s": 0.4009,
+          "dec_s": 0.028,
+          "sha256": "c691019cc857b5c29f13d60f7bbc626f1c5d57599d0d91a0e54d004532c1d68f"
+        },
+        "holopress-zip-fast": {
+          "ok": true,
+          "bytes": 162972,
+          "enc_s": 1.2599,
+          "dec_s": 0.0932,
+          "sha256": "c691019cc857b5c29f13d60f7bbc626f1c5d57599d0d91a0e54d004532c1d68f"
+        },
+        "holopress-zip-default": {
+          "ok": true,
+          "bytes": 160681,
+          "enc_s": 25.0578,
+          "dec_s": 0.1181,
+          "sha256": "c691019cc857b5c29f13d60f7bbc626f1c5d57599d0d91a0e54d004532c1d68f"
+        }
+      },
+      "vs_holopress_default": "win",
+      "vs_holopress_fast": "win",
+      "vs_holopress_zip_default": "win"
+    },
+    {
+      "id": "sipi-5.3.01",
+      "class": "photo",
+      "split": "held_out",
+      "width": 1024,
+      "height": 1024,
+      "sha256_rgba": "cbbeb005ba4356b871b13b3b8ba1f12c1f8afd72db44326bc5ea2f293fda9b4e",
+      "codecs": {
+        "holopress-grok": {
+          "ok": true,
+          "bytes": 602791,
+          "enc_s": 29.132,
+          "dec_s": 7.8572,
+          "sha256": "cbbeb005ba4356b871b13b3b8ba1f12c1f8afd72db44326bc5ea2f293fda9b4e"
+        },
+        "holopress-grok-fast": {
+          "ok": true,
+          "bytes": 603274,
+          "enc_s": 12.0406,
+          "dec_s": 7.887,
+          "sha256": "cbbeb005ba4356b871b13b3b8ba1f12c1f8afd72db44326bc5ea2f293fda9b4e"
+        },
+        "holopress-fast": {
+          "ok": true,
+          "bytes": 622598,
+          "enc_s": 5.3159,
+          "dec_s": 0.1188,
+          "sha256": "cbbeb005ba4356b871b13b3b8ba1f12c1f8afd72db44326bc5ea2f293fda9b4e",
+          "error": null
+        },
+        "holopress-default": {
+          "ok": true,
+          "bytes": 608569,
+          "enc_s": 112.2131,
+          "dec_s": 0.5677,
+          "sha256": "cbbeb005ba4356b871b13b3b8ba1f12c1f8afd72db44326bc5ea2f293fda9b4e",
+          "error": null
+        },
+        "holopress-merge3-fast": {
+          "ok": false,
+          "error": "missing /tmp/holopress-merge3/hp6merge3; public lab/work-merge3/holopress6.c includes vs2.inc.c and cascade.inc.c, which are not in the published tree",
+          "bytes": 0,
+          "enc_s": 0,
+          "dec_s": 0
+        },
+        "holopress-merge3-archive": {
+          "ok": false,
+          "error": "missing /tmp/holopress-merge3/hp6merge3; public lab/work-merge3/holopress6.c includes vs2.inc.c and cascade.inc.c, which are not in the published tree",
+          "bytes": 0,
+          "enc_s": 0,
+          "dec_s": 0
+        },
+        "holopress-merge3-edit": {
+          "ok": false,
+          "error": "missing /tmp/holopress-merge3/hp6merge3; public lab/work-merge3/holopress6.c includes vs2.inc.c and cascade.inc.c, which are not in the published tree",
+          "bytes": 0,
+          "enc_s": 0,
+          "dec_s": 0
+        },
+        "webp-lossless": {
+          "ok": true,
+          "bytes": 612744,
+          "enc_s": 10.1058,
+          "dec_s": 0.2461,
+          "sha256": "cbbeb005ba4356b871b13b3b8ba1f12c1f8afd72db44326bc5ea2f293fda9b4e"
+        },
+        "jxl-e9": {
+          "ok": true,
+          "bytes": 606750,
+          "enc_s": 0.7389,
+          "dec_s": 0.089,
+          "sha256": "cbbeb005ba4356b871b13b3b8ba1f12c1f8afd72db44326bc5ea2f293fda9b4e"
+        },
+        "holopress-zip-fast": {
+          "ok": true,
+          "bytes": 622598,
+          "enc_s": 5.5698,
+          "dec_s": 0.1402,
+          "sha256": "cbbeb005ba4356b871b13b3b8ba1f12c1f8afd72db44326bc5ea2f293fda9b4e"
+        },
+        "holopress-zip-default": {
+          "ok": true,
+          "bytes": 608569,
+          "enc_s": 110.8511,
+          "dec_s": 0.467,
+          "sha256": "cbbeb005ba4356b871b13b3b8ba1f12c1f8afd72db44326bc5ea2f293fda9b4e"
+        }
+      },
+      "vs_holopress_default": "win",
+      "vs_holopress_fast": "win",
+      "vs_holopress_zip_default": "win"
+    },
+    {
+      "id": "sipi-7.1.01",
+      "class": "photo",
+      "split": "held_out",
+      "width": 512,
+      "height": 512,
+      "sha256_rgba": "99c756862a8f2f1ec751efb9296408c21a76e401b260e74f226a7b0b9b4a56ca",
+      "codecs": {
+        "holopress-grok": {
+          "ok": true,
+          "bytes": 145123,
+          "enc_s": 6.0264,
+          "dec_s": 1.561,
+          "sha256": "99c756862a8f2f1ec751efb9296408c21a76e401b260e74f226a7b0b9b4a56ca"
+        },
+        "holopress-grok-fast": {
+          "ok": true,
+          "bytes": 145123,
+          "enc_s": 2.4248,
+          "dec_s": 1.5709,
+          "sha256": "99c756862a8f2f1ec751efb9296408c21a76e401b260e74f226a7b0b9b4a56ca"
+        },
+        "holopress-fast": {
+          "ok": true,
+          "bytes": 149672,
+          "enc_s": 1.2102,
+          "dec_s": 0.1538,
+          "sha256": "99c756862a8f2f1ec751efb9296408c21a76e401b260e74f226a7b0b9b4a56ca",
+          "error": null
+        },
+        "holopress-default": {
+          "ok": true,
+          "bytes": 146682,
+          "enc_s": 32.2767,
+          "dec_s": 0.1026,
+          "sha256": "99c756862a8f2f1ec751efb9296408c21a76e401b260e74f226a7b0b9b4a56ca",
+          "error": null
+        },
+        "holopress-merge3-fast": {
+          "ok": false,
+          "error": "missing /tmp/holopress-merge3/hp6merge3; public lab/work-merge3/holopress6.c includes vs2.inc.c and cascade.inc.c, which are not in the published tree",
+          "bytes": 0,
+          "enc_s": 0,
+          "dec_s": 0
+        },
+        "holopress-merge3-archive": {
+          "ok": false,
+          "error": "missing /tmp/holopress-merge3/hp6merge3; public lab/work-merge3/holopress6.c includes vs2.inc.c and cascade.inc.c, which are not in the published tree",
+          "bytes": 0,
+          "enc_s": 0,
+          "dec_s": 0
+        },
+        "holopress-merge3-edit": {
+          "ok": false,
+          "error": "missing /tmp/holopress-merge3/hp6merge3; public lab/work-merge3/holopress6.c includes vs2.inc.c and cascade.inc.c, which are not in the published tree",
+          "bytes": 0,
+          "enc_s": 0,
+          "dec_s": 0
+        },
+        "webp-lossless": {
+          "ok": true,
+          "bytes": 136964,
+          "enc_s": 3.0854,
+          "dec_s": 0.0605,
+          "sha256": "99c756862a8f2f1ec751efb9296408c21a76e401b260e74f226a7b0b9b4a56ca"
+        },
+        "jxl-e9": {
+          "ok": true,
+          "bytes": 128861,
+          "enc_s": 0.3009,
+          "dec_s": 0.0296,
+          "sha256": "99c756862a8f2f1ec751efb9296408c21a76e401b260e74f226a7b0b9b4a56ca"
+        },
+        "holopress-zip-fast": {
+          "ok": true,
+          "bytes": 149672,
+          "enc_s": 1.3274,
+          "dec_s": 0.096,
+          "sha256": "99c756862a8f2f1ec751efb9296408c21a76e401b260e74f226a7b0b9b4a56ca"
+        },
+        "holopress-zip-default": {
+          "ok": true,
+          "bytes": 146682,
+          "enc_s": 30.2078,
+          "dec_s": 0.0954,
+          "sha256": "99c756862a8f2f1ec751efb9296408c21a76e401b260e74f226a7b0b9b4a56ca"
+        }
+      },
+      "vs_holopress_default": "win",
+      "vs_holopress_fast": "win",
+      "vs_holopress_zip_default": "win"
+    },
+    {
+      "id": "sipi-7.1.02",
+      "class": "photo",
+      "split": "held_out",
+      "width": 512,
+      "height": 512,
+      "sha256_rgba": "36278d97bd8183b9268518c5c57a8f2f2b43310eb624206c5b2061af22805f59",
+      "codecs": {
+        "holopress-grok": {
+          "ok": true,
+          "bytes": 74967,
+          "enc_s": 6.7061,
+          "dec_s": 1.93,
+          "sha256": "36278d97bd8183b9268518c5c57a8f2f2b43310eb624206c5b2061af22805f59"
+        },
+        "holopress-grok-fast": {
+          "ok": true,
+          "bytes": 74967,
+          "enc_s": 2.8058,
+          "dec_s": 1.9618,
+          "sha256": "36278d97bd8183b9268518c5c57a8f2f2b43310eb624206c5b2061af22805f59"
+        },
+        "holopress-fast": {
+          "ok": true,
+          "bytes": 88095,
+          "enc_s": 1.2854,
+          "dec_s": 0.1046,
+          "sha256": "36278d97bd8183b9268518c5c57a8f2f2b43310eb624206c5b2061af22805f59",
+          "error": null
+        },
+        "holopress-default": {
+          "ok": true,
+          "bytes": 81420,
+          "enc_s": 47.1079,
+          "dec_s": 0.0503,
+          "sha256": "36278d97bd8183b9268518c5c57a8f2f2b43310eb624206c5b2061af22805f59",
+          "error": null
+        },
+        "holopress-merge3-fast": {
+          "ok": false,
+          "error": "missing /tmp/holopress-merge3/hp6merge3; public lab/work-merge3/holopress6.c includes vs2.inc.c and cascade.inc.c, which are not in the published tree",
+          "bytes": 0,
+          "enc_s": 0,
+          "dec_s": 0
+        },
+        "holopress-merge3-archive": {
+          "ok": false,
+          "error": "missing /tmp/holopress-merge3/hp6merge3; public lab/work-merge3/holopress6.c includes vs2.inc.c and cascade.inc.c, which are not in the published tree",
+          "bytes": 0,
+          "enc_s": 0,
+          "dec_s": 0
+        },
+        "holopress-merge3-edit": {
+          "ok": false,
+          "error": "missing /tmp/holopress-merge3/hp6merge3; public lab/work-merge3/holopress6.c includes vs2.inc.c and cascade.inc.c, which are not in the published tree",
+          "bytes": 0,
+          "enc_s": 0,
+          "dec_s": 0
+        },
+        "webp-lossless": {
+          "ok": true,
+          "bytes": 75294,
+          "enc_s": 2.8835,
+          "dec_s": 0.0567,
+          "sha256": "36278d97bd8183b9268518c5c57a8f2f2b43310eb624206c5b2061af22805f59"
+        },
+        "jxl-e9": {
+          "ok": true,
+          "bytes": 66192,
+          "enc_s": 0.3024,
+          "dec_s": 0.0244,
+          "sha256": "36278d97bd8183b9268518c5c57a8f2f2b43310eb624206c5b2061af22805f59"
+        },
+        "holopress-zip-fast": {
+          "ok": true,
+          "bytes": 88095,
+          "enc_s": 1.3039,
+          "dec_s": 0.0848,
+          "sha256": "36278d97bd8183b9268518c5c57a8f2f2b43310eb624206c5b2061af22805f59"
+        },
+        "holopress-zip-default": {
+          "ok": true,
+          "bytes": 81420,
+          "enc_s": 44.9375,
+          "dec_s": 0.053,
+          "sha256": "36278d97bd8183b9268518c5c57a8f2f2b43310eb624206c5b2061af22805f59"
+        }
+      },
+      "vs_holopress_default": "win",
+      "vs_holopress_fast": "win",
+      "vs_holopress_zip_default": "win"
+    },
+    {
+      "id": "goldengate",
+      "class": "photo",
+      "split": "held_out",
+      "width": 1280,
+      "height": 960,
+      "sha256_rgba": "5e57cf09717f1452ff31d781e0f4398a8ac30c406a9a455cbb0702bb878045cc",
+      "codecs": {
+        "holopress-grok": {
+          "ok": true,
+          "bytes": 990408,
+          "enc_s": 62.8,
+          "dec_s": 11.9495,
+          "sha256": "5e57cf09717f1452ff31d781e0f4398a8ac30c406a9a455cbb0702bb878045cc"
+        },
+        "holopress-grok-fast": {
+          "ok": true,
+          "bytes": 990408,
+          "enc_s": 20.57,
+          "dec_s": 11.9244,
+          "sha256": "5e57cf09717f1452ff31d781e0f4398a8ac30c406a9a455cbb0702bb878045cc"
+        },
+        "holopress-fast": {
+          "ok": true,
+          "bytes": 1070835,
+          "enc_s": 6.1177,
+          "dec_s": 0.1803,
+          "sha256": "5e57cf09717f1452ff31d781e0f4398a8ac30c406a9a455cbb0702bb878045cc",
+          "error": null
+        },
+        "holopress-default": {
+          "ok": true,
+          "bytes": 1070835,
+          "enc_s": 125.1826,
+          "dec_s": 0.1808,
+          "sha256": "5e57cf09717f1452ff31d781e0f4398a8ac30c406a9a455cbb0702bb878045cc",
+          "error": null
+        },
+        "holopress-merge3-fast": {
+          "ok": false,
+          "error": "missing /tmp/holopress-merge3/hp6merge3; public lab/work-merge3/holopress6.c includes vs2.inc.c and cascade.inc.c, which are not in the published tree",
+          "bytes": 0,
+          "enc_s": 0,
+          "dec_s": 0
+        },
+        "holopress-merge3-archive": {
+          "ok": false,
+          "error": "missing /tmp/holopress-merge3/hp6merge3; public lab/work-merge3/holopress6.c includes vs2.inc.c and cascade.inc.c, which are not in the published tree",
+          "bytes": 0,
+          "enc_s": 0,
+          "dec_s": 0
+        },
+        "holopress-merge3-edit": {
+          "ok": false,
+          "error": "missing /tmp/holopress-merge3/hp6merge3; public lab/work-merge3/holopress6.c includes vs2.inc.c and cascade.inc.c, which are not in the published tree",
+          "bytes": 0,
+          "enc_s": 0,
+          "dec_s": 0
+        },
+        "webp-lossless": {
+          "ok": true,
+          "bytes": 1130640,
+          "enc_s": 16.5095,
+          "dec_s": 0.345,
+          "sha256": "5e57cf09717f1452ff31d781e0f4398a8ac30c406a9a455cbb0702bb878045cc"
+        },
+        "jxl-e9": {
+          "ok": true,
+          "bytes": 972583,
+          "enc_s": 1.8908,
+          "dec_s": 0.1901,
+          "sha256": "5e57cf09717f1452ff31d781e0f4398a8ac30c406a9a455cbb0702bb878045cc"
+        },
+        "holopress-zip-fast": {
+          "ok": true,
+          "bytes": 1046595,
+          "enc_s": 6.8228,
+          "dec_s": 0.3838,
+          "sha256": "5e57cf09717f1452ff31d781e0f4398a8ac30c406a9a455cbb0702bb878045cc"
+        },
+        "holopress-zip-default": {
+          "ok": true,
+          "bytes": 1046595,
+          "enc_s": 125.8018,
+          "dec_s": 0.3227,
+          "sha256": "5e57cf09717f1452ff31d781e0f4398a8ac30c406a9a455cbb0702bb878045cc"
+        }
+      },
+      "vs_holopress_default": "win",
+      "vs_holopress_fast": "win",
+      "vs_holopress_zip_default": "win"
+    },
+    {
+      "id": "apollo17",
+      "class": "photo",
+      "split": "held_out",
+      "width": 1024,
+      "height": 816,
+      "sha256_rgba": "611340a9edff247ca85aca08251f0d1d19f6ef4d07c26f1b3a443d67c0b03cfc",
+      "codecs": {
+        "holopress-grok": {
+          "ok": true,
+          "bytes": 428164,
+          "enc_s": 35.3144,
+          "dec_s": 7.5852,
+          "sha256": "611340a9edff247ca85aca08251f0d1d19f6ef4d07c26f1b3a443d67c0b03cfc"
+        },
+        "holopress-grok-fast": {
+          "ok": true,
+          "bytes": 428164,
+          "enc_s": 11.71,
+          "dec_s": 7.5919,
+          "sha256": "611340a9edff247ca85aca08251f0d1d19f6ef4d07c26f1b3a443d67c0b03cfc"
+        },
+        "holopress-fast": {
+          "ok": true,
+          "bytes": 477771,
+          "enc_s": 4.044,
+          "dec_s": 0.0901,
+          "sha256": "611340a9edff247ca85aca08251f0d1d19f6ef4d07c26f1b3a443d67c0b03cfc",
+          "error": null
+        },
+        "holopress-default": {
+          "ok": true,
+          "bytes": 452167,
+          "enc_s": 129.6343,
+          "dec_s": 0.3906,
+          "sha256": "611340a9edff247ca85aca08251f0d1d19f6ef4d07c26f1b3a443d67c0b03cfc",
+          "error": null
+        },
+        "holopress-merge3-fast": {
+          "ok": false,
+          "error": "missing /tmp/holopress-merge3/hp6merge3; public lab/work-merge3/holopress6.c includes vs2.inc.c and cascade.inc.c, which are not in the published tree",
+          "bytes": 0,
+          "enc_s": 0,
+          "dec_s": 0
+        },
+        "holopress-merge3-archive": {
+          "ok": false,
+          "error": "missing /tmp/holopress-merge3/hp6merge3; public lab/work-merge3/holopress6.c includes vs2.inc.c and cascade.inc.c, which are not in the published tree",
+          "bytes": 0,
+          "enc_s": 0,
+          "dec_s": 0
+        },
+        "holopress-merge3-edit": {
+          "ok": false,
+          "error": "missing /tmp/holopress-merge3/hp6merge3; public lab/work-merge3/holopress6.c includes vs2.inc.c and cascade.inc.c, which are not in the published tree",
+          "bytes": 0,
+          "enc_s": 0,
+          "dec_s": 0
+        },
+        "webp-lossless": {
+          "ok": true,
+          "bytes": 489984,
+          "enc_s": 5.6601,
+          "dec_s": 0.1616,
+          "sha256": "611340a9edff247ca85aca08251f0d1d19f6ef4d07c26f1b3a443d67c0b03cfc"
+        },
+        "jxl-e9": {
+          "ok": true,
+          "bytes": 428960,
+          "enc_s": 1.1585,
+          "dec_s": 0.1056,
+          "sha256": "611340a9edff247ca85aca08251f0d1d19f6ef4d07c26f1b3a443d67c0b03cfc"
+        },
+        "holopress-zip-fast": {
+          "ok": true,
+          "bytes": 455256,
+          "enc_s": 4.3373,
+          "dec_s": 0.1433,
+          "sha256": "611340a9edff247ca85aca08251f0d1d19f6ef4d07c26f1b3a443d67c0b03cfc"
+        },
+        "holopress-zip-default": {
+          "ok": true,
+          "bytes": 452167,
+          "enc_s": 125.2702,
+          "dec_s": 0.2788,
+          "sha256": "611340a9edff247ca85aca08251f0d1d19f6ef4d07c26f1b3a443d67c0b03cfc"
+        }
+      },
+      "vs_holopress_default": "win",
+      "vs_holopress_fast": "win",
+      "vs_holopress_zip_default": "win"
+    },
+    {
+      "id": "earthrise",
+      "class": "photo",
+      "split": "held_out",
+      "width": 1280,
+      "height": 1024,
+      "sha256_rgba": "4bc90a1a47cca20c0505dfa63c5b4b3146de07de7dc6f3fbac16a45ecf28464b",
+      "codecs": {
+        "holopress-grok": {
+          "ok": true,
+          "bytes": 425120,
+          "enc_s": 49.4162,
+          "dec_s": 9.6255,
+          "sha256": "4bc90a1a47cca20c0505dfa63c5b4b3146de07de7dc6f3fbac16a45ecf28464b"
+        },
+        "holopress-grok-fast": {
+          "ok": true,
+          "bytes": 425120,
+          "enc_s": 15.3065,
+          "dec_s": 9.6367,
+          "sha256": "4bc90a1a47cca20c0505dfa63c5b4b3146de07de7dc6f3fbac16a45ecf28464b"
+        },
+        "holopress-fast": {
+          "ok": true,
+          "bytes": 485134,
+          "enc_s": 5.9693,
+          "dec_s": 0.1068,
+          "sha256": "4bc90a1a47cca20c0505dfa63c5b4b3146de07de7dc6f3fbac16a45ecf28464b",
+          "error": null
+        },
+        "holopress-default": {
+          "ok": true,
+          "bytes": 482172,
+          "enc_s": 160.4342,
+          "dec_s": 0.4118,
+          "sha256": "4bc90a1a47cca20c0505dfa63c5b4b3146de07de7dc6f3fbac16a45ecf28464b",
+          "error": null
+        },
+        "holopress-merge3-fast": {
+          "ok": false,
+          "error": "missing /tmp/holopress-merge3/hp6merge3; public lab/work-merge3/holopress6.c includes vs2.inc.c and cascade.inc.c, which are not in the published tree",
+          "bytes": 0,
+          "enc_s": 0,
+          "dec_s": 0
+        },
+        "holopress-merge3-archive": {
+          "ok": false,
+          "error": "missing /tmp/holopress-merge3/hp6merge3; public lab/work-merge3/holopress6.c includes vs2.inc.c and cascade.inc.c, which are not in the published tree",
+          "bytes": 0,
+          "enc_s": 0,
+          "dec_s": 0
+        },
+        "holopress-merge3-edit": {
+          "ok": false,
+          "error": "missing /tmp/holopress-merge3/hp6merge3; public lab/work-merge3/holopress6.c includes vs2.inc.c and cascade.inc.c, which are not in the published tree",
+          "bytes": 0,
+          "enc_s": 0,
+          "dec_s": 0
+        },
+        "webp-lossless": {
+          "ok": true,
+          "bytes": 540450,
+          "enc_s": 6.1027,
+          "dec_s": 0.22,
+          "sha256": "4bc90a1a47cca20c0505dfa63c5b4b3146de07de7dc6f3fbac16a45ecf28464b"
+        },
+        "jxl-e9": {
+          "ok": true,
+          "bytes": 440108,
+          "enc_s": 1.1669,
+          "dec_s": 0.1238,
+          "sha256": "4bc90a1a47cca20c0505dfa63c5b4b3146de07de7dc6f3fbac16a45ecf28464b"
+        },
+        "holopress-zip-fast": {
+          "ok": true,
+          "bytes": 451799,
+          "enc_s": 6.0167,
+          "dec_s": 0.1755,
+          "sha256": "4bc90a1a47cca20c0505dfa63c5b4b3146de07de7dc6f3fbac16a45ecf28464b"
+        },
+        "holopress-zip-default": {
+          "ok": true,
+          "bytes": 451799,
+          "enc_s": 158.1989,
+          "dec_s": 0.1767,
+          "sha256": "4bc90a1a47cca20c0505dfa63c5b4b3146de07de7dc6f3fbac16a45ecf28464b"
+        }
+      },
+      "vs_holopress_default": "win",
+      "vs_holopress_fast": "win",
+      "vs_holopress_zip_default": "win"
+    },
+    {
+      "id": "hubble",
+      "class": "photo",
+      "split": "held_out",
+      "width": 1280,
+      "height": 1280,
+      "sha256_rgba": "20691fa67bfae0a163a34dc64290cd37ede50c2e1c4a3a3ec9c8e3708ea4de2a",
+      "codecs": {
+        "holopress-grok": {
+          "ok": true,
+          "bytes": 1165628,
+          "enc_s": 86.2782,
+          "dec_s": 16.2064,
+          "sha256": "20691fa67bfae0a163a34dc64290cd37ede50c2e1c4a3a3ec9c8e3708ea4de2a"
+        },
+        "holopress-grok-fast": {
+          "ok": true,
+          "bytes": 1165628,
+          "enc_s": 28.7854,
+          "dec_s": 16.2709,
+          "sha256": "20691fa67bfae0a163a34dc64290cd37ede50c2e1c4a3a3ec9c8e3708ea4de2a"
+        },
+        "holopress-fast": {
+          "ok": true,
+          "bytes": 1356633,
+          "enc_s": 9.8666,
+          "dec_s": 0.4449,
+          "sha256": "20691fa67bfae0a163a34dc64290cd37ede50c2e1c4a3a3ec9c8e3708ea4de2a",
+          "error": null
+        },
+        "holopress-default": {
+          "ok": true,
+          "bytes": 1203950,
+          "enc_s": 231.5067,
+          "dec_s": 0.7622,
+          "sha256": "20691fa67bfae0a163a34dc64290cd37ede50c2e1c4a3a3ec9c8e3708ea4de2a",
+          "error": null
+        },
+        "holopress-merge3-fast": {
+          "ok": false,
+          "error": "missing /tmp/holopress-merge3/hp6merge3; public lab/work-merge3/holopress6.c includes vs2.inc.c and cascade.inc.c, which are not in the published tree",
+          "bytes": 0,
+          "enc_s": 0,
+          "dec_s": 0
+        },
+        "holopress-merge3-archive": {
+          "ok": false,
+          "error": "missing /tmp/holopress-merge3/hp6merge3; public lab/work-merge3/holopress6.c includes vs2.inc.c and cascade.inc.c, which are not in the published tree",
+          "bytes": 0,
+          "enc_s": 0,
+          "dec_s": 0
+        },
+        "holopress-merge3-edit": {
+          "ok": false,
+          "error": "missing /tmp/holopress-merge3/hp6merge3; public lab/work-merge3/holopress6.c includes vs2.inc.c and cascade.inc.c, which are not in the published tree",
+          "bytes": 0,
+          "enc_s": 0,
+          "dec_s": 0
+        },
+        "webp-lossless": {
+          "ok": true,
+          "bytes": 1438256,
+          "enc_s": 15.2374,
+          "dec_s": 0.4687,
+          "sha256": "20691fa67bfae0a163a34dc64290cd37ede50c2e1c4a3a3ec9c8e3708ea4de2a"
+        },
+        "jxl-e9": {
+          "ok": true,
+          "bytes": 1151469,
+          "enc_s": 2.4955,
+          "dec_s": 0.2323,
+          "sha256": "20691fa67bfae0a163a34dc64290cd37ede50c2e1c4a3a3ec9c8e3708ea4de2a"
+        },
+        "holopress-zip-fast": {
+          "ok": true,
+          "bytes": 1276814,
+          "enc_s": 9.9408,
+          "dec_s": 0.3405,
+          "sha256": "20691fa67bfae0a163a34dc64290cd37ede50c2e1c4a3a3ec9c8e3708ea4de2a"
+        },
+        "holopress-zip-default": {
+          "ok": true,
+          "bytes": 1203950,
+          "enc_s": 226.4554,
+          "dec_s": 0.7085,
+          "sha256": "20691fa67bfae0a163a34dc64290cd37ede50c2e1c4a3a3ec9c8e3708ea4de2a"
+        }
+      },
+      "vs_holopress_default": "win",
+      "vs_holopress_fast": "win",
+      "vs_holopress_zip_default": "win"
+    },
+    {
+      "id": "apple",
+      "class": "photo",
+      "split": "held_out",
+      "width": 1280,
+      "height": 1160,
+      "sha256_rgba": "01d1945bacec9401177f00494c0fb5feca4f26206ae6705053178ae80ba38e99",
+      "codecs": {
+        "holopress-grok": {
+          "ok": true,
+          "bytes": 954495,
+          "enc_s": 73.6013,
+          "dec_s": 15.6366,
+          "sha256": "01d1945bacec9401177f00494c0fb5feca4f26206ae6705053178ae80ba38e99"
+        },
+        "holopress-grok-fast": {
+          "ok": true,
+          "bytes": 954495,
+          "enc_s": 24.5871,
+          "dec_s": 15.3062,
+          "sha256": "01d1945bacec9401177f00494c0fb5feca4f26206ae6705053178ae80ba38e99"
+        },
+        "holopress-fast": {
+          "ok": true,
+          "bytes": 1040398,
+          "enc_s": 6.9545,
+          "dec_s": 0.2243,
+          "sha256": "01d1945bacec9401177f00494c0fb5feca4f26206ae6705053178ae80ba38e99",
+          "error": null
+        },
+        "holopress-default": {
+          "ok": true,
+          "bytes": 1017242,
+          "enc_s": 181.7245,
+          "dec_s": 0.5619,
+          "sha256": "01d1945bacec9401177f00494c0fb5feca4f26206ae6705053178ae80ba38e99",
+          "error": null
+        },
+        "holopress-merge3-fast": {
+          "ok": false,
+          "error": "missing /tmp/holopress-merge3/hp6merge3; public lab/work-merge3/holopress6.c includes vs2.inc.c and cascade.inc.c, which are not in the published tree",
+          "bytes": 0,
+          "enc_s": 0,
+          "dec_s": 0
+        },
+        "holopress-merge3-archive": {
+          "ok": false,
+          "error": "missing /tmp/holopress-merge3/hp6merge3; public lab/work-merge3/holopress6.c includes vs2.inc.c and cascade.inc.c, which are not in the published tree",
+          "bytes": 0,
+          "enc_s": 0,
+          "dec_s": 0
+        },
+        "holopress-merge3-edit": {
+          "ok": false,
+          "error": "missing /tmp/holopress-merge3/hp6merge3; public lab/work-merge3/holopress6.c includes vs2.inc.c and cascade.inc.c, which are not in the published tree",
+          "bytes": 0,
+          "enc_s": 0,
+          "dec_s": 0
+        },
+        "webp-lossless": {
+          "ok": true,
+          "bytes": 1051126,
+          "enc_s": 15.1895,
+          "dec_s": 0.2915,
+          "sha256": "01d1945bacec9401177f00494c0fb5feca4f26206ae6705053178ae80ba38e99"
+        },
+        "jxl-e9": {
+          "ok": true,
+          "bytes": 922543,
+          "enc_s": 2.0382,
+          "dec_s": 0.183,
+          "sha256": "01d1945bacec9401177f00494c0fb5feca4f26206ae6705053178ae80ba38e99"
+        },
+        "holopress-zip-fast": {
+          "ok": true,
+          "bytes": 1018592,
+          "enc_s": 7.078,
+          "dec_s": 0.3342,
+          "sha256": "01d1945bacec9401177f00494c0fb5feca4f26206ae6705053178ae80ba38e99"
+        },
+        "holopress-zip-default": {
+          "ok": true,
+          "bytes": 1017242,
+          "enc_s": 171.3318,
+          "dec_s": 0.5018,
+          "sha256": "01d1945bacec9401177f00494c0fb5feca4f26206ae6705053178ae80ba38e99"
+        }
+      },
+      "vs_holopress_default": "win",
+      "vs_holopress_fast": "win",
+      "vs_holopress_zip_default": "win"
+    },
+    {
+      "id": "bluemarble",
+      "class": "photo",
+      "split": "held_out",
+      "width": 1280,
+      "height": 640,
+      "sha256_rgba": "720603468f0888f099cc92f8ad865c298c0cc8b389fafd4f626dc30360d1e7b1",
+      "codecs": {
+        "holopress-grok": {
+          "ok": true,
+          "bytes": 510540,
+          "enc_s": 34.4125,
+          "dec_s": 8.1759,
+          "sha256": "720603468f0888f099cc92f8ad865c298c0cc8b389fafd4f626dc30360d1e7b1"
+        },
+        "holopress-grok-fast": {
+          "ok": true,
+          "bytes": 510540,
+          "enc_s": 11.8433,
+          "dec_s": 8.0984,
+          "sha256": "720603468f0888f099cc92f8ad865c298c0cc8b389fafd4f626dc30360d1e7b1"
+        },
+        "holopress-fast": {
+          "ok": true,
+          "bytes": 527757,
+          "enc_s": 3.3575,
+          "dec_s": 0.2346,
+          "sha256": "720603468f0888f099cc92f8ad865c298c0cc8b389fafd4f626dc30360d1e7b1",
+          "error": null
+        },
+        "holopress-default": {
+          "ok": true,
+          "bytes": 505337,
+          "enc_s": 106.74,
+          "dec_s": 0.3054,
+          "sha256": "720603468f0888f099cc92f8ad865c298c0cc8b389fafd4f626dc30360d1e7b1",
+          "error": null
+        },
+        "holopress-merge3-fast": {
+          "ok": false,
+          "error": "missing /tmp/holopress-merge3/hp6merge3; public lab/work-merge3/holopress6.c includes vs2.inc.c and cascade.inc.c, which are not in the published tree",
+          "bytes": 0,
+          "enc_s": 0,
+          "dec_s": 0
+        },
+        "holopress-merge3-archive": {
+          "ok": false,
+          "error": "missing /tmp/holopress-merge3/hp6merge3; public lab/work-merge3/holopress6.c includes vs2.inc.c and cascade.inc.c, which are not in the published tree",
+          "bytes": 0,
+          "enc_s": 0,
+          "dec_s": 0
+        },
+        "holopress-merge3-edit": {
+          "ok": false,
+          "error": "missing /tmp/holopress-merge3/hp6merge3; public lab/work-merge3/holopress6.c includes vs2.inc.c and cascade.inc.c, which are not in the published tree",
+          "bytes": 0,
+          "enc_s": 0,
+          "dec_s": 0
+        },
+        "webp-lossless": {
+          "ok": true,
+          "bytes": 515500,
+          "enc_s": 3.0132,
+          "dec_s": 0.1042,
+          "sha256": "720603468f0888f099cc92f8ad865c298c0cc8b389fafd4f626dc30360d1e7b1"
+        },
+        "jxl-e9": {
+          "ok": true,
+          "bytes": 503247,
+          "enc_s": 1.0985,
+          "dec_s": 0.1143,
+          "sha256": "720603468f0888f099cc92f8ad865c298c0cc8b389fafd4f626dc30360d1e7b1"
+        },
+        "holopress-zip-fast": {
+          "ok": true,
+          "bytes": 512237,
+          "enc_s": 3.4378,
+          "dec_s": 0.2752,
+          "sha256": "720603468f0888f099cc92f8ad865c298c0cc8b389fafd4f626dc30360d1e7b1"
+        },
+        "holopress-zip-default": {
+          "ok": true,
+          "bytes": 505337,
+          "enc_s": 97.9075,
+          "dec_s": 0.2139,
+          "sha256": "720603468f0888f099cc92f8ad865c298c0cc8b389fafd4f626dc30360d1e7b1"
+        }
+      },
+      "vs_holopress_default": "loss",
+      "vs_holopress_fast": "win",
+      "vs_holopress_zip_default": "loss"
+    },
+    {
+      "id": "greatwave",
+      "class": "artwork",
+      "split": "held_out",
+      "width": 1280,
+      "height": 883,
+      "sha256_rgba": "7ccf25144b5e5d74200860cd3bdc8bbab86e12d45689bc2ba67f141b7fbbc588",
+      "codecs": {
+        "holopress-grok": {
+          "ok": true,
+          "bytes": 1257259,
+          "enc_s": 60.0028,
+          "dec_s": 10.9631,
+          "sha256": "7ccf25144b5e5d74200860cd3bdc8bbab86e12d45689bc2ba67f141b7fbbc588"
+        },
+        "holopress-grok-fast": {
+          "ok": true,
+          "bytes": 1257259,
+          "enc_s": 19.2424,
+          "dec_s": 10.9242,
+          "sha256": "7ccf25144b5e5d74200860cd3bdc8bbab86e12d45689bc2ba67f141b7fbbc588"
+        },
+        "holopress-fast": {
+          "ok": true,
+          "bytes": 1339787,
+          "enc_s": 5.8408,
+          "dec_s": 0.2116,
+          "sha256": "7ccf25144b5e5d74200860cd3bdc8bbab86e12d45689bc2ba67f141b7fbbc588",
+          "error": null
+        },
+        "holopress-default": {
+          "ok": true,
+          "bytes": 1339787,
+          "enc_s": 126.1112,
+          "dec_s": 0.2152,
+          "sha256": "7ccf25144b5e5d74200860cd3bdc8bbab86e12d45689bc2ba67f141b7fbbc588",
+          "error": null
+        },
+        "holopress-merge3-fast": {
+          "ok": false,
+          "error": "missing /tmp/holopress-merge3/hp6merge3; public lab/work-merge3/holopress6.c includes vs2.inc.c and cascade.inc.c, which are not in the published tree",
+          "bytes": 0,
+          "enc_s": 0,
+          "dec_s": 0
+        },
+        "holopress-merge3-archive": {
+          "ok": false,
+          "error": "missing /tmp/holopress-merge3/hp6merge3; public lab/work-merge3/holopress6.c includes vs2.inc.c and cascade.inc.c, which are not in the published tree",
+          "bytes": 0,
+          "enc_s": 0,
+          "dec_s": 0
+        },
+        "holopress-merge3-edit": {
+          "ok": false,
+          "error": "missing /tmp/holopress-merge3/hp6merge3; public lab/work-merge3/holopress6.c includes vs2.inc.c and cascade.inc.c, which are not in the published tree",
+          "bytes": 0,
+          "enc_s": 0,
+          "dec_s": 0
+        },
+        "webp-lossless": {
+          "ok": true,
+          "bytes": 1422432,
+          "enc_s": 12.1246,
+          "dec_s": 0.2661,
+          "sha256": "7ccf25144b5e5d74200860cd3bdc8bbab86e12d45689bc2ba67f141b7fbbc588"
+        },
+        "jxl-e9": {
+          "ok": true,
+          "bytes": 1264911,
+          "enc_s": 2.0573,
+          "dec_s": 0.1885,
+          "sha256": "7ccf25144b5e5d74200860cd3bdc8bbab86e12d45689bc2ba67f141b7fbbc588"
+        },
+        "holopress-zip-fast": {
+          "ok": true,
+          "bytes": 1339787,
+          "enc_s": 6.2038,
+          "dec_s": 0.2727,
+          "sha256": "7ccf25144b5e5d74200860cd3bdc8bbab86e12d45689bc2ba67f141b7fbbc588"
+        },
+        "holopress-zip-default": {
+          "ok": true,
+          "bytes": 1339787,
+          "enc_s": 118.5518,
+          "dec_s": 0.2276,
+          "sha256": "7ccf25144b5e5d74200860cd3bdc8bbab86e12d45689bc2ba67f141b7fbbc588"
+        }
+      },
+      "vs_holopress_default": "win",
+      "vs_holopress_fast": "win",
+      "vs_holopress_zip_default": "win"
+    },
+    {
+      "id": "starry",
+      "class": "artwork",
+      "split": "held_out",
+      "width": 1280,
+      "height": 1014,
+      "sha256_rgba": "37dbbbc16c4a61f33d91241ae769e064f25142f278c146e31df71ed72f69afd7",
+      "codecs": {
+        "holopress-grok": {
+          "ok": true,
+          "bytes": 2025011,
+          "enc_s": 73.8091,
+          "dec_s": 13.5161,
+          "sha256": "37dbbbc16c4a61f33d91241ae769e064f25142f278c146e31df71ed72f69afd7"
+        },
+        "holopress-grok-fast": {
+          "ok": true,
+          "bytes": 2028930,
+          "enc_s": 25.4462,
+          "dec_s": 13.1479,
+          "sha256": "37dbbbc16c4a61f33d91241ae769e064f25142f278c146e31df71ed72f69afd7"
+        },
+        "holopress-fast": {
+          "ok": true,
+          "bytes": 2163873,
+          "enc_s": 7.5016,
+          "dec_s": 0.326,
+          "sha256": "37dbbbc16c4a61f33d91241ae769e064f25142f278c146e31df71ed72f69afd7",
+          "error": null
+        },
+        "holopress-default": {
+          "ok": true,
+          "bytes": 2114628,
+          "enc_s": 118.7296,
+          "dec_s": 1.1798,
+          "sha256": "37dbbbc16c4a61f33d91241ae769e064f25142f278c146e31df71ed72f69afd7",
+          "error": null
+        },
+        "holopress-merge3-fast": {
+          "ok": false,
+          "error": "missing /tmp/holopress-merge3/hp6merge3; public lab/work-merge3/holopress6.c includes vs2.inc.c and cascade.inc.c, which are not in the published tree",
+          "bytes": 0,
+          "enc_s": 0,
+          "dec_s": 0
+        },
+        "holopress-merge3-archive": {
+          "ok": false,
+          "error": "missing /tmp/holopress-merge3/hp6merge3; public lab/work-merge3/holopress6.c includes vs2.inc.c and cascade.inc.c, which are not in the published tree",
+          "bytes": 0,
+          "enc_s": 0,
+          "dec_s": 0
+        },
+        "holopress-merge3-edit": {
+          "ok": false,
+          "error": "missing /tmp/holopress-merge3/hp6merge3; public lab/work-merge3/holopress6.c includes vs2.inc.c and cascade.inc.c, which are not in the published tree",
+          "bytes": 0,
+          "enc_s": 0,
+          "dec_s": 0
+        },
+        "webp-lossless": {
+          "ok": true,
+          "bytes": 2196738,
+          "enc_s": 10.6362,
+          "dec_s": 0.2728,
+          "sha256": "37dbbbc16c4a61f33d91241ae769e064f25142f278c146e31df71ed72f69afd7"
+        },
+        "jxl-e9": {
+          "ok": true,
+          "bytes": 2022659,
+          "enc_s": 3.0482,
+          "dec_s": 0.2539,
+          "sha256": "37dbbbc16c4a61f33d91241ae769e064f25142f278c146e31df71ed72f69afd7"
+        },
+        "holopress-zip-fast": {
+          "ok": true,
+          "bytes": 2161525,
+          "enc_s": 7.8678,
+          "dec_s": 0.4796,
+          "sha256": "37dbbbc16c4a61f33d91241ae769e064f25142f278c146e31df71ed72f69afd7"
+        },
+        "holopress-zip-default": {
+          "ok": true,
+          "bytes": 2114628,
+          "enc_s": 117.2833,
+          "dec_s": 1.0939,
+          "sha256": "37dbbbc16c4a61f33d91241ae769e064f25142f278c146e31df71ed72f69afd7"
+        }
+      },
+      "vs_holopress_default": "win",
+      "vs_holopress_fast": "win",
+      "vs_holopress_zip_default": "win"
+    },
+    {
+      "id": "monalisa",
+      "class": "artwork",
+      "split": "held_out",
+      "width": 1280,
+      "height": 1936,
+      "sha256_rgba": "e4826b2020618829653140418b3877d12b03dfc4b70424082d42e57bc7467601",
+      "codecs": {
+        "holopress-grok": {
+          "ok": true,
+          "bytes": 2740568,
+          "enc_s": 132.6031,
+          "dec_s": 18.4929,
+          "sha256": "e4826b2020618829653140418b3877d12b03dfc4b70424082d42e57bc7467601"
+        },
+        "holopress-grok-fast": {
+          "ok": true,
+          "bytes": 2740568,
+          "enc_s": 39.8341,
+          "dec_s": 18.4531,
+          "sha256": "e4826b2020618829653140418b3877d12b03dfc4b70424082d42e57bc7467601"
+        },
+        "holopress-fast": {
+          "ok": true,
+          "bytes": 2985775,
+          "enc_s": 14.3595,
+          "dec_s": 0.4465,
+          "sha256": "e4826b2020618829653140418b3877d12b03dfc4b70424082d42e57bc7467601",
+          "error": null
+        },
+        "holopress-default": {
+          "ok": true,
+          "bytes": 2917639,
+          "enc_s": 285.3256,
+          "dec_s": 1.8808,
+          "sha256": "e4826b2020618829653140418b3877d12b03dfc4b70424082d42e57bc7467601",
+          "error": null
+        },
+        "holopress-merge3-fast": {
+          "ok": false,
+          "error": "missing /tmp/holopress-merge3/hp6merge3; public lab/work-merge3/holopress6.c includes vs2.inc.c and cascade.inc.c, which are not in the published tree",
+          "bytes": 0,
+          "enc_s": 0,
+          "dec_s": 0
+        },
+        "holopress-merge3-archive": {
+          "ok": false,
+          "error": "missing /tmp/holopress-merge3/hp6merge3; public lab/work-merge3/holopress6.c includes vs2.inc.c and cascade.inc.c, which are not in the published tree",
+          "bytes": 0,
+          "enc_s": 0,
+          "dec_s": 0
+        },
+        "holopress-merge3-edit": {
+          "ok": false,
+          "error": "missing /tmp/holopress-merge3/hp6merge3; public lab/work-merge3/holopress6.c includes vs2.inc.c and cascade.inc.c, which are not in the published tree",
+          "bytes": 0,
+          "enc_s": 0,
+          "dec_s": 0
+        },
+        "webp-lossless": {
+          "ok": true,
+          "bytes": 3094714,
+          "enc_s": 32.2356,
+          "dec_s": 0.6236,
+          "sha256": "e4826b2020618829653140418b3877d12b03dfc4b70424082d42e57bc7467601"
+        },
+        "jxl-e9": {
+          "ok": true,
+          "bytes": 2769077,
+          "enc_s": 3.9551,
+          "dec_s": 0.3605,
+          "sha256": "e4826b2020618829653140418b3877d12b03dfc4b70424082d42e57bc7467601"
+        },
+        "holopress-zip-fast": {
+          "ok": true,
+          "bytes": 2883971,
+          "enc_s": 15.4743,
+          "dec_s": 0.5961,
+          "sha256": "e4826b2020618829653140418b3877d12b03dfc4b70424082d42e57bc7467601"
+        },
+        "holopress-zip-default": {
+          "ok": true,
+          "bytes": 2883971,
+          "enc_s": 294.7228,
+          "dec_s": 0.5968,
+          "sha256": "e4826b2020618829653140418b3877d12b03dfc4b70424082d42e57bc7467601"
+        }
+      },
+      "vs_holopress_default": "win",
+      "vs_holopress_fast": "win",
+      "vs_holopress_zip_default": "win"
+    },
+    {
+      "id": "portrait",
+      "class": "artwork",
+      "split": "held_out",
+      "width": 643,
+      "height": 1000,
+      "sha256_rgba": "608795215f190fb0ba1c0b75407faf5acf51503b9fd14831f741788034c78648",
+      "codecs": {
+        "holopress-grok": {
+          "ok": true,
+          "bytes": 507858,
+          "enc_s": 30.4693,
+          "dec_s": 6.0578,
+          "sha256": "608795215f190fb0ba1c0b75407faf5acf51503b9fd14831f741788034c78648"
+        },
+        "holopress-grok-fast": {
+          "ok": true,
+          "bytes": 507858,
+          "enc_s": 10.278,
+          "dec_s": 6.0915,
+          "sha256": "608795215f190fb0ba1c0b75407faf5acf51503b9fd14831f741788034c78648"
+        },
+        "holopress-fast": {
+          "ok": true,
+          "bytes": 565485,
+          "enc_s": 2.8678,
+          "dec_s": 0.1163,
+          "sha256": "608795215f190fb0ba1c0b75407faf5acf51503b9fd14831f741788034c78648",
+          "error": null
+        },
+        "holopress-default": {
+          "ok": true,
+          "bytes": 551312,
+          "enc_s": 59.96,
+          "dec_s": 0.4251,
+          "sha256": "608795215f190fb0ba1c0b75407faf5acf51503b9fd14831f741788034c78648",
+          "error": null
+        },
+        "holopress-merge3-fast": {
+          "ok": false,
+          "error": "missing /tmp/holopress-merge3/hp6merge3; public lab/work-merge3/holopress6.c includes vs2.inc.c and cascade.inc.c, which are not in the published tree",
+          "bytes": 0,
+          "enc_s": 0,
+          "dec_s": 0
+        },
+        "holopress-merge3-archive": {
+          "ok": false,
+          "error": "missing /tmp/holopress-merge3/hp6merge3; public lab/work-merge3/holopress6.c includes vs2.inc.c and cascade.inc.c, which are not in the published tree",
+          "bytes": 0,
+          "enc_s": 0,
+          "dec_s": 0
+        },
+        "holopress-merge3-edit": {
+          "ok": false,
+          "error": "missing /tmp/holopress-merge3/hp6merge3; public lab/work-merge3/holopress6.c includes vs2.inc.c and cascade.inc.c, which are not in the published tree",
+          "bytes": 0,
+          "enc_s": 0,
+          "dec_s": 0
+        },
+        "webp-lossless": {
+          "ok": true,
+          "bytes": 582560,
+          "enc_s": 20.5889,
+          "dec_s": 0.212,
+          "sha256": "608795215f190fb0ba1c0b75407faf5acf51503b9fd14831f741788034c78648"
+        },
+        "jxl-e9": {
+          "ok": true,
+          "bytes": 503944,
+          "enc_s": 0.9768,
+          "dec_s": 0.0944,
+          "sha256": "608795215f190fb0ba1c0b75407faf5acf51503b9fd14831f741788034c78648"
+        },
+        "holopress-zip-fast": {
+          "ok": true,
+          "bytes": 541228,
+          "enc_s": 3.2408,
+          "dec_s": 0.2285,
+          "sha256": "608795215f190fb0ba1c0b75407faf5acf51503b9fd14831f741788034c78648"
+        },
+        "holopress-zip-default": {
+          "ok": true,
+          "bytes": 541228,
+          "enc_s": 62.2707,
+          "dec_s": 0.2401,
+          "sha256": "608795215f190fb0ba1c0b75407faf5acf51503b9fd14831f741788034c78648"
+        }
+      },
+      "vs_holopress_default": "win",
+      "vs_holopress_fast": "win",
+      "vs_holopress_zip_default": "win"
+    },
+    {
+      "id": "gimp",
+      "class": "screenshot",
+      "split": "held_out",
+      "width": 1095,
+      "height": 716,
+      "sha256_rgba": "b94961724ec47bde92c7d110f701975be7d1f497db84ffb47d23331b4b3946be",
+      "codecs": {
+        "holopress-grok": {
+          "ok": true,
+          "bytes": 85572,
+          "enc_s": 40.4737,
+          "dec_s": 10.6501,
+          "sha256": "b94961724ec47bde92c7d110f701975be7d1f497db84ffb47d23331b4b3946be"
+        },
+        "holopress-grok-fast": {
+          "ok": true,
+          "bytes": 85572,
+          "enc_s": 12.7191,
+          "dec_s": 10.7097,
+          "sha256": "b94961724ec47bde92c7d110f701975be7d1f497db84ffb47d23331b4b3946be"
+        },
+        "holopress-fast": {
+          "ok": true,
+          "bytes": 68744,
+          "enc_s": 2.1603,
+          "dec_s": 0.0292,
+          "sha256": "b94961724ec47bde92c7d110f701975be7d1f497db84ffb47d23331b4b3946be",
+          "error": null
+        },
+        "holopress-default": {
+          "ok": true,
+          "bytes": 61867,
+          "enc_s": 82.4071,
+          "dec_s": 0.0313,
+          "sha256": "b94961724ec47bde92c7d110f701975be7d1f497db84ffb47d23331b4b3946be",
+          "error": null
+        },
+        "holopress-merge3-fast": {
+          "ok": false,
+          "error": "missing /tmp/holopress-merge3/hp6merge3; public lab/work-merge3/holopress6.c includes vs2.inc.c and cascade.inc.c, which are not in the published tree",
+          "bytes": 0,
+          "enc_s": 0,
+          "dec_s": 0
+        },
+        "holopress-merge3-archive": {
+          "ok": false,
+          "error": "missing /tmp/holopress-merge3/hp6merge3; public lab/work-merge3/holopress6.c includes vs2.inc.c and cascade.inc.c, which are not in the published tree",
+          "bytes": 0,
+          "enc_s": 0,
+          "dec_s": 0
+        },
+        "holopress-merge3-edit": {
+          "ok": false,
+          "error": "missing /tmp/holopress-merge3/hp6merge3; public lab/work-merge3/holopress6.c includes vs2.inc.c and cascade.inc.c, which are not in the published tree",
+          "bytes": 0,
+          "enc_s": 0,
+          "dec_s": 0
+        },
+        "webp-lossless": {
+          "ok": true,
+          "bytes": 68166,
+          "enc_s": 1.4164,
+          "dec_s": 0.042,
+          "sha256": "b94961724ec47bde92c7d110f701975be7d1f497db84ffb47d23331b4b3946be"
+        },
+        "jxl-e9": {
+          "ok": true,
+          "bytes": 91891,
+          "enc_s": 0.6665,
+          "dec_s": 0.0559,
+          "sha256": "b94961724ec47bde92c7d110f701975be7d1f497db84ffb47d23331b4b3946be"
+        },
+        "holopress-zip-fast": {
+          "ok": true,
+          "bytes": 62947,
+          "enc_s": 2.4324,
+          "dec_s": 0.0368,
+          "sha256": "b94961724ec47bde92c7d110f701975be7d1f497db84ffb47d23331b4b3946be"
+        },
+        "holopress-zip-default": {
+          "ok": true,
+          "bytes": 61867,
+          "enc_s": 80.5589,
+          "dec_s": 0.0318,
+          "sha256": "b94961724ec47bde92c7d110f701975be7d1f497db84ffb47d23331b4b3946be"
+        }
+      },
+      "vs_holopress_default": "loss",
+      "vs_holopress_fast": "loss",
+      "vs_holopress_zip_default": "loss"
+    },
+    {
+      "id": "libreoffice-calc",
+      "class": "screenshot",
+      "split": "held_out",
+      "width": 1316,
+      "height": 766,
+      "sha256_rgba": "4fdf507a695e3bfd358edf042e5520fe81959ca03ef17ed9e1d84af5694f2154",
+      "codecs": {
+        "holopress-grok": {
+          "ok": true,
+          "bytes": 113755,
+          "enc_s": 50.211,
+          "dec_s": 0.0272,
+          "sha256": "4fdf507a695e3bfd358edf042e5520fe81959ca03ef17ed9e1d84af5694f2154"
+        },
+        "holopress-grok-fast": {
+          "ok": true,
+          "bytes": 122987,
+          "enc_s": 17.9229,
+          "dec_s": 0.0293,
+          "sha256": "4fdf507a695e3bfd358edf042e5520fe81959ca03ef17ed9e1d84af5694f2154"
+        },
+        "holopress-fast": {
+          "ok": true,
+          "bytes": 90239,
+          "enc_s": 3.0722,
+          "dec_s": 0.0381,
+          "sha256": "4fdf507a695e3bfd358edf042e5520fe81959ca03ef17ed9e1d84af5694f2154",
+          "error": null
+        },
+        "holopress-default": {
+          "ok": true,
+          "bytes": 83353,
+          "enc_s": 103.4894,
+          "dec_s": 0.0396,
+          "sha256": "4fdf507a695e3bfd358edf042e5520fe81959ca03ef17ed9e1d84af5694f2154",
+          "error": null
+        },
+        "holopress-merge3-fast": {
+          "ok": false,
+          "error": "missing /tmp/holopress-merge3/hp6merge3; public lab/work-merge3/holopress6.c includes vs2.inc.c and cascade.inc.c, which are not in the published tree",
+          "bytes": 0,
+          "enc_s": 0,
+          "dec_s": 0
+        },
+        "holopress-merge3-archive": {
+          "ok": false,
+          "error": "missing /tmp/holopress-merge3/hp6merge3; public lab/work-merge3/holopress6.c includes vs2.inc.c and cascade.inc.c, which are not in the published tree",
+          "bytes": 0,
+          "enc_s": 0,
+          "dec_s": 0
+        },
+        "holopress-merge3-edit": {
+          "ok": false,
+          "error": "missing /tmp/holopress-merge3/hp6merge3; public lab/work-merge3/holopress6.c includes vs2.inc.c and cascade.inc.c, which are not in the published tree",
+          "bytes": 0,
+          "enc_s": 0,
+          "dec_s": 0
+        },
+        "webp-lossless": {
+          "ok": true,
+          "bytes": 93240,
+          "enc_s": 2.4684,
+          "dec_s": 0.0373,
+          "sha256": "4fdf507a695e3bfd358edf042e5520fe81959ca03ef17ed9e1d84af5694f2154"
+        },
+        "jxl-e9": {
+          "ok": true,
+          "bytes": 171363,
+          "enc_s": 1.2083,
+          "dec_s": 0.0852,
+          "sha256": "4fdf507a695e3bfd358edf042e5520fe81959ca03ef17ed9e1d84af5694f2154"
+        },
+        "holopress-zip-fast": {
+          "ok": true,
+          "bytes": 85384,
+          "enc_s": 3.1666,
+          "dec_s": 0.0493,
+          "sha256": "4fdf507a695e3bfd358edf042e5520fe81959ca03ef17ed9e1d84af5694f2154"
+        },
+        "holopress-zip-default": {
+          "ok": true,
+          "bytes": 83353,
+          "enc_s": 103.6537,
+          "dec_s": 0.0378,
+          "sha256": "4fdf507a695e3bfd358edf042e5520fe81959ca03ef17ed9e1d84af5694f2154"
+        }
+      },
+      "vs_holopress_default": "loss",
+      "vs_holopress_fast": "loss",
+      "vs_holopress_zip_default": "loss"
+    },
+    {
+      "id": "pngout",
+      "class": "screenshot",
+      "split": "held_out",
+      "width": 993,
+      "height": 519,
+      "sha256_rgba": "5cdf1544d9da99442691fd69322528d74be125fcf1cadbaa54313d094226fc02",
+      "codecs": {
+        "holopress-grok": {
+          "ok": true,
+          "bytes": 4944,
+          "enc_s": 12.7187,
+          "dec_s": 0.0159,
+          "sha256": "5cdf1544d9da99442691fd69322528d74be125fcf1cadbaa54313d094226fc02"
+        },
+        "holopress-grok-fast": {
+          "ok": true,
+          "bytes": 4944,
+          "enc_s": 5.035,
+          "dec_s": 0.0168,
+          "sha256": "5cdf1544d9da99442691fd69322528d74be125fcf1cadbaa54313d094226fc02"
+        },
+        "holopress-fast": {
+          "ok": true,
+          "bytes": 5693,
+          "enc_s": 1.3464,
+          "dec_s": 0.0127,
+          "sha256": "5cdf1544d9da99442691fd69322528d74be125fcf1cadbaa54313d094226fc02",
+          "error": null
+        },
+        "holopress-default": {
+          "ok": true,
+          "bytes": 5634,
+          "enc_s": 95.8323,
+          "dec_s": 0.01,
+          "sha256": "5cdf1544d9da99442691fd69322528d74be125fcf1cadbaa54313d094226fc02",
+          "error": null
+        },
+        "holopress-merge3-fast": {
+          "ok": false,
+          "error": "missing /tmp/holopress-merge3/hp6merge3; public lab/work-merge3/holopress6.c includes vs2.inc.c and cascade.inc.c, which are not in the published tree",
+          "bytes": 0,
+          "enc_s": 0,
+          "dec_s": 0
+        },
+        "holopress-merge3-archive": {
+          "ok": false,
+          "error": "missing /tmp/holopress-merge3/hp6merge3; public lab/work-merge3/holopress6.c includes vs2.inc.c and cascade.inc.c, which are not in the published tree",
+          "bytes": 0,
+          "enc_s": 0,
+          "dec_s": 0
+        },
+        "holopress-merge3-edit": {
+          "ok": false,
+          "error": "missing /tmp/holopress-merge3/hp6merge3; public lab/work-merge3/holopress6.c includes vs2.inc.c and cascade.inc.c, which are not in the published tree",
+          "bytes": 0,
+          "enc_s": 0,
+          "dec_s": 0
+        },
+        "webp-lossless": {
+          "ok": true,
+          "bytes": 4690,
+          "enc_s": 0.9879,
+          "dec_s": 0.0174,
+          "sha256": "5cdf1544d9da99442691fd69322528d74be125fcf1cadbaa54313d094226fc02"
+        },
+        "jxl-e9": {
+          "ok": true,
+          "bytes": 6334,
+          "enc_s": 0.1172,
+          "dec_s": 0.0222,
+          "sha256": "5cdf1544d9da99442691fd69322528d74be125fcf1cadbaa54313d094226fc02"
+        },
+        "holopress-zip-fast": {
+          "ok": true,
+          "bytes": 5693,
+          "enc_s": 1.4481,
+          "dec_s": 0.0121,
+          "sha256": "5cdf1544d9da99442691fd69322528d74be125fcf1cadbaa54313d094226fc02"
+        },
+        "holopress-zip-default": {
+          "ok": true,
+          "bytes": 5634,
+          "enc_s": 95.1961,
+          "dec_s": 0.0095,
+          "sha256": "5cdf1544d9da99442691fd69322528d74be125fcf1cadbaa54313d094226fc02"
+        }
+      },
+      "vs_holopress_default": "win",
+      "vs_holopress_fast": "win",
+      "vs_holopress_zip_default": "win"
+    },
+    {
+      "id": "png-dice",
+      "class": "alpha",
+      "split": "held_out",
+      "width": 800,
+      "height": 600,
+      "sha256_rgba": "f51e256a761adc35b1fa83fc2f52914974de92ec871f6a400184d02fbeff78ba",
+      "codecs": {
+        "holopress-grok": {
+          "ok": true,
+          "bytes": 156128,
+          "enc_s": 28.8868,
+          "dec_s": 8.0544,
+          "sha256": "f51e256a761adc35b1fa83fc2f52914974de92ec871f6a400184d02fbeff78ba"
+        },
+        "holopress-grok-fast": {
+          "ok": true,
+          "bytes": 156128,
+          "enc_s": 9.8143,
+          "dec_s": 8.0334,
+          "sha256": "f51e256a761adc35b1fa83fc2f52914974de92ec871f6a400184d02fbeff78ba"
+        },
+        "holopress-fast": {
+          "ok": true,
+          "bytes": 178187,
+          "enc_s": 1.9,
+          "dec_s": 0.0312,
+          "sha256": "f51e256a761adc35b1fa83fc2f52914974de92ec871f6a400184d02fbeff78ba",
+          "error": null
+        },
+        "holopress-default": {
+          "ok": true,
+          "bytes": 163900,
+          "enc_s": 44.6511,
+          "dec_s": 0.1065,
+          "sha256": "f51e256a761adc35b1fa83fc2f52914974de92ec871f6a400184d02fbeff78ba",
+          "error": null
+        },
+        "holopress-merge3-fast": {
+          "ok": false,
+          "error": "missing /tmp/holopress-merge3/hp6merge3; public lab/work-merge3/holopress6.c includes vs2.inc.c and cascade.inc.c, which are not in the published tree",
+          "bytes": 0,
+          "enc_s": 0,
+          "dec_s": 0
+        },
+        "holopress-merge3-archive": {
+          "ok": false,
+          "error": "missing /tmp/holopress-merge3/hp6merge3; public lab/work-merge3/holopress6.c includes vs2.inc.c and cascade.inc.c, which are not in the published tree",
+          "bytes": 0,
+          "enc_s": 0,
+          "dec_s": 0
+        },
+        "holopress-merge3-edit": {
+          "ok": false,
+          "error": "missing /tmp/holopress-merge3/hp6merge3; public lab/work-merge3/holopress6.c includes vs2.inc.c and cascade.inc.c, which are not in the published tree",
+          "bytes": 0,
+          "enc_s": 0,
+          "dec_s": 0
+        },
+        "webp-lossless": {
+          "ok": true,
+          "bytes": 159166,
+          "enc_s": 3.8387,
+          "dec_s": 0.0551,
+          "sha256": "f51e256a761adc35b1fa83fc2f52914974de92ec871f6a400184d02fbeff78ba"
+        },
+        "jxl-e9": {
+          "ok": true,
+          "bytes": 131331,
+          "enc_s": 0.6194,
+          "dec_s": 0.0556,
+          "sha256": "f51e256a761adc35b1fa83fc2f52914974de92ec871f6a400184d02fbeff78ba"
+        },
+        "holopress-zip-fast": {
+          "ok": true,
+          "bytes": 167899,
+          "enc_s": 2.0626,
+          "dec_s": 0.122,
+          "sha256": "f51e256a761adc35b1fa83fc2f52914974de92ec871f6a400184d02fbeff78ba"
+        },
+        "holopress-zip-default": {
+          "ok": true,
+          "bytes": 163900,
+          "enc_s": 45.9203,
+          "dec_s": 0.1357,
+          "sha256": "f51e256a761adc35b1fa83fc2f52914974de92ec871f6a400184d02fbeff78ba"
+        }
+      },
+      "vs_holopress_default": "win",
+      "vs_holopress_fast": "win",
+      "vs_holopress_zip_default": "win"
+    },
+    {
+      "id": "tux",
+      "class": "alpha",
+      "split": "held_out",
+      "width": 265,
+      "height": 314,
+      "sha256_rgba": "97f921c7c87b490d3be296742c5ed51ecaad76a9fdae5f7d6d571281e0e5851e",
+      "codecs": {
+        "holopress-grok": {
+          "ok": true,
+          "bytes": 13748,
+          "enc_s": 4.5963,
+          "dec_s": 0.0039,
+          "sha256": "97f921c7c87b490d3be296742c5ed51ecaad76a9fdae5f7d6d571281e0e5851e"
+        },
+        "holopress-grok-fast": {
+          "ok": true,
+          "bytes": 13748,
+          "enc_s": 1.2459,
+          "dec_s": 0.0037,
+          "sha256": "97f921c7c87b490d3be296742c5ed51ecaad76a9fdae5f7d6d571281e0e5851e"
+        },
+        "holopress-fast": {
+          "ok": true,
+          "bytes": 12442,
+          "enc_s": 0.4596,
+          "dec_s": 0.0067,
+          "sha256": "97f921c7c87b490d3be296742c5ed51ecaad76a9fdae5f7d6d571281e0e5851e",
+          "error": null
+        },
+        "holopress-default": {
+          "ok": true,
+          "bytes": 11639,
+          "enc_s": 11.6225,
+          "dec_s": 0.0078,
+          "sha256": "97f921c7c87b490d3be296742c5ed51ecaad76a9fdae5f7d6d571281e0e5851e",
+          "error": null
+        },
+        "holopress-merge3-fast": {
+          "ok": false,
+          "error": "missing /tmp/holopress-merge3/hp6merge3; public lab/work-merge3/holopress6.c includes vs2.inc.c and cascade.inc.c, which are not in the published tree",
+          "bytes": 0,
+          "enc_s": 0,
+          "dec_s": 0
+        },
+        "holopress-merge3-archive": {
+          "ok": false,
+          "error": "missing /tmp/holopress-merge3/hp6merge3; public lab/work-merge3/holopress6.c includes vs2.inc.c and cascade.inc.c, which are not in the published tree",
+          "bytes": 0,
+          "enc_s": 0,
+          "dec_s": 0
+        },
+        "holopress-merge3-edit": {
+          "ok": false,
+          "error": "missing /tmp/holopress-merge3/hp6merge3; public lab/work-merge3/holopress6.c includes vs2.inc.c and cascade.inc.c, which are not in the published tree",
+          "bytes": 0,
+          "enc_s": 0,
+          "dec_s": 0
+        },
+        "webp-lossless": {
+          "ok": true,
+          "bytes": 11052,
+          "enc_s": 1.0919,
+          "dec_s": 0.0081,
+          "sha256": "97f921c7c87b490d3be296742c5ed51ecaad76a9fdae5f7d6d571281e0e5851e"
+        },
+        "jxl-e9": {
+          "ok": true,
+          "bytes": 9431,
+          "enc_s": 0.1357,
+          "dec_s": 0.0126,
+          "sha256": "97f921c7c87b490d3be296742c5ed51ecaad76a9fdae5f7d6d571281e0e5851e"
+        },
+        "holopress-zip-fast": {
+          "ok": true,
+          "bytes": 12256,
+          "enc_s": 0.7908,
+          "dec_s": 0.0074,
+          "sha256": "97f921c7c87b490d3be296742c5ed51ecaad76a9fdae5f7d6d571281e0e5851e"
+        },
+        "holopress-zip-default": {
+          "ok": true,
+          "bytes": 11639,
+          "enc_s": 11.639,
+          "dec_s": 0.0054,
+          "sha256": "97f921c7c87b490d3be296742c5ed51ecaad76a9fdae5f7d6d571281e0e5851e"
+        }
+      },
+      "vs_holopress_default": "loss",
+      "vs_holopress_fast": "loss",
+      "vs_holopress_zip_default": "loss"
+    },
+    {
+      "id": "kspread",
+      "class": "alpha",
+      "split": "held_out",
+      "width": 128,
+      "height": 128,
+      "sha256_rgba": "3fe0ab7762e97a04109d8604bc7ffc72d3e7d0afc13a9bfb5720b6dbe7bf3179",
+      "codecs": {
+        "holopress-grok": {
+          "ok": true,
+          "bytes": 8222,
+          "enc_s": 1.2017,
+          "dec_s": 0.0099,
+          "sha256": "3fe0ab7762e97a04109d8604bc7ffc72d3e7d0afc13a9bfb5720b6dbe7bf3179"
+        },
+        "holopress-grok-fast": {
+          "ok": true,
+          "bytes": 8262,
+          "enc_s": 0.3466,
+          "dec_s": 0.0071,
+          "sha256": "3fe0ab7762e97a04109d8604bc7ffc72d3e7d0afc13a9bfb5720b6dbe7bf3179"
+        },
+        "holopress-fast": {
+          "ok": true,
+          "bytes": 8674,
+          "enc_s": 0.1803,
+          "dec_s": 0.002,
+          "sha256": "3fe0ab7762e97a04109d8604bc7ffc72d3e7d0afc13a9bfb5720b6dbe7bf3179",
+          "error": null
+        },
+        "holopress-default": {
+          "ok": true,
+          "bytes": 7990,
+          "enc_s": 3.5103,
+          "dec_s": 0.0063,
+          "sha256": "3fe0ab7762e97a04109d8604bc7ffc72d3e7d0afc13a9bfb5720b6dbe7bf3179",
+          "error": null
+        },
+        "holopress-merge3-fast": {
+          "ok": false,
+          "error": "missing /tmp/holopress-merge3/hp6merge3; public lab/work-merge3/holopress6.c includes vs2.inc.c and cascade.inc.c, which are not in the published tree",
+          "bytes": 0,
+          "enc_s": 0,
+          "dec_s": 0
+        },
+        "holopress-merge3-archive": {
+          "ok": false,
+          "error": "missing /tmp/holopress-merge3/hp6merge3; public lab/work-merge3/holopress6.c includes vs2.inc.c and cascade.inc.c, which are not in the published tree",
+          "bytes": 0,
+          "enc_s": 0,
+          "dec_s": 0
+        },
+        "holopress-merge3-edit": {
+          "ok": false,
+          "error": "missing /tmp/holopress-merge3/hp6merge3; public lab/work-merge3/holopress6.c includes vs2.inc.c and cascade.inc.c, which are not in the published tree",
+          "bytes": 0,
+          "enc_s": 0,
+          "dec_s": 0
+        },
+        "webp-lossless": {
+          "ok": true,
+          "bytes": 8924,
+          "enc_s": 0.6805,
+          "dec_s": 0.0036,
+          "sha256": "3fe0ab7762e97a04109d8604bc7ffc72d3e7d0afc13a9bfb5720b6dbe7bf3179"
+        },
+        "jxl-e9": {
+          "ok": true,
+          "bytes": 7623,
+          "enc_s": 0.1168,
+          "dec_s": 0.008,
+          "sha256": "3fe0ab7762e97a04109d8604bc7ffc72d3e7d0afc13a9bfb5720b6dbe7bf3179"
+        },
+        "holopress-zip-fast": {
+          "ok": true,
+          "bytes": 8674,
+          "enc_s": 0.2451,
+          "dec_s": 0.002,
+          "sha256": "3fe0ab7762e97a04109d8604bc7ffc72d3e7d0afc13a9bfb5720b6dbe7bf3179"
+        },
+        "holopress-zip-default": {
+          "ok": true,
+          "bytes": 7990,
+          "enc_s": 3.7432,
+          "dec_s": 0.0058,
+          "sha256": "3fe0ab7762e97a04109d8604bc7ffc72d3e7d0afc13a9bfb5720b6dbe7bf3179"
+        }
+      },
+      "vs_holopress_default": "loss",
+      "vs_holopress_fast": "win",
+      "vs_holopress_zip_default": "loss"
+    },
+    {
+      "id": "inkscape",
+      "class": "alpha",
+      "split": "held_out",
+      "width": 1280,
+      "height": 1280,
+      "sha256_rgba": "f183e526d4cacf9a500e7f639887491d06cb3c031efdb7e7fa41ec3412542b2e",
+      "codecs": {
+        "holopress-grok": {
+          "ok": true,
+          "bytes": 166639,
+          "enc_s": 78.0455,
+          "dec_s": 9.805,
+          "sha256": "f183e526d4cacf9a500e7f639887491d06cb3c031efdb7e7fa41ec3412542b2e"
+        },
+        "holopress-grok-fast": {
+          "ok": true,
+          "bytes": 166639,
+          "enc_s": 15.0425,
+          "dec_s": 9.6814,
+          "sha256": "f183e526d4cacf9a500e7f639887491d06cb3c031efdb7e7fa41ec3412542b2e"
+        },
+        "holopress-fast": {
+          "ok": true,
+          "bytes": 219668,
+          "enc_s": 5.7523,
+          "dec_s": 0.0381,
+          "sha256": "f183e526d4cacf9a500e7f639887491d06cb3c031efdb7e7fa41ec3412542b2e",
+          "error": null
+        },
+        "holopress-default": {
+          "ok": true,
+          "bytes": 170036,
+          "enc_s": 240.6388,
+          "dec_s": 0.1637,
+          "sha256": "f183e526d4cacf9a500e7f639887491d06cb3c031efdb7e7fa41ec3412542b2e",
+          "error": null
+        },
+        "holopress-merge3-fast": {
+          "ok": false,
+          "error": "missing /tmp/holopress-merge3/hp6merge3; public lab/work-merge3/holopress6.c includes vs2.inc.c and cascade.inc.c, which are not in the published tree",
+          "bytes": 0,
+          "enc_s": 0,
+          "dec_s": 0
+        },
+        "holopress-merge3-archive": {
+          "ok": false,
+          "error": "missing /tmp/holopress-merge3/hp6merge3; public lab/work-merge3/holopress6.c includes vs2.inc.c and cascade.inc.c, which are not in the published tree",
+          "bytes": 0,
+          "enc_s": 0,
+          "dec_s": 0
+        },
+        "holopress-merge3-edit": {
+          "ok": false,
+          "error": "missing /tmp/holopress-merge3/hp6merge3; public lab/work-merge3/holopress6.c includes vs2.inc.c and cascade.inc.c, which are not in the published tree",
+          "bytes": 0,
+          "enc_s": 0,
+          "dec_s": 0
+        },
+        "webp-lossless": {
+          "ok": true,
+          "bytes": 185624,
+          "enc_s": 5.0261,
+          "dec_s": 0.2272,
+          "sha256": "f183e526d4cacf9a500e7f639887491d06cb3c031efdb7e7fa41ec3412542b2e"
+        },
+        "jxl-e9": {
+          "ok": true,
+          "bytes": 159690,
+          "enc_s": 1.3008,
+          "dec_s": 0.1164,
+          "sha256": "f183e526d4cacf9a500e7f639887491d06cb3c031efdb7e7fa41ec3412542b2e"
+        },
+        "holopress-zip-fast": {
+          "ok": true,
+          "bytes": 170070,
+          "enc_s": 6.0353,
+          "dec_s": 0.2011,
+          "sha256": "f183e526d4cacf9a500e7f639887491d06cb3c031efdb7e7fa41ec3412542b2e"
+        },
+        "holopress-zip-default": {
+          "ok": true,
+          "bytes": 170036,
+          "enc_s": 244.7235,
+          "dec_s": 0.1569,
+          "sha256": "f183e526d4cacf9a500e7f639887491d06cb3c031efdb7e7fa41ec3412542b2e"
+        }
+      },
+      "vs_holopress_default": "win",
+      "vs_holopress_fast": "win",
+      "vs_holopress_zip_default": "win"
+    },
+    {
+      "id": "alpha-compositing",
+      "class": "alpha",
+      "split": "held_out",
+      "width": 1280,
+      "height": 615,
+      "sha256_rgba": "1d00e5b5ed8b1a5ad1168ea115f0e48ea9155f51100a66ba50f5d02f87ca4c5c",
+      "codecs": {
+        "holopress-grok": {
+          "ok": true,
+          "bytes": 55922,
+          "enc_s": 35.7391,
+          "dec_s": 0.099,
+          "sha256": "1d00e5b5ed8b1a5ad1168ea115f0e48ea9155f51100a66ba50f5d02f87ca4c5c"
+        },
+        "holopress-grok-fast": {
+          "ok": true,
+          "bytes": 56396,
+          "enc_s": 11.6922,
+          "dec_s": 0.0979,
+          "sha256": "1d00e5b5ed8b1a5ad1168ea115f0e48ea9155f51100a66ba50f5d02f87ca4c5c"
+        },
+        "holopress-fast": {
+          "ok": true,
+          "bytes": 51322,
+          "enc_s": 2.7468,
+          "dec_s": 0.0313,
+          "sha256": "1d00e5b5ed8b1a5ad1168ea115f0e48ea9155f51100a66ba50f5d02f87ca4c5c",
+          "error": null
+        },
+        "holopress-default": {
+          "ok": true,
+          "bytes": 44985,
+          "enc_s": 112.7325,
+          "dec_s": 0.0357,
+          "sha256": "1d00e5b5ed8b1a5ad1168ea115f0e48ea9155f51100a66ba50f5d02f87ca4c5c",
+          "error": null
+        },
+        "holopress-merge3-fast": {
+          "ok": false,
+          "error": "missing /tmp/holopress-merge3/hp6merge3; public lab/work-merge3/holopress6.c includes vs2.inc.c and cascade.inc.c, which are not in the published tree",
+          "bytes": 0,
+          "enc_s": 0,
+          "dec_s": 0
+        },
+        "holopress-merge3-archive": {
+          "ok": false,
+          "error": "missing /tmp/holopress-merge3/hp6merge3; public lab/work-merge3/holopress6.c includes vs2.inc.c and cascade.inc.c, which are not in the published tree",
+          "bytes": 0,
+          "enc_s": 0,
+          "dec_s": 0
+        },
+        "holopress-merge3-edit": {
+          "ok": false,
+          "error": "missing /tmp/holopress-merge3/hp6merge3; public lab/work-merge3/holopress6.c includes vs2.inc.c and cascade.inc.c, which are not in the published tree",
+          "bytes": 0,
+          "enc_s": 0,
+          "dec_s": 0
+        },
+        "webp-lossless": {
+          "ok": true,
+          "bytes": 47564,
+          "enc_s": 1.5711,
+          "dec_s": 0.0397,
+          "sha256": "1d00e5b5ed8b1a5ad1168ea115f0e48ea9155f51100a66ba50f5d02f87ca4c5c"
+        },
+        "jxl-e9": {
+          "ok": true,
+          "bytes": 57323,
+          "enc_s": 0.4601,
+          "dec_s": 0.0462,
+          "sha256": "1d00e5b5ed8b1a5ad1168ea115f0e48ea9155f51100a66ba50f5d02f87ca4c5c"
+        },
+        "holopress-zip-fast": {
+          "ok": true,
+          "bytes": 48014,
+          "enc_s": 2.9086,
+          "dec_s": 0.0321,
+          "sha256": "1d00e5b5ed8b1a5ad1168ea115f0e48ea9155f51100a66ba50f5d02f87ca4c5c"
+        },
+        "holopress-zip-default": {
+          "ok": true,
+          "bytes": 44985,
+          "enc_s": 140.8805,
+          "dec_s": 0.0309,
+          "sha256": "1d00e5b5ed8b1a5ad1168ea115f0e48ea9155f51100a66ba50f5d02f87ca4c5c"
+        }
+      },
+      "vs_holopress_default": "loss",
+      "vs_holopress_fast": "loss",
+      "vs_holopress_zip_default": "loss"
+    }
+  ]
+}

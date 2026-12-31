@@ -1,0 +1,6 @@
+holopress-grok
+*.gp
+__pycache__/
+corpus/cache/
+corpus/generated/
+results/*.tmp
